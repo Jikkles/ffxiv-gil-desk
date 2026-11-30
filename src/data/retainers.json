@@ -26,7 +26,7 @@
     "p": 0.0031,
     "o": "Occult Crescent overworld coffers"
   },
-  {"i":35970,"n":"Flag","v":"Field Exploration","t":"XXVI-XXVIII","c":"Minion","p":0.0142,"x":1},
+  {"i":35970,"n":"Flag","v":"Field Exploration","t":"XXVI-XXVIII","c":"Minion","p":0.0141,"x":1},
   {
     "i": 36856,
     "n": "Clockwork Novus D",
@@ -36,17 +36,26 @@
     "p": 0.0093,
     "x": 1
   },
-  {"i":5629,"n":"Piety Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0569},
   {
     "i": 8199,
     "n": "Tiny Tapir",
     "v": "Field Exploration",
     "t": "XIV-XV, XIX, XXIV",
     "c": "Minion",
-    "p": 0.0149,
+    "p": 0.0145,
     "x": 1
   },
-  {"i":5669,"n":"Savage Aim Materia I","v":"Field Exploration","t":"IV-VI","c":"Materia","p":0.0479},
+  {"i":5669,"n":"Savage Aim Materia I","v":"Field Exploration","t":"IV-VI","c":"Materia","p":0.048},
+  {"i":5629,"n":"Piety Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0567},
+  {
+    "i": 28627,
+    "n": "Wind-up Hobgoblin",
+    "v": "Highland Exploration",
+    "t": "XXV, XXX",
+    "c": "Minion",
+    "p": 0.0113,
+    "o": "the Itinerant Moogle, when that event is running"
+  },
   {
     "i": 43582,
     "n": "Wind-up Mamool Ja",
@@ -62,7 +71,7 @@
     "v": "Highland Exploration",
     "t": "XXVI-XXVIII",
     "c": "Minion",
-    "p": 0.013,
+    "p": 0.0133,
     "x": 1
   },
   {
@@ -71,17 +80,8 @@
     "v": "Highland Exploration",
     "t": "XXVIII-XXIX",
     "c": "Minion",
-    "p": 0.0102,
+    "p": 0.0103,
     "o": "Sack of Silvered Light"
-  },
-  {
-    "i": 28627,
-    "n": "Wind-up Hobgoblin",
-    "v": "Highland Exploration",
-    "t": "XXV, XXX",
-    "c": "Minion",
-    "p": 0.0111,
-    "o": "the Itinerant Moogle, when that event is running"
   },
   {
     "i": 8201,
@@ -98,7 +98,7 @@
     "v": "Woodland Exploration",
     "t": "XVIII-XIX, XXIV",
     "c": "Reagent",
-    "p": 0.0106,
+    "p": 0.0105,
     "x": 1
   },
   {
@@ -107,17 +107,8 @@
     "v": "Woodland Exploration",
     "t": "XXVIII-XXIX",
     "c": "Minion",
-    "p": 0.0099,
+    "p": 0.01,
     "o": "Sack of Silvered Light"
-  },
-  {
-    "i": 35986,
-    "n": "Greener Gleaner",
-    "v": "Woodland Exploration",
-    "t": "XXVI-XXVIII",
-    "c": "Minion",
-    "p": 0.0135,
-    "o": "Sack of Gilded Light"
   },
   {
     "i": 43573,
@@ -129,12 +120,21 @@
     "o": "Sack of Silvered Light"
   },
   {
+    "i": 35986,
+    "n": "Greener Gleaner",
+    "v": "Woodland Exploration",
+    "t": "XXVI-XXVIII",
+    "c": "Minion",
+    "p": 0.0134,
+    "o": "Sack of Gilded Light"
+  },
+  {
     "i": 28618,
     "n": "Bacon Bits",
     "v": "Woodland Exploration",
     "t": "XXV, XXX",
     "c": "Minion",
-    "p": 0.0124,
+    "p": 0.0123,
     "o": "the Itinerant Moogle, Light sacks"
   },
   {
@@ -171,7 +171,7 @@
     "v": "Waterside Exploration",
     "t": "XIV-XVI",
     "c": "Reagent",
-    "p": 0.0882,
+    "p": 0.0876,
     "x": 1
   },
   {"i":43575,"n":"Quetzal","v":"Waterside Exploration","t":"XXXI","c":"Minion","p":0.0049,"x":1},
@@ -181,7 +181,7 @@
     "v": "Waterside Exploration",
     "t": "XIV-XIX, XXIV-XXV",
     "c": "Minion",
-    "p": 0.0258,
+    "p": 0.0254,
     "o": "Grand Company seal containers, the Itinerant Moogle"
   },
   {
@@ -190,7 +190,7 @@
     "v": "Waterside Exploration",
     "t": "XXV, XXX",
     "c": "Minion",
-    "p": 0.0117,
+    "p": 0.0115,
     "o": "quick exploration, the Itinerant Moogle"
   },
   {
@@ -199,7 +199,7 @@
     "v": "Waterside Exploration",
     "t": "XVIII-XIX, XXIII",
     "c": "Minion",
-    "p": 0.0139,
+    "p": 0.0138,
     "o": "haloed sacks, Grand Company seal containers"
   },
   {
