@@ -519,8 +519,7 @@ const HOME_TOPO=[
     "Dynamis":["Cuchulainn","Golem","Halicarnassus","Kraken","Maduin","Marilith","Rafflesia","Seraph"]}},
   {region:"Europe",dcs:{
     "Chaos":["Cerberus","Louisoix","Moogle","Omega","Phantom","Ragnarok","Sagittarius","Spriggan"],
-    "Light":["Alpha","Lich","Odin","Phoenix","Raiden","Shiva","Twintania","Zodiark"],
-    "Shadow":["Innocence","Pixie","Titania","Tycoon"]}},
+    "Light":["Alpha","Lich","Odin","Phoenix","Raiden","Shiva","Twintania","Zodiark"]}},
   {region:"Japan",dcs:{
     "Elemental":["Aegis","Atomos","Carbuncle","Garuda","Gungnir","Kujata","Tonberry","Typhon"],
     "Gaia":["Alexander","Bahamut","Durandal","Fenrir","Ifrit","Ridill","Tiamat","Ultima"],
@@ -597,9 +596,10 @@ function pickHomeWorld(){
       let s={};try{s=JSON.parse(localStorage.getItem(SKEY)||"null")||{};}catch(e){}
       s.home=sel.value;
       /* restoreSettings() only follows a saved "dc" id to the matching data
-         centre for the "home" id, so without this the price panels would
-         load whatever DC the tab defaults to, not the one this world is in. */
-      for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(sel.value)>=0)s.dc=d;
+         centres for the "home" id, so without this the price panels would load
+         whatever the tab defaults to, not this world's region. Buy from starts
+         on every data centre the world can travel to: its whole region. */
+      s.dc=homeRegionDcs(sel.value)||s.dc;
       try{localStorage.setItem(SKEY,JSON.stringify(s));}catch(e){}
       dismiss(true);
     });
@@ -618,7 +618,7 @@ function seedHomeWorld(){
   let src=null;try{src=JSON.parse(localStorage.getItem("gildesk:all:settings")||"null");}catch(e){}
   if(!src||typeof src.home!=="string"||!src.home)return;
   let dc=typeof src.dc==="string"&&src.dc?src.dc:null;
-  if(!dc)for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(src.home)>=0)dc=d;
+  if(!dc)dc=homeRegionDcs(src.home);
   for(const t of TAB_SETTINGS){
     const key="gildesk:"+t+":settings";
     let s=null;try{s=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
@@ -627,6 +627,34 @@ function seedHomeWorld(){
     s.home=src.home;if(dc&&!s.dc)s.dc=dc;
     try{localStorage.setItem(key,JSON.stringify(s));}catch(e){}
   }
+}
+/* Every data centre in a world's region, as the comma list a tab saves for Buy
+   from ("Chaos,Light" for Spriggan); null for a world the table does not know. */
+function homeRegionDcs(world){
+  for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(world)>=0)return Object.keys(r.dcs).join(",");
+  return null;}
+/* Data-centre travel inside a region became quick and free, so Buy from now
+   starts on the whole region rather than the home data centre alone. A desk
+   that had already been opened saved the old one-DC default on every tab, and
+   that saved choice would win over the new default for ever. Once only, any
+   saved Buy from that is a single data centre of a region holding more grows to
+   that whole region; trim it again afterwards and that sticks. */
+function buyFromWholeRegion(){
+  const V="gildesk:regionDefault:v1";
+  const widen=dc=>{if(typeof dc!=="string"||!dc||dc.indexOf(",")>=0)return null;
+    for(const r of HOME_TOPO)if(r.dcs[dc]&&Object.keys(r.dcs).length>1)return Object.keys(r.dcs).join(",");
+    return null;};
+  try{
+    if(localStorage.getItem(V))return;
+    for(const t of ["all"].concat(TAB_SETTINGS)){
+      const key="gildesk:"+t+":settings";let s=null;
+      try{s=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
+      if(!s||typeof s!=="object")continue;
+      const w=widen(s.dc);if(w){s.dc=w;localStorage.setItem(key,JSON.stringify(s));}}
+    let b=null;try{b=JSON.parse(localStorage.getItem("gildesk:buyFrom:v1")||"null");}catch(e){}
+    if(Array.isArray(b)&&b.length===1){const w=widen(b[0]);if(w)localStorage.setItem("gildesk:buyFrom:v1",JSON.stringify(w.split(",")));}
+    localStorage.setItem(V,"1");
+  }catch(e){}
 }
 /* Hide ⚠ outliers now starts ticked, since the unticked board was topped by
    listings at 999,999,999 gil. A tab saves every checkbox it has, so a desk
@@ -651,7 +679,7 @@ function outliersHiddenByDefault(){
   }catch(e){}
 }
 /* a first visit that picks a world goes straight into the tour */
-pickHomeWorld().then(picked=>{seedHomeWorld();outliersHiddenByDefault();activate(keyFromHash()||"all");if(picked)Tour.start();});
+pickHomeWorld().then(picked=>{seedHomeWorld();buyFromWholeRegion();outliersHiddenByDefault();activate(keyFromHash()||"all");if(picked)Tour.start();});
 </script>
 </body>
 </html>

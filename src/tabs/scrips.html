@@ -61,8 +61,8 @@ h2{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;te
       <div class="slabel">Server</div>
       <div class="field sel"><label for="home">Sell on</label><select id="home"></select></div>
       <div class="field dcwrap"><label>Mats from</label>
-      <input type="hidden" id="dc" value="Chaos">
-      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos <span class="dccar">▾</span></button>
+      <input type="hidden" id="dc" value="Chaos,Light">
+      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos + Light <span class="dccar">▾</span></button>
       <div class="dcmenu" id="dcMenu" hidden></div></div>
       <button class="btn primary wide" id="refresh">↻ Refresh</button>
     </div>
@@ -149,7 +149,7 @@ h2{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;te
     <tbody id="mrows"></tbody>
   </table></div>
 
-  <p class="foot">Scrip yields and materia costs are read from the game's own collectable and scrip shop tables, at top collectability, and rebaked after each patch. "gil/scrip" uses whichever crafter materia that scrip buys sells for the most per scrip on <span class="homename">Spriggan</span>, net of tax. Material cost, shards and crystals included, buys each precraft NQ at the cheapest <span class="dcname">Chaos</span> price where it is listed, and only expands/crafts a precraft when it has no listings; raw mats NQ. Anything an NPC sells for gil all year is bought from the NPC when that is cheaper than the board, or the board has none. Only crafting (Craftsman&rsquo;s) materia are shown; materia sells NQ. <b>Avg 30d</b>, <b>Trend</b> and <b>Units/day</b> are 30 days of sales on <span class="homename">Spriggan</span>, read the same way as every other tab: the median a unit actually sold at, which one joke sale cannot drag the way an average can. Lower-level Purple gives fewer scrips but often cheaper mats — sort by profit to see which actually wins. Data via <a href="https://universalis.app" target="_blank" rel="noopener">Universalis</a>, item icons via <a href="https://xivapi.com" target="_blank" rel="noopener">XIVAPI</a>.</p>
+  <p class="foot">Scrip yields and materia costs are read from the game's own collectable and scrip shop tables, at top collectability, and rebaked after each patch. "gil/scrip" uses whichever crafter materia that scrip buys sells for the most per scrip on <span class="homename">Spriggan</span>, net of tax. Material cost, shards and crystals included, buys each precraft NQ at the cheapest <span class="dcname">Chaos + Light</span> price where it is listed, and only expands/crafts a precraft when it has no listings; raw mats NQ. Anything an NPC sells for gil all year is bought from the NPC when that is cheaper than the board, or the board has none. Only crafting (Craftsman&rsquo;s) materia are shown; materia sells NQ. <b>Avg 30d</b>, <b>Trend</b> and <b>Units/day</b> are 30 days of sales on <span class="homename">Spriggan</span>, read the same way as every other tab: the median a unit actually sold at, which one joke sale cannot drag the way an average can. Lower-level Purple gives fewer scrips but often cheaper mats — sort by profit to see which actually wins. Data via <a href="https://universalis.app" target="_blank" rel="noopener">Universalis</a>, item icons via <a href="https://xivapi.com" target="_blank" rel="noopener">XIVAPI</a>.</p>
   </main>
 </div>
 
@@ -168,7 +168,7 @@ const CHAOS_FALLBACK={39:"Omega",71:"Moogle",80:"Cerberus",83:"Louisoix",85:"Spr
 const fmt=n=>n==null||!isFinite(n)?"—":Math.round(n).toLocaleString("en-GB");
 const fmtK=n=>{if(n==null||!isFinite(n))return"—";if(Math.abs(n)>=1e6)return(n/1e6).toFixed(2)+"M";if(Math.abs(n)>=1e3)return(n/1e3).toFixed(1)+"k";return Math.round(n).toString();};
 
-let state={home:"Spriggan",homeId:85,dc:"Chaos",dcs:["Chaos"],tax:0.05,scrip:"all",cls:"all",showCrystals:false,grade:"all",query:"",hideNo:true,hideOutlier:true,
+let state={home:"Spriggan",homeId:85,dc:"Chaos,Light",dcs:["Chaos","Light"],tax:0.05,scrip:"all",cls:"all",showCrystals:false,grade:"all",query:"",hideNo:true,hideOutlier:true,
   csort:"profit",cdir:-1,msort:"sell",mdir:-1,worlds:null,sell:null,hist:null,chaos:null,
   gps:{purple:null,orange:null},collRows:null,matRows:null,expanded:new Set()};
 

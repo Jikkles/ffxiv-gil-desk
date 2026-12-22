@@ -44,12 +44,18 @@ const DCS = [
   { name: "Light", region: "Europe", worlds: [36, 66] },
 ];
 const basePrice = id => 2500000 + (id % 977) * 4000;
-function aggFor(id) {
+/* Shaped like the real answer for the scope asked: a world gets world, dc and
+   region tiers, a data centre dc and region, and a region (the desk asks for
+   "Europe" when Buy from covers Chaos + Light) region alone. */
+const REGIONS = ["Europe", "North-America", "Japan", "Oceania"];
+function aggFor(id, scope) {
   const b = basePrice(id);
+  const isRegion = REGIONS.includes(scope), isDc = DCS.some(d => d.name === scope);
+  const tiers = (w, d, r) => Object.assign(isRegion || isDc ? {} : { world: w }, isRegion ? {} : { dc: d }, { region: r });
   const q = mul => ({
-    minListing: { world: { price: Math.round(b * mul), worldId: 85 }, dc: { price: Math.round(b * mul * 0.55), worldId: 80 } },
-    averageSalePrice: { world: { price: Math.round(b * mul * 1.05) }, dc: { price: Math.round(b * mul * 0.95) } },
-    dailySaleVelocity: { world: { quantity: 3.5 }, dc: { quantity: 9.25 } },
+    minListing: tiers({ price: Math.round(b * mul), worldId: 85 }, { price: Math.round(b * mul * 0.55), worldId: 80 }, { price: Math.round(b * mul * 0.5), worldId: 36 }),
+    averageSalePrice: tiers({ price: Math.round(b * mul * 1.05) }, { price: Math.round(b * mul * 0.95) }, { price: Math.round(b * mul * 0.92) }),
+    dailySaleVelocity: tiers({ quantity: 3.5 }, { quantity: 9.25 }, { quantity: 17.5 }),
   });
   return { itemId: id, hq: q(1.4), nq: q(1), worldUploadTimes: [{ worldId: 85, timestamp: NOW * 1000 - 3600e3 }] };
 }
@@ -79,8 +85,8 @@ async function stubNetwork(page) {
     const json = b => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(b) });
     if (p.endsWith("/worlds")) return json(WORLDS);
     if (p.endsWith("/data-centers")) return json(DCS);
-    let m = /^\/api\/v2\/aggregated\/[^/]+\/(.+)$/.exec(p);
-    if (m) return json({ results: idsFrom(m[1]).map(aggFor) });
+    let m = /^\/api\/v2\/aggregated\/([^/]+)\/(.+)$/.exec(p);
+    if (m) return json({ results: idsFrom(m[2]).map(id => aggFor(id, decodeURIComponent(m[1]))) });
     m = /^\/api\/v2\/history\/[^/]+\/(.+)$/.exec(p);
     if (m) return json({ items: Object.fromEntries(idsFrom(m[1]).map(id => [id, histFor(id)])) });
     if (p.endsWith("/marketable")) return json(MARKETABLE);

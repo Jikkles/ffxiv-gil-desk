@@ -57,8 +57,8 @@
 .row{cursor:default;border-bottom:1px solid var(--line)}
 .row:hover td{background:var(--row-hover)}
 .tag-home{font-size:10px;font-family:"JetBrains Mono",monospace;color:var(--aether);background:var(--accent-soft);border:1px solid var(--aether-line);padding:1px 5px;border-radius:4px;margin-left:4px}
-/* How the cheapest listing sits against what the item really sells for on the
-   data centre it is listed on. Down is GOOD here, which is the opposite of the
+/* How the cheapest listing sits against what the item really sells for in the
+   market it is listed in: the whole region when Buy from covers one. Down is GOOD here, which is the opposite of the
    Trend column beside it, so it deliberately does not reuse the .tr colours -
    a green ▼ on this chip means a bargain, not a falling market. */
 .buyoff{font-family:"JetBrains Mono",monospace;font-size:11px;white-space:nowrap;
@@ -87,8 +87,8 @@
     </div>
       <div class="field dcwrap">
       <label>Buy from</label>
-      <input type="hidden" id="dc" value="Chaos">
-      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to scan for cheap listings">Chaos <span class="dccar">&#9662;</span></button>
+      <input type="hidden" id="dc" value="Chaos,Light">
+      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to scan for cheap listings">Chaos + Light <span class="dccar">&#9662;</span></button>
       <div class="dcmenu" id="dcMenu" hidden></div>
     </div>
       <button class="btn primary wide" id="refresh">↻ Refresh</button>
@@ -161,7 +161,7 @@
       <div class="hicon">🔀</div>
       <div>
         <h1><b>Flips</b></h1>
-        <p class="sub">Scans mounts, minions, hairstyles, outfit coffers, emotes, pricier orchestrion rolls, facewear and fashion accessories, and Pure White and Jet Black dye across every world on the data centres you pick — <span class="dcname">Chaos</span> by default. Buy cheap on another world, sell high on <span class="homename">Spriggan</span>.</p>
+        <p class="sub">Scans mounts, minions, hairstyles, outfit coffers, emotes, pricier orchestrion rolls, facewear and fashion accessories, and Pure White and Jet Black dye across every world on the data centres you pick — <span class="dcname">Chaos + Light</span> by default. Buy cheap on another world, sell high on <span class="homename">Spriggan</span>.</p>
       </div>
     <div class="kpis">
     <div class="kpi"><div class="ki">🪙</div><div class="kbody"><div class="k">Best flip profit</div><div class="v gil" id="kpiBest">—</div><div class="s" id="kpiBestName">waiting for data…</div></div></div>
@@ -193,7 +193,7 @@
   <div class="tablewrap"><table id="tbl" hidden>
     <thead><tr>
       <th data-k="name" style="cursor:default">Item</th>
-      <th data-k="buyPrice" title="The lowest NQ listing across the data centres in Buy from, and the world it sits on. A ▼ −26% chip means that listing sits 26% under what the item really sells for on the data centre it is on, so someone is pricing to move; ▲ means the opposite, an asking price above the going rate. Nothing shows within 10% either way, which is just the going rate.">Buy (cheapest) <span></span></th>
+      <th data-k="buyPrice" title="The lowest NQ listing across the data centres in Buy from, and the world it sits on. A ▼ −26% chip means that listing sits 26% under what the item really sells for across the market it is in (your whole region, when Buy from covers it), so someone is pricing to move; ▲ means the opposite, an asking price above the going rate. Nothing shows within 10% either way, which is just the going rate.">Buy (cheapest) <span></span></th>
       <th data-k="sellNow" title="Cheapest listing on your home world, with how long ago that world last reported to Universalis">Sell now <span></span></th>
       <th data-k="sellAvg" title="Median price of actual sales on your home world over 30 days, weighted by units, so one sale at a joke price cannot drag it">Avg 30d <span></span></th>
       <th data-k="trend" title="Which way the price is moving: the newer half of the sales history against the older half">Trend <span></span></th>
@@ -206,7 +206,7 @@
   </table></div>
 
   <p class="foot">
-    Buy = cheapest NQ listing anywhere on <span class="dcname">Chaos</span> (world shown in orange = hop required, teal = already on your world). The chip beside it compares that one listing with what the item actually sells for on the same data centre: green <b>▼</b> is under the going rate, red <b>▲</b> over it, and nothing at all within 10% either way. It reads the opposite way round to <b>Trend</b> &mdash; a falling buy price is good news, a falling sell price is not.
+    Buy = cheapest NQ listing anywhere on <span class="dcname">Chaos + Light</span> (world shown in orange = hop required, teal = already on your world). The chip beside it compares that one listing with what the item actually sells for across those same data centres: green <b>▼</b> is under the going rate, red <b>▲</b> over it, and nothing at all within 10% either way. It reads the opposite way round to <b>Trend</b> &mdash; a falling buy price is good news, a falling sell price is not.
     Avg 30d = 30-day average sale price on your home world — more reliable than current listings for rare items.
     Profit = the lower of Sell avg and Sell now, × (1 − tax) − Buy: you have to undercut what your world already lists (Sell now is ignored when the cheapest listing anywhere is on your own world, since that is the one you buy). Margin = Profit ÷ that sell price.
     Units/day = how many units actually sell a day on your home world over 30 days — a stack of 99 counts as 99, not as one sale.
@@ -268,8 +268,8 @@ function buyOffChip(off,ref){
   const cheap=off<0,pct=Math.round(Math.abs(off)*100);
   const sells=Math.round(ref).toLocaleString("en-GB");
   const why=cheap
-    ?`Listed ${pct}% under the ${sells} gil this item actually sells for on that data centre, so someone is pricing to move`
-    :`Listed ${pct}% over the ${sells} gil this item actually sells for on that data centre, so it is an asking price rather than the going rate`;
+    ?`Listed ${pct}% under the ${sells} gil this item actually sells for across that market, so someone is pricing to move`
+    :`Listed ${pct}% over the ${sells} gil this item actually sells for across that market, so it is an asking price rather than the going rate`;
   return ` <span class="buyoff ${cheap?"cheap":"dear"}" title="${why}">${cheap?"▼":"▲"} ${cheap?"−":"+"}${pct}%</span>`;}
 const ago=ms=>{if(!ms)return"no uploads";const s=(Date.now()-ms)/1000;if(s<120)return"just now";if(s<3600)return Math.round(s/60)+"m ago";if(s<86400)return Math.round(s/3600)+"h ago";return Math.round(s/86400)+"d ago";};
 
@@ -277,7 +277,7 @@ let state = {
   home: "Spriggan", homeId: 85, tax: 0.05,
   group: "all", query: "", minProfit: 1000000, minAvg: 2000000,
   hideHome: false, hideOutlier: true, sortKey: "profit", sortDir: -1,
-  dc: "Chaos", dcs: ["Chaos"],
+  dc: "Chaos,Light", dcs: ["Chaos","Light"],
   worlds: null, chaos: null, hist: null, sell: null, rows: null
 };
 
@@ -302,10 +302,11 @@ function compute(){
     const isHome=buyWorldId!=null&&buyWorldId===state.homeId;
 
     /* How good this particular listing is, as opposed to how good the flip is:
-       the cheapest listing set against what the item actually sells for on the
-       data centre that listing sits on. mergeMarkets keeps the whole record of
-       whichever data centre won on price, so the average here belongs to the
-       same market as the price beside it rather than to your home world. A
+       the cheapest listing set against what the item actually sells for in the
+       market that listing sits in. A region ticked whole (Chaos + Light) is one
+       query, so that is the region's average; otherwise mergeMarkets keeps the
+       whole record of whichever data centre won on price. Either way the average
+       belongs to the same market as the price beside it, not your home world. A
        listing well under it is someone pricing to move; well over it is a
        hopeful asking price, which is worth seeing before you fly out. */
     const buyRef=aggAvg(chaosData,false,"dc");
@@ -343,7 +344,7 @@ function compute(){
     const daily=profit!=null?profit*vel:null;
     const upload=aggUpload(chaosData);
     /* the age that belongs next to Sell now is the home world’s own report,
-       not the cheapest-on-Chaos one the buy price came from */
+       not the one the cheapest buy price came from */
     const uploadSell=aggUpload(sellData);
 
     /* Two ways a flip's numbers lie: nothing has sold on your world in 30 days, so

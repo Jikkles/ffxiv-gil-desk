@@ -97,8 +97,8 @@
       <div class="slabel">Server</div>
       <div class="field sel"><label for="home">Sell on</label><select id="home"></select></div>
       <div class="field dcwrap"><label>Mats from</label>
-      <input type="hidden" id="dc" value="Chaos">
-      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos <span class="dccar">&#9662;</span></button>
+      <input type="hidden" id="dc" value="Chaos,Light">
+      <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos + Light <span class="dccar">&#9662;</span></button>
       <div class="dcmenu" id="dcMenu" hidden></div></div>
       <button class="btn primary wide" id="refresh">↻ Refresh</button>
       <button class="btn wide" id="clear" title="Empty this list">Clear list</button>
@@ -126,7 +126,7 @@
       <div class="hicon">📋</div>
       <div>
         <h1><b id="listTitle">List __LIST_N__</b><button class="renamebtn" id="rename" title="Give this list your own name">✎ Rename</button><button class="renamebtn danger" id="remove" title="Remove this list and its tab">✕ Remove list</button></h1>
-        <p class="sub">A list you build yourself. Hit the 📋 button on any row of any tab — <b>Dashboard</b>, <b>Gathering</b>, <b>Flips</b>, <b>Scrips</b>, <b>Currencies</b>, <b>Duties + Maps</b> or <b>Vendors</b> — to drop that item in here, then come back for live prices, margins and the full crafting tree. The list and its name are saved in <b>this browser</b> only — nothing is uploaded, and it will still be here next time you visit. Sell prices and 30-day averages come from the world you pick below; materials are priced across <span class="dcname">Chaos</span>.</p>
+        <p class="sub">A list you build yourself. Hit the 📋 button on any row of any tab — <b>Dashboard</b>, <b>Gathering</b>, <b>Flips</b>, <b>Scrips</b>, <b>Currencies</b>, <b>Duties + Maps</b> or <b>Vendors</b> — to drop that item in here, then come back for live prices, margins and the full crafting tree. The list and its name are saved in <b>this browser</b> only — nothing is uploaded, and it will still be here next time you visit. Sell prices and 30-day averages come from the world you pick below; materials are priced across <span class="dcname">Chaos + Light</span>.</p>
       </div>
     <div class="kpis">
       <div class="kpi"><div class="ki">🪙</div><div class="kbody"><div class="k">Best profit / unit</div><div class="v gil" id="kpiBest">—</div><div class="s" id="kpiBestName">waiting for data…</div></div></div>
@@ -178,7 +178,7 @@
     <tbody id="rows"></tbody>
   </table></div>
 
-  <p class="foot">Sell now = cheapest current listing on your chosen world; ⚠ = far from the 30-day average, so the listing is likely noise. Avg 30d = median price of real sales over the past month, weighted by units, so one sale at a joke price cannot drag it (sale count shown). Units/day = how many <b>units</b> the market absorbs a day, so a stack of 99 counts as 99 rather than as one sale, and Profit/day is profit/unit × that — your cut, and a ranking device rather than a promise. The tabs where nothing is bought with gil show <b>Gil/day</b> instead, which is the market's whole turnover and a different number. Mat cost defaults to <b>Precraft-optimised</b>: any intermediate cheaper to craft than to buy is costed as crafted, all the way down. Switch it to <b>Buy all mats</b> to price every direct material straight off the board at the cheapest <span class="dcname">Chaos</span> price instead. An item saved without a recipe is still priced, but shows no crafting cost. Data via <a href="https://universalis.app" target="_blank" rel="noopener">Universalis</a>, item icons via <a href="https://xivapi.com" target="_blank" rel="noopener">XIVAPI</a>.</p>
+  <p class="foot">Sell now = cheapest current listing on your chosen world; ⚠ = far from the 30-day average, so the listing is likely noise. Avg 30d = median price of real sales over the past month, weighted by units, so one sale at a joke price cannot drag it (sale count shown). Units/day = how many <b>units</b> the market absorbs a day, so a stack of 99 counts as 99 rather than as one sale, and Profit/day is profit/unit × that — your cut, and a ranking device rather than a promise. The tabs where nothing is bought with gil show <b>Gil/day</b> instead, which is the market's whole turnover and a different number. Mat cost defaults to <b>Precraft-optimised</b>: any intermediate cheaper to craft than to buy is costed as crafted, all the way down. Switch it to <b>Buy all mats</b> to price every direct material straight off the board at the cheapest <span class="dcname">Chaos + Light</span> price instead. An item saved without a recipe is still priced, but shows no crafting cost. Data via <a href="https://universalis.app" target="_blank" rel="noopener">Universalis</a>, item icons via <a href="https://xivapi.com" target="_blank" rel="noopener">XIVAPI</a>.</p>
   </main>
 </div>
 
@@ -211,7 +211,7 @@ const fmt=n=>n==null||!isFinite(n)?"—":Math.round(n).toLocaleString("en-GB");
 const fmtK=n=>{if(n==null||!isFinite(n))return"—";if(Math.abs(n)>=1e6)return(n/1e6).toFixed(2)+"M";if(Math.abs(n)>=1e3)return(n/1e3).toFixed(1)+"k";return Math.round(n).toString();};
 const ago=ms=>{if(!ms)return"no uploads";const s=(Date.now()-ms)/1000;if(s<3600)return Math.round(s/60)+"m ago";if(s<86400)return Math.round(s/3600)+"h ago";return Math.round(s/86400)+"d ago";};
 
-let state={home:"Spriggan",homeId:85,dc:"Chaos",dcs:["Chaos"],tax:0.05,basis:"listing",matBasis:"opt",showCrystals:false,hideOutlier:false,sortKey:"profit",sortDir:-1,query:"",
+let state={home:"Spriggan",homeId:85,dc:"Chaos,Light",dcs:["Chaos","Light"],tax:0.05,basis:"listing",matBasis:"opt",showCrystals:false,hideOutlier:false,sortKey:"profit",sortDir:-1,query:"",
   worlds:null,sell:null,hist:null,chaos:null,rows:null,expanded:new Set(),tree:new Set(),_best:{},_hops:{}};
 
 function side(res,hq){return res?(hq?res.h:res.n):null;}

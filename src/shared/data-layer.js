@@ -192,15 +192,23 @@ async function runBatches(ids,fn,onProgress){
   await Promise.all(Array.from({length:Math.min(NET.CONCURRENCY,batches.length)},worker));
   return{out,failed,total:batches.length};}
 /* compress aggregated results to only the fields the desk reads (keeps cache small) */
+/* m/a/v are the cheapest listing, the average sale and units a day. w is the
+   world asked for; d is the wide figure - the data centre, or for a region asked
+   for whole (Buy from on Chaos + Light is one "Europe" query) the region, the
+   only tier that answer carries. r is the region tier on its own, which a world
+   answer carries too: what the demand-side reads measure across. */
 function packQ(q){if(!q)return null;const o={};
-  const mw=q.minListing&&q.minListing.world,md=q.minListing&&q.minListing.dc;
+  const pick=(f,t)=>q[f]&&q[f][t];
+  const wide=f=>pick(f,"dc")||pick(f,"region");
+  const num=v=>v==null?null:(typeof v==="number"?v:(v.quantity!=null?v.quantity:null));
+  const mw=pick("minListing","world"),md=wide("minListing"),mr=pick("minListing","region");
   if(mw&&mw.price!=null)o.mw=[mw.price,mw.worldId!=null?mw.worldId:null];
   if(md&&md.price!=null)o.md=[md.price,md.worldId!=null?md.worldId:null];
-  const aw=q.averageSalePrice&&q.averageSalePrice.world,ad=q.averageSalePrice&&q.averageSalePrice.dc;
-  if(aw&&aw.price!=null)o.aw=aw.price;if(ad&&ad.price!=null)o.ad=ad.price;
-  const num=v=>v==null?null:(typeof v==="number"?v:(v.quantity!=null?v.quantity:null));
-  const vw=num(q.dailySaleVelocity&&q.dailySaleVelocity.world),vd=num(q.dailySaleVelocity&&q.dailySaleVelocity.dc);
-  if(vw!=null)o.vw=vw;if(vd!=null)o.vd=vd;
+  if(mr&&mr.price!=null)o.mr=[mr.price,mr.worldId!=null?mr.worldId:null];
+  const aw=pick("averageSalePrice","world"),ad=wide("averageSalePrice"),ar=pick("averageSalePrice","region");
+  if(aw&&aw.price!=null)o.aw=aw.price;if(ad&&ad.price!=null)o.ad=ad.price;if(ar&&ar.price!=null)o.ar=ar.price;
+  const vw=num(pick("dailySaleVelocity","world")),vd=num(wide("dailySaleVelocity")),vr=num(pick("dailySaleVelocity","region"));
+  if(vw!=null)o.vw=vw;if(vd!=null)o.vd=vd;if(vr!=null)o.vr=vr;
   return o;}
 function compressAgg(r){let u=0;if(r.worldUploadTimes)for(const w of r.worldUploadTimes)u=Math.max(u,w.timestamp||0);
   return{h:packQ(r.hq),n:packQ(r.nq),u:u};}
@@ -314,7 +322,7 @@ function trendCss(){if(_trCss)return;_trCss=true;
    depending on which tab you were reading. One rule now, with two flags for the
    two places a tab honestly differs:
 
-   listingOptional - the tab ranks on data-centre sales rather than on the
+   listingOptional - the tab ranks on region-wide sales rather than on the
      cheapest listing, so a rare drop nobody has listed on your world still has a
      real price behind it and is not suspect.
    unsoldCounts - false for either of two reasons. The tab carries its own
@@ -322,7 +330,7 @@ function trendCss(){if(_trCss)return;_trCss=true;
      a dead control: untick "Hide no-sales" and the rows would stay hidden anyway,
      because Hide ⚠ outliers was quietly removing the same ones. Or the tab is
      built on rows that rarely sell at all - Duties and Retainers, where a drop
-     going a month without a sale on the whole data centre is ordinary. There the
+     going a month without a sale across the whole region is ordinary. There the
      row already reads empty across Avg 30d, Expected and Gil/day, so ⚠ tells you
      nothing you cannot see, and since Hide ⚠ outliers is ticked to begin with it
      would quietly hide the rare drops those tabs exist to list. Submersibles
@@ -340,7 +348,8 @@ function isOutlier(now,avg,opts){
 /* The chip's tooltip, so the reason shown always matches the test that fired.
    `where` names the market the sales were read from, when it is not your world.
    It comes back safe to drop straight into a title="" attribute, since `where`
-   is a data centre name off the topology rather than anything the desk typed. */
+   is data centre names off the topology ("Chaos + Light") rather than anything
+   the desk typed. */
 function outlierWhy(now,avg,where){
   const q=s=>s.replace(/"/g,"&quot;");
   if(avg==null)return q("Nothing has sold"+(where?" across "+where:"")+" in 30 days, so there is no real price behind this row");

@@ -57,8 +57,8 @@ tr.detail>td{background:var(--bg2);border-bottom:1px solid var(--line);padding:0
       <div class="slabel">Server</div>
       <div class="field sel"><label for="home">Sell on</label><select id="home"></select></div>
       <div class="field dcwrap"><label>Mats from</label>
-        <input type="hidden" id="dc" value="Chaos">
-        <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos <span class="dccar">&#9662;</span></button>
+        <input type="hidden" id="dc" value="Chaos,Light">
+        <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos + Light <span class="dccar">&#9662;</span></button>
         <div class="dcmenu" id="dcMenu" hidden></div></div>
       <button class="btn primary wide" id="refresh">&#8635; Refresh</button>
     </div>
@@ -89,7 +89,7 @@ tr.detail>td{background:var(--bg2);border-bottom:1px solid var(--line);padding:0
       <div class="hicon">&#128736;&#65039;</div>
       <div>
         <h1><b>Workshop</b></h1>
-        <p class="sub">All <b id="nItems">162</b> Free Company workshop projects &mdash; submersible and airship parts, housing exteriors and aetherial wheels &mdash; costed from turn-ins bought on <b class="dcname">Chaos</b> against what the finished project sells for on <b class="homename">Spriggan</b>. Click a project for its phases and the recipe under every turn-in.</p>
+        <p class="sub">All <b id="nItems">162</b> Free Company workshop projects &mdash; submersible and airship parts, housing exteriors and aetherial wheels &mdash; costed from turn-ins bought on <b class="dcname">Chaos + Light</b> against what the finished project sells for on <b class="homename">Spriggan</b>. Click a project for its phases and the recipe under every turn-in.</p>
       </div>
       <div class="kpis">
         <div class="kpi"><div class="ki">&#129689;</div><div class="kbody"><div class="k">Best profit / project</div><div class="v gil" id="kpiBest">&mdash;</div><div class="s" id="kpiBestName">waiting for data&hellip;</div></div></div>
@@ -101,7 +101,7 @@ tr.detail>td{background:var(--bg2);border-bottom:1px solid var(--line);padding:0
     <details class="howto" data-howto="workshop">
       <summary><span class="hw-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.8 7.9a2.3 2.3 0 0 1 4.4.9c0 1.6-2.2 1.9-2.2 3.2M10 14.4v.1"/></svg></span><span class="hw-title">How this works</span><span class="hw-hint">what Free Company projects cost to build and sell for</span><span class="hw-car">▸</span></summary>
       <div class="hw-body">
-        <div class="hw-sec"><h4>What it works out</h4><p>All 162 Free Company workshop projects (submersible and airship parts, housing exteriors, aetherial wheels), costed from turn-ins bought on your data centre against what the finished project sells for on your world.</p></div>
+        <div class="hw-sec"><h4>What it works out</h4><p>All 162 Free Company workshop projects (submersible and airship parts, housing exteriors, aetherial wheels), costed from turn-ins bought across the data centres in <b>Buy from</b> (your whole region to begin with) against what the finished project sells for on your world.</p></div>
         <div class="hw-sec"><h4>Reading the table</h4><p>Click a project for its phases, each turn-in with how many sets it needs, and the recipe under every craftable turn-in. <b>Precraft-optimised</b> crafts any turn-in cheaper to make than to buy; <b>Buy turn-ins</b> prices them all off the board. Either quality is accepted, so each turn-in is priced at the cheaper of NQ and HQ, or at an NPC's price where one sells it for less.</p></div>
         <div class="hw-sec"><h4>Worth knowing</h4><p>Drafts, company credits and workshop time are not gil, so they are not counted. Big projects sell rarely: a ⚠ marks one with no sales in 30 days, and those are kept out of the headline cards. Shards and crystals are costed but hidden under each recipe; tick <b>Show crystals</b> to list them.</p></div>
       </div>
@@ -165,7 +165,7 @@ const fmt = n => n == null || !isFinite(n) ? "—" : Math.round(n).toLocaleStrin
 const fmtK = n => { if (n == null || !isFinite(n)) return "—"; if (Math.abs(n) >= 1e6) return (n / 1e6).toFixed(2) + "M"; if (Math.abs(n) >= 1e3) return (n / 1e3).toFixed(1) + "k"; return Math.round(n).toString(); };
 const ago = ms => { if (!ms) return "no uploads"; const s = (Date.now() - ms) / 1000; if (s < 3600) return Math.round(s / 60) + "m ago"; if (s < 86400) return Math.round(s / 3600) + "h ago"; return Math.round(s / 86400) + "d ago"; };
 
-let state = {home:"Spriggan",homeId:85,dc:"Chaos",dcs:["Chaos"],tax:0.05,group:"all",hideNo:true,hideOutlier:true,showCrystals:false,query:"",basis:"avg30",matBasis:"opt",
+let state = {home:"Spriggan",homeId:85,dc:"Chaos,Light",dcs:["Chaos","Light"],tax:0.05,group:"all",hideNo:true,hideOutlier:true,showCrystals:false,query:"",basis:"avg30",matBasis:"opt",
   sortKey:"profit",sortDir:-1,worlds:null,sell:null,hist:null,chaos:null,rows:null,expanded:new Set(),tree:new Set(),_best:{},_hops:{}};
 
 function side(res,hq){return res?(hq?res.h:res.n):null;}

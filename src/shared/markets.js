@@ -10,8 +10,7 @@ let WORLD_TOPO=[
     "Dynamis":["Cuchulainn","Golem","Halicarnassus","Kraken","Maduin","Marilith","Rafflesia","Seraph"]}},
   {region:"Europe",dcs:{
     "Chaos":["Cerberus","Louisoix","Moogle","Omega","Phantom","Ragnarok","Sagittarius","Spriggan"],
-    "Light":["Alpha","Lich","Odin","Phoenix","Raiden","Shiva","Twintania","Zodiark"],
-    "Shadow":["Innocence","Pixie","Titania","Tycoon"]}},
+    "Light":["Alpha","Lich","Odin","Phoenix","Raiden","Shiva","Twintania","Zodiark"]}},
   {region:"Japan",dcs:{
     "Elemental":["Aegis","Atomos","Carbuncle","Garuda","Gungnir","Kujata","Tonberry","Typhon"],
     "Gaia":["Alexander","Bahamut","Durandal","Fenrir","Ifrit","Ridill","Tiamat","Ultima"],
@@ -21,6 +20,8 @@ let WORLD_TOPO=[
     "Materia":["Bismarck","Ravana","Sephirot","Sophia","Zurvan"]}}
 ];
 const DEFAULT_HOME="Spriggan";
+/* Shadow was a travel-only overflow data centre, shut in August 2024; Universalis
+   has dropped it, so the baked table above no longer carries it either. */
 /* Universalis also serves the Korean and Chinese services and Square Enix's
    internal test data centres. None of them share a market with us, so they are
    dropped on the way in and never reach a picker. */
@@ -59,6 +60,15 @@ function dcNames(){const o=[];for(const r of liveWorlds())for(const d in r.dcs)o
 function worldsOfDc(dc){for(const r of liveWorlds())if(r.dcs[dc])return r.dcs[dc];return[];}
 function dcOfWorld(w){for(const r of liveWorlds())for(const d in r.dcs)if(r.dcs[d].indexOf(w)>=0)return d;return null;}
 function regionOfDc(dc){for(const r of liveWorlds())if(r.dcs[dc])return r.region;return null;}
+/* Every data centre you can travel to from a world: since data-centre travel
+   inside a region became quick and free, that is the whole region - Chaos and
+   Light from Spriggan. This is what Buy from starts on, and what the tabs that
+   read how an item sells measure across. */
+function travelDcs(world){const d=dcOfWorld(world)||dcOfWorld(DEFAULT_HOME);const r=regionOfDc(d);
+  for(const g of liveWorlds())if(g.region===r)return Object.keys(g.dcs);return d?[d]:[];}
+/* That region as Universalis spells it in a URL ("North-America"), and as words */
+function regionScope(world){const d=dcOfWorld(world)||dcOfWorld(DEFAULT_HOME);const r=regionOfDc(d);return r?r.replace(/\s+/g,"-"):d;}
+function regionLabel(world){return travelDcs(world).join(" + ");}
 function allWorldNames(){const o=[];for(const r of liveWorlds())for(const d in r.dcs)for(const w of r.dcs[d])o.push(w);return o;}
 const dcEsc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
@@ -111,15 +121,16 @@ function normDcs(v){
 }
 function ensureDcs(){
   let a=normDcs(state.dcs!=null?state.dcs:state.dc);
-  if(!a.length){const d=dcOfWorld(state.home)||dcOfWorld(DEFAULT_HOME);a=d?[d]:[dcNames()[0]];}
+  if(!a.length){a=travelDcs(state.home);if(!a.length)a=[dcNames()[0]];}
   state.dcs=a;state.dc=a.join(",");
   return a;
 }
 function dcLabel(){
   const a=(state.dcs&&state.dcs.length)?state.dcs:ensureDcs();
+  /* two or three read better by name - "Chaos + Light" - than as "All Europe" */
+  if(a.length<=3)return a.join(" + ");
   for(const r of liveWorlds()){const ds=Object.keys(r.dcs);
     if(ds.length>1&&ds.length===a.length&&ds.every(d=>a.indexOf(d)>=0))return"All "+r.region;}
-  if(a.length<=3)return a.join(" + ");
   return a.length+" data centres";
 }
 function dcRegions(){const s=[];for(const d of(state.dcs||[])){const r=regionOfDc(d);if(r&&s.indexOf(r)<0)s.push(r);}return s;}
@@ -135,11 +146,21 @@ function mergeMarkets(a,b){const out={};const keys=new Set([...Object.keys(a),..
     out[k]={h:pick(x.h,y.h),n:pick(x.n,y.n),u:Math.max(x.u||0,y.u||0)};}
   return out;}
 
+/* The selection as the scopes Universalis is asked for: a region picked whole is
+   one query rather than one per data centre ("Europe" for Chaos + Light), which
+   halves the lookups and gives one region-wide average and sales rate instead of
+   two to stitch together. Anything less than a whole region stays per DC. */
+function marketScopes(dcs){
+  const out=[],used=new Set();
+  for(const r of liveWorlds()){const ds=Object.keys(r.dcs);
+    if(ds.length>1&&ds.every(d=>dcs.indexOf(d)>=0)){out.push(r.region.replace(/\s+/g,"-"));ds.forEach(d=>used.add(d));}}
+  for(const d of dcs)if(!used.has(d))out.push(d);
+  return out;}
 /* Price ids across every selected data centre and keep the cheapest of each.
-   Two data centres are fetched at a time — Universalis rate-limits hard, and a
+   Two scopes are fetched at a time — Universalis rate-limits hard, and a
    twelve-DC selection would otherwise open sixty parallel requests. */
 async function fetchMarket(ids,onProgress){
-  const dcs=ensureDcs();
+  const dcs=marketScopes(ensureDcs());
   const per=Math.max(1,Math.ceil(ids.length/NET.BATCH_SIZE)),total=per*dcs.length;
   const done=new Array(dcs.length).fill(0);
   const report=()=>{if(onProgress)onProgress(done.reduce((s,n)=>s+n,0),total);};
@@ -191,7 +212,7 @@ let _dcRepaint=null;
 /* Set the selection from anywhere (restore, home-world change, the picker itself). */
 function setDcs(v){
   state.dcs=normDcs(v);
-  if(!state.dcs.length){const d=dcOfWorld(state.home);state.dcs=d?[d]:[];}
+  if(!state.dcs.length)state.dcs=travelDcs(state.home);
   ensureDcs();
   const hid=document.getElementById("dc");if(hid)hid.value=state.dc;
   if(_dcRepaint)_dcRepaint();
@@ -224,9 +245,10 @@ function initDcPicker(onChange){
   function notes(regions){
     const out=[];
     if(regions.length>1)out.push(`<b>Heads up:</b> ${dcEsc(regions.join(", "))} are different physical regions. `+
-      `Data-centre travel only works inside your own region, so those prices are worth watching but not shoppable.`);
-    if(state.dcs.length>=4)out.push(`<b>${state.dcs.length} data centres</b> is ${state.dcs.length}\u00d7 the price lookups \u2014 a big scan will take noticeably longer.`);
-    if(!out.length)out.push("Pick every data centre you can travel to. Materials are priced across all of them, and the cheapest wins.");
+      `Travel between regions is limited, so check you can get there before you shop from them.`);
+    const n=marketScopes(state.dcs).length;
+    if(n>=3)out.push(`<b>${n} lookups</b> per item \u2014 a big scan will take noticeably longer. A whole region ticked counts as one.`);
+    if(!out.length)out.push("Starts on every data centre in your region, since travel between them is quick. Materials are priced across all of them, and the cheapest wins.");
     return out;
   }
   _dcRepaint=paint;paint();
@@ -275,11 +297,12 @@ function buildHomeSelect(sel,selected){
   syncHomeNames();
   return sel.value;
 }
-/* Moving to a world you can't shop from is never what you meant, so follow it. */
+/* Moving to a world you can't shop from is never what you meant, so follow it,
+   to every data centre you can travel to from there. */
 function homeChanged(world){
   state.home=world;syncHomeNames();
   const d=dcOfWorld(world);
-  if(d&&state.dcs.indexOf(d)<0){setDcs([d]);return true;}
+  if(d&&state.dcs.indexOf(d)<0){setDcs(travelDcs(world));return true;}
   syncDcNames();return false;
 }
 

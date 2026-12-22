@@ -218,12 +218,12 @@ const fmt=n=>n==null||!isFinite(n)?"—":Math.round(n).toLocaleString("en-GB");
 const fmtK=n=>{if(n==null||!isFinite(n))return"—";if(Math.abs(n)>=1e6)return(n/1e6).toFixed(2)+"M";if(Math.abs(n)>=1e3)return(n/1e3).toFixed(1)+"k";return Math.round(n).toString();};
 const fmt2=n=>n==null||!isFinite(n)?"—":(n>=100?Math.round(n).toLocaleString("en-GB"):n.toFixed(n>=10?1:2));
 
-let state={home:"Spriggan",homeId:85,dc:"Chaos",dcs:["Chaos"],tax:0.05,cur:CD.currencies[0].id,basis:"avg",
+let state={home:"Spriggan",homeId:85,dc:"Chaos,Light",dcs:["Chaos","Light"],tax:0.05,cur:CD.currencies[0].id,basis:"avg",
   minVel:0.5,query:"",showTribal:false,hideOutlier:true,sortKey:"gpc",sortDir:-1,worlds:null,mkt:null,hist:{},rows:null,gen:0};
 
 function side(res,hq){return res?(hq?res.h:res.n):null;}
 function aggPrice(res,hq,scope){const q=side(res,hq);const m=q&&(scope==="world"?q.mw:q.md);return m&&m[0]!=null?{price:m[0],worldId:m[1]!=null?m[1]:null}:{price:null,worldId:null};}
-function aggAvg(res,hq,scope){const q=side(res,hq);const a=q?(scope==="world"?q.aw:q.ad):null;return a!=null?a:null;}
+function aggAvg(res,hq,scope){const q=side(res,hq);const a=q?(scope==="world"?q.aw:(scope==="region"?(q.ar??q.ad):q.ad)):null;return a!=null?a:null;}
 function aggVel(res,hq,scope){const q=side(res,hq);const d=q?(scope==="world"?q.vw:q.vd):null;return d!=null?d:0;}
 function aggUpload(res){return(res&&res.u)||0;}
 
@@ -329,7 +329,7 @@ function priceRow(e){
   /* 30 days of this world's sales, the median and the pace; the aggregate's own
      short rolling figures only stand in for an item whose history failed to load */
   const h=state.hist[e.i];
-  const avg=h?histAvg(h,hq).avg:(aggAvg(res,hq,"world")??aggAvg(res,hq,"dc"));
+  const avg=h?histAvg(h,hq).avg:(aggAvg(res,hq,"world")??aggAvg(res,hq,"region"));
   const velI=h?vel30(h,hq):velAgg(aggVel(res,hq,"world")),vel=velI.perDay;
   const trendT=trend30(h,hq);
   let basis=null;

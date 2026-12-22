@@ -55,7 +55,7 @@ window.Tour=(function(){
     {sec:"Side panel",title:"The side panel",spot:"side",side:"right",
       body:"Your settings live down here. They change what the list shows. The arrow at the top folds it away for more room."},
     {sec:"Side panel",title:"Your server",spot:"server",focus:"side",side:"right",
-      body:"<b>Sell on</b> is the world you sell on ({home}). <b>Mats from</b> is where materials are priced; tick more data centres to find cheaper ones."},
+      body:"<b>Sell on</b> is the world you sell on ({home}). <b>Mats from</b> is where materials are priced. It starts on every data centre you can travel to ({dc}), and the cheapest wins."},
     {sec:"Side panel",title:"Refresh",spot:"refresh",focus:"side",side:"right",
       body:"Gets live prices. Other tabs do this on their own, but the Dashboard checks over 9,000 items, so it waits for you to press it."},
     {sec:"Side panel",title:"Filters",spot:"filters",focus:"side",side:"right",
@@ -131,14 +131,15 @@ window.Tour=(function(){
     document.head.appendChild(s);
   }
 
-  /* the world the tour prices its example for, and that world's data centre */
+  /* the world the tour prices its example for, the data centres it can travel
+     to (its whole region, which is what Buy from starts on), and its own DC's worlds */
   function where(){
     let home="Spriggan",dc=null;
     try{const s=JSON.parse(localStorage.getItem("gildesk:all:settings")||"null");
       if(s&&typeof s.home==="string"&&s.home)home=s.home;}catch(e){}
     let worlds=[];
-    for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(home)>=0){dc=d;worlds=r.dcs[d];}
-    return {home,dc:dc||"Chaos",worlds:worlds.length?worlds:[home]};
+    for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(home)>=0){dc=Object.keys(r.dcs).join(" + ");worlds=r.dcs[d];}
+    return {home,dc:dc||"Chaos + Light",worlds:worlds.length?worlds:[home]};
   }
   /* The example page wears the Dashboard's real stylesheet and the row-button styles
      the shared modules inject at runtime, lifted from their sources, so it can't

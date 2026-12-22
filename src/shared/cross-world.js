@@ -18,7 +18,7 @@ const XW_LISTINGS=50;
 const XW_DC_FALLBACK=[
   {name:"Aether",region:"North America"},{name:"Primal",region:"North America"},
   {name:"Crystal",region:"North America"},{name:"Dynamis",region:"North America"},
-  {name:"Chaos",region:"Europe"},{name:"Light",region:"Europe"},{name:"Shadow",region:"Europe"},
+  {name:"Chaos",region:"Europe"},{name:"Light",region:"Europe"},
   {name:"Elemental",region:"Japan"},{name:"Gaia",region:"Japan"},
   {name:"Mana",region:"Japan"},{name:"Meteor",region:"Japan"},
   {name:"Materia",region:"Oceania"}];
@@ -82,7 +82,8 @@ const XW={
      centres: one means look at that one, every DC of a region means look at the
      region, anything else is that exact list. A tab with its own Buy from picker
      uses it; any other tab, and the search box, uses the last one set anywhere,
-     and failing that the Sell on world's data centre. */
+     and failing that the Sell on world's whole region, which is where Buy from
+     starts. */
   hasPicker(){try{return!!document.getElementById("dc")&&typeof state!=="undefined"&&!!state;}catch(e){return false;}},
   lastBuyFrom(){try{const a=JSON.parse(localStorage.getItem("gildesk:buyFrom:v1")||"null");
     return Array.isArray(a)?a.filter(d=>typeof d==="string"&&d):[];}catch(e){return[];}},
@@ -97,10 +98,10 @@ const XW={
       const last=XW.lastBuyFrom().filter(d=>known.indexOf(d)>=0);
       if(last.length)return XW.scopeOf(last);
       const home=XW.homeWorld();
-      if(home&&typeof dcOfWorld==="function"){const d=dcOfWorld(home);if(d)return d;}
-      /* the tab shell has no dcOfWorld, but it has the baked world table */
+      if(home&&typeof travelDcs==="function"){const a=travelDcs(home);if(a.length)return XW.scopeOf(a);}
+      /* the tab shell has no travelDcs, but it has the baked world table */
       if(home&&typeof HOME_TOPO!=="undefined")
-        for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(home)>=0)return d;
+        for(const r of HOME_TOPO)for(const d in r.dcs)if(r.dcs[d].indexOf(home)>=0)return XW.scopeOf(Object.keys(r.dcs));
     }catch(e){}
     return null;
   },
@@ -285,7 +286,7 @@ const XW={
        change Buy from and the panel follows it again */
     const p=XW.prefs(),desk=XW.deskScope();
     const kept=p.scope&&(p.desk||null)===(desk||null)?p.scope:null;
-    XW.scope=opts.scope||kept||desk||"Chaos";
+    XW.scope=opts.scope||kept||desk||"Europe";
     if(!XW.scopeOptions().some(o=>o.v===XW.scope))XW.scope=XW.scopeOptions()[0].v;
     XW.paint();
     XW.reload();

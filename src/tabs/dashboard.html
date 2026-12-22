@@ -104,8 +104,8 @@ tr.detail>td{background:var(--bg2);border-bottom:1px solid var(--line);padding:0
       <div class="slabel">Server</div>
       <div class="field sel"><label for="home">Sell on</label><select id="home"></select></div>
       <div class="field dcwrap"><label>Mats from</label>
-        <input type="hidden" id="dc" value="Chaos">
-        <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos <span class="dccar">▾</span></button>
+        <input type="hidden" id="dc" value="Chaos,Light">
+        <button type="button" class="dcbtn" id="dcBtn" title="Choose which data centres to price materials across">Chaos + Light <span class="dccar">▾</span></button>
         <div class="dcmenu" id="dcMenu" hidden></div></div>
       <button class="btn primary wide" id="refresh">↻ Refresh</button>
     </div>
@@ -173,7 +173,7 @@ tr.detail>td{background:var(--bg2);border-bottom:1px solid var(--line);padding:0
     <div class="status" id="status">Loading…</div>
     <div class="startscan" id="startScan" hidden>
       <button class="btn primary" id="startScanGo" type="button">↻ Load live prices</button>
-      <div class="startscan-sub">Prices <b class="nItemsEcho">9,400+</b> items on <b class="homename">Spriggan</b>, with materials from <b class="dcname">Chaos</b>.</div>
+      <div class="startscan-sub">Prices <b class="nItemsEcho">9,400+</b> items on <b class="homename">Spriggan</b>, with materials from <b class="dcname">Chaos + Light</b>.</div>
     </div>
     <div id="errbox"></div>
 
@@ -218,7 +218,7 @@ const ago=ms=>{if(!ms)return"no uploads";const s=(Date.now()-ms)/1000;if(s<3600)
 
 /* the desk opens here, so this tab scans only when Refresh is pressed (see autoLoad) */
 window.MANUAL_SCAN=true;
-let state={home:"Spriggan",homeId:85,dc:"Chaos",dcs:["Chaos"],skipDead:true,tax:0.05,group:"all",hideNo:true,hideOutlier:true,showCrystals:false,query:"",basis:"listing",matBasis:"opt",sellQ:"auto",job:"all",minLvl:1,maxLvl:100,preOnly:false,
+let state={home:"Spriggan",homeId:85,dc:"Chaos,Light",dcs:["Chaos","Light"],skipDead:true,tax:0.05,group:"all",hideNo:true,hideOutlier:true,showCrystals:false,query:"",basis:"listing",matBasis:"opt",sellQ:"auto",job:"all",minLvl:1,maxLvl:100,preOnly:false,
   sortKey:"profit",sortDir:-1,worlds:null,sell:null,hist:null,chaos:null,rows:null,expanded:new Set(),tree:new Set(),_best:{},_hops:{}};
 
 function side(res,hq){return res?(hq?res.h:res.n):null;}
