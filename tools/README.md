@@ -18,15 +18,18 @@ this on its own. It is free for a public repo and needs no key or account.
 
 - **Every Monday** `patch-check.js` looks at when the game data last changed (a new commit to
   ffxiv-datamining's `csv/en`, titled with the patch).
-- **From 10 to 38 days after a patch** it rebakes each week. The wait lets players' loot records
-  build up, and the repeats pick up better rates as they fill in. Outside that window it does nothing.
-- **A clean rebake is pushed to main.** Clean means no WARNING or note, `check-bake.js` passes
-  (every script still parses, and no dataset shrank by more than a quarter), and `smoke.js` passes
-  (every tab opens in a headless browser and draws its table, against made-up prices). The one note it lets
-  through is sectors still waiting on SubmarineTracker's breakpoints, which sorts itself out (see below). If nothing changed, nothing
-  is committed.
-- **Anything else pushes nothing** and opens an issue labelled `rebake` with the log, which GitHub
-  emails you about. Make the fix from [When a human is needed](#when-a-human-is-needed), then either
+- **For 38 days after a patch** it rebakes each week, starting with the first Monday, so new recipes,
+  gathering nodes and shops arrive within days. Submersibles, Duties + Maps and Retainers join in from
+  day 10, once players' loot records have built up; a hotfix does not restart that wait, a new patch
+  does. The repeats pick up better rates as they fill in. After that it does nothing.
+- **A tab that needs a human is held back on its own.** If its builder printed a WARNING or note, or
+  failed, or its data shrank by more than a quarter (half for Duties, which follows market prices),
+  `check-bake.js --hold` puts that tab's data back as it was. The rest is pushed to main, and an issue
+  labelled `rebake`, which GitHub emails you about, says which tabs were held and why. The one note it
+  lets through is sectors still waiting on SubmarineTracker's breakpoints, which sorts itself out (see
+  below). If nothing changed, nothing is committed.
+- **Nothing is pushed** if a download fails, a script in the page no longer parses, or `smoke.js` finds
+  a tab that does not draw its table in a headless browser. That opens the same issue, with the log. Make the fix from [When a human is needed](#when-a-human-is-needed), then either
   run the rebake locally and push, or start the job again. Close the issue once it is sorted; while it
   stays open, later failures are added to it as comments.
 - **To rebake now**, go to the repo's **Actions → Weekly rebake → Run workflow**. That ignores the
@@ -56,6 +59,8 @@ over the first week or two. Rebaking again later simply picks up the better numb
 | Option | What it does |
 | --- | --- |
 | `--offline` | Rebuild from what is already in `tools/.cache/`, without downloading |
+| `--early` | Leave Submersibles, Duties and Retainers as they are, for the first days of a patch |
+| `--keep-going` | A builder that fails leaves its tab as it is instead of stopping the rest |
 | `--reprice` | Ask Universalis again for the Duties and Retainers price check even if the cached prices are under a day old |
 
 Each step can also be run on its own: `fetch-data.js` (add `--missing` to fetch only files not yet

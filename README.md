@@ -13,7 +13,7 @@ subtracts market tax, and ranks everything by what it would genuinely net.
 
 It runs entirely in the browser from one HTML file: nothing to install, no dependencies, no API
 keys, no accounts, no server. It works on every Western, Japanese and Oceanian data centre — pick
-your world, tick the data centres you want materials priced across, and go.
+your world and go: materials are priced across every data centre in your region unless you say otherwise.
 
 ## The idea
 
@@ -52,8 +52,8 @@ intermediates by profit. Material cost defaults to *Precraft-optimised* — anyt
 craft than to buy is costed as crafted, all the way down the tree. Click a row for the full
 crafting tree, buy-vs-craft on every node, and the hours of the day the item sells best.
 
-**Gathering.** Every marketable item a Miner or Botanist pulls from a node, about 730 of them,
-ranked by gil an hour. Set your real gathering rate in the sidebar and it works out what an hour
+**Gathering.** Every marketable item a Miner or Botanist pulls from a node, and every fish a
+Fisher catches with a rod, about 1,890 of them, ranked by gil an hour. Set your real gathering rate in the sidebar and it works out what an hour
 at each node is worth after tax, naming the zone, coordinates, and when timed nodes are next up.
 
 **Currencies.** Pick a currency — tomestones, scrips, seals, variant and deep dungeon potsherds —
@@ -75,7 +75,7 @@ across every world on your picked data centres, and compares the cheapest listin
 what it sells for at home.
 
 **Retainers.** What the four 18-hour exploration ventures bring back that's actually worth
-selling: 26 drops, mostly minions and expensive furnishings, with how often each comes back and
+selling: about 30 drops, mostly minions and expensive furnishings, with how often each comes back and
 at which venture tier. Ten are flagged as available from nowhere else in the game.
 
 **Submersibles.** Set your subs' rank and parts and it works out the build's stats, then ranks
@@ -124,7 +124,7 @@ crowd-sourced drop rates. Responses are cached for 12 minutes; **Refresh** skips
 ## Keeping it current
 
 The baked datasets rebuild themselves: a free GitHub Actions job checks every Monday and rebakes
-from 10 to 38 days after a patch. By hand it's one command:
+for 38 days after a patch, with drop rates joining in from day 10. By hand it's one command:
 
 ```
 node tools/rebake.js

@@ -2,6 +2,40 @@
 
 What changed on [Jikky's Gil Factory](README.md), newest first.
 
+## 24 December 2026
+
+**Ready for Evercold**
+- **Max lvl** on Dashboard and Gathering now follows the data instead of stopping at 100, so level
+  101 to 110 items will show as soon as they are baked. A saved 100 is cleared once; set it again
+  and it sticks.
+- New recipes, gathering nodes and shops now arrive from the first Monday after a patch. Only
+  Submersibles, Duties + Maps and Retainers wait ten days for drop rates, and a hotfix no longer
+  restarts that wait.
+- One tab whose data needs a look no longer holds up all the others.
+- The **new** badge works when the desk is rebaked on a hotfix.
+
+**Prices across a region**
+- The 🌐 panel reads 50 listings for each data centre it covers, so 100 across Europe and 200 across
+  North America, instead of 50 however many worlds it was comparing.
+- Picking data centres in more than one region now says which regions you can travel to from yours.
+
+## 22 December 2026
+
+**The whole region is your market**
+- **Buy from** starts on every data centre in your region, now that hopping between them is quick and
+  free. A saved single data centre was widened to its region once; a mix you picked was left alone.
+- **Duties + Maps**, **Retainers** and **Submersibles** measure averages, trends and sales across the
+  region too.
+- A region ticked whole is one lookup rather than one per data centre, so scans are quicker.
+
+## 4 October 2026
+
+- **Currencies** says how many of a shop's items the filters are hiding, with a button to show them.
+
+## 3 October 2026
+
+- **Trend** reads as a seller everywhere: every rise green, every fall red.
+
 ## 23 September 2026
 
 **Beastmaster's Faded Remnants of Resilience on Currencies**

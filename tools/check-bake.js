@@ -5,14 +5,28 @@
      by more than a quarter
      against the last commit (a source changing its format would show up as a collapse)
      node tools/check-bake.js
+     node tools/check-bake.js --hold   hold back only the datasets that need a human: any that
+        shrank, or whose builder warned or failed (tools/.cache/out/notes.json), go back to the
+        last commit's, index.html is rebuilt, and the rest is checked again. What was held and
+        why goes to tools/.cache/out/held.md, and held=true|false to $GITHUB_OUTPUT
    Exits 1 with the reasons if anything looks wrong. */
 const { execFileSync } = require("child_process");
 const fs = require("fs");
 const vm = require("vm");
-const { ROOT } = require("./lib/common");
-const { INDEX } = require("./build");
+const { ROOT, cached, readJSON } = require("./lib/common");
+const { INDEX, writeSrc, build } = require("./build");
 
-const SHRINK = 0.75;
+/* the least of its old size a count may keep. Duties lists only what sells above a price floor,
+   so it swings with the market (346 to 303 in a month with no patch); the rest barely move */
+const SHRINK = 0.75, SHRINK_OF = { "duty items": 0.5 };
+/* which dataset each count belongs to, and the files in src/data/ each dataset is */
+const DATASET = {
+  "currencies": "currencies", "currency offers": "currencies", "vendor items": "vendors", "vendor NPCs shown": "vendors",
+  "submarine sectors": "submersibles", "sectors with loot": "submersibles", "workshop projects": "workshop", "workshop recipes": "workshop",
+  "duty items": "duties", "maps and portals": "duties", "dashboard crafts": "dashboard", "scrip collectables": "scrips",
+  "flip items": "flips", "gathered items": "gathering", "retainer drops": "retainers", "NPC-sold materials": "vendors",
+};
+const FILES = { vendors: ["vendors.json", "npc-prices.json"] };
 
 /* the shell, and each tab document (one per line of BLOBS) */
 function documents(text) {
@@ -58,8 +72,8 @@ function counts(docs) {
   };
 }
 
-const problems = [];
-const now = documents(fs.readFileSync(INDEX, "utf8"));
+const problems = [], shrunk = {};
+let now = documents(fs.readFileSync(INDEX, "utf8"));
 
 for (const [doc, html] of Object.entries(now)) {
   const re = /<script>([\s\S]*?)<\/script>/g;
@@ -73,14 +87,37 @@ for (const [doc, html] of Object.entries(now)) {
   }
 }
 
+const HOLD = process.argv.includes("--hold");
 let before = null;
 try { before = documents(execFileSync("git", ["show", "HEAD:index.html"], { cwd: ROOT, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 })); }
 catch (e) { console.log("  (no committed index.html to compare against)"); }
 const a = counts(now), b = before && counts(before);
 for (const k of Object.keys(a)) {
   console.log(`  ${k.padEnd(18)} ${b ? String(b[k]).padStart(5) + " -> " : ""}${a[k]}`);
-  if (!a[k]) problems.push(`${k}: none left`);
-  else if (b && a[k] < b[k] * SHRINK) problems.push(`${k}: dropped from ${b[k]} to ${a[k]}`);
+  const why = !a[k] ? `${k}: none left` : b && a[k] < b[k] * (SHRINK_OF[k] || SHRINK) ? `${k}: dropped from ${b[k]} to ${a[k]}` : null;
+  if (!why) continue;
+  if (HOLD && b && b[k]) (shrunk[DATASET[k]] = shrunk[DATASET[k]] || []).push(why);
+  else problems.push(why);
+}
+
+/* ---- put back the datasets that need a human, and let the rest through ---- */
+if (HOLD) {
+  const held = {}, notesFile = cached("out/notes.json"), heldFile = cached("out/held.md");
+  const notes = fs.existsSync(notesFile) ? readJSON(notesFile) : {};
+  for (const why of [notes, shrunk]) for (const d in why) held[d] = (held[d] || []).concat(why[d]);
+  fs.rmSync(heldFile, { force: true });
+  if (Object.keys(held).length) {
+    for (const d in held) for (const f of FILES[d] || [d + ".json"])
+      writeSrc("data/" + f, execFileSync("git", ["show", "HEAD:src/data/" + f], { cwd: ROOT, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }));
+    fs.writeFileSync(INDEX, build());
+    now = documents(fs.readFileSync(INDEX, "utf8"));
+    const c = counts(now);
+    for (const k in DATASET) if (held[DATASET[k]] && b && c[k] !== b[k]) problems.push(`${k}: could not be put back (${c[k]}, was ${b[k]})`);
+    const text = Object.entries(held).map(([d, why]) => `${d}\n` + why.map(w => "  " + w).join("\n")).join("\n");
+    fs.writeFileSync(heldFile, text + "\n");
+    console.log("\nheld back, left as last committed:\n  " + text.replace(/\n/g, "\n  "));
+  }
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `held=${Object.keys(held).length > 0}\n`);
 }
 
 if (problems.length) {

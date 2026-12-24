@@ -411,7 +411,7 @@ document.getElementById("nodesHr").addEventListener("change",()=>{state.nodesHr=
 document.getElementById("swings").addEventListener("change",()=>{state.swings=num("swings",1,6);recompute();});
 document.getElementById("perSwing").addEventListener("change",()=>{state.perSwing=num("perSwing",0.1,2);recompute();});
 document.getElementById("minLvl").addEventListener("change",e=>{state.minLvl=+e.target.value||1;rerender();});
-document.getElementById("maxLvl").addEventListener("change",e=>{state.maxLvl=+e.target.value||100;rerender();});
+document.getElementById("maxLvl").addEventListener("change",e=>{state.maxLvl=+e.target.value||state.lvlCap;rerender();});
 document.getElementById("refresh").addEventListener("click",load);
 document.querySelectorAll("thead th[data-k]").forEach(th=>{
   if(th.style.cursor==="default")return;
@@ -427,8 +427,9 @@ document.querySelectorAll("thead th[data-k]").forEach(th=>{
 (function(){
   const SKEY="gildesk:gathering:settings";
   function collect(){const s={};document.querySelectorAll("select[id],input[id]").forEach(el=>{
-    if(el.id==="search")return;s[el.id]=el.type==="checkbox"?el.checked:el.value;});return s;}
+    if(el.id==="search"||atLevelCap(el))return;s[el.id]=el.type==="checkbox"?el.checked:el.value;});return s;}
   document.addEventListener("change",()=>{try{localStorage.setItem(SKEY,JSON.stringify(collect()));}catch(e){}});
+  initLevelCap(GATHER.flatMap(g=>g.nodes.map(n=>n.lv||0)));
   try{const s=JSON.parse(localStorage.getItem(SKEY)||"{}");
     for(const[id,v]of Object.entries(s)){const el=document.getElementById(id);if(!el)continue;
       if(el.type==="checkbox")el.checked=!!v;

@@ -1,7 +1,9 @@
 # Keeps the desk's baked game data current after each patch.
-# Every Monday it checks for new game data. From 10 to 38 days after a patch it rebakes,
-# checks the result and pushes it to main. If the rebake needs a human (a warning, a note
-# or a failed check) nothing is pushed and an issue labelled "rebake" says why.
+# Every Monday it checks for new game data. For 38 days after a patch it rebakes, checks the
+# result and pushes it to main; the loot tabs (Submersibles, Duties, Retainers) join in from
+# day 10, once players' records have built up. A tab whose data needs a human (a warning, a
+# note, or a sudden shrink) is held back as it was while the rest go out, and an issue
+# labelled "rebake" says why. If the page itself is broken nothing is pushed at all.
 # Actions → Weekly rebake → Run workflow rebakes straight away. See tools/README.md.
 name: Weekly rebake
 
@@ -51,16 +53,12 @@ jobs:
           PATCH: ${{ steps.due.outputs.patch }}   # the Dashboard "new" badge
         run: |
           set -o pipefail
-          node tools/rebake.js 2>&1 | tee rebake.log
-          # sectors waiting on SubmarineTracker's breakpoints sort themselves out; every other note needs a human
-          if grep -E "WARNING|note:" rebake.log | grep -v "no breakpoints in SubmarineTracker yet" > /dev/null; then
-            echo "::error::The rebake printed a WARNING or note, so it needs a human. Nothing was pushed."
-            exit 1
-          fi
+          node tools/rebake.js --keep-going ${{ steps.due.outputs.early == 'true' && '--early' || '' }} 2>&1 | tee rebake.log
 
-      - name: Check the result
+      - name: Check the result, and hold back any tab that needs a human
+        id: check
         if: steps.due.outputs.rebake == 'true'
-        run: node tools/check-bake.js 2>&1 | tee -a rebake.log; exit ${PIPESTATUS[0]}
+        run: node tools/check-bake.js --hold 2>&1 | tee -a rebake.log; exit ${PIPESTATUS[0]}
 
       # outside the repo, which has no package.json on purpose
       - name: Install Playwright
@@ -94,14 +92,23 @@ jobs:
           git push origin HEAD:main   # GitHub Pages rebuilds from this push on its own
 
       - name: Open an issue
-        if: failure()
+        if: ${{ !cancelled() && (failure() || steps.check.outputs.held == 'true') }}
         env:
+          FAILED: ${{ failure() }}
           PATCH: ${{ steps.due.outputs.patch || 'the latest game data' }}
           GUIDE: ${{ github.server_url }}/${{ github.repository }}/blob/main/tools/README.md#when-a-human-is-needed
         run: |
           RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           {
-            echo "The weekly rebake for **$PATCH** stopped and pushed nothing."
+            if [ "$FAILED" = "true" ]; then
+              echo "The weekly rebake for **$PATCH** stopped and pushed nothing."
+            else
+              echo "The weekly rebake for **$PATCH** went out, except for these tabs, which keep their old data until someone looks:"
+              echo
+              echo '```'
+              cat tools/.cache/out/held.md
+              echo '```'
+            fi
             echo
             echo "Run: $RUN"
             echo

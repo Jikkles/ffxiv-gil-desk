@@ -499,7 +499,7 @@ document.getElementById("hideNo").addEventListener("change",e=>{state.hideNo=e.t
 document.getElementById("sq").addEventListener("change",e=>{state.sellQ=e.target.value;if(state.rows){compute();render();}});
 document.getElementById("job").addEventListener("change",e=>{state.job=e.target.value;render();});
 document.getElementById("minLvl").addEventListener("change",e=>{state.minLvl=+e.target.value||1;render();});
-document.getElementById("maxLvl").addEventListener("change",e=>{state.maxLvl=+e.target.value||100;render();});
+document.getElementById("maxLvl").addEventListener("change",e=>{state.maxLvl=+e.target.value||state.lvlCap;render();});
 document.getElementById("preOnly").addEventListener("change",e=>{state.preOnly=e.target.checked;render();});
 document.getElementById("hideOutlier").addEventListener("change",e=>{state.hideOutlier=e.target.checked;render();});
 document.getElementById("showCrystals").addEventListener("change",e=>{state.showCrystals=e.target.checked;render();});
@@ -520,7 +520,7 @@ document.getElementById("status").innerHTML="";syncStartScan();
 (function(){
   const SKEY="gildesk:all:settings";
   function collect(){const s={};document.querySelectorAll("select[id],input[id]").forEach(el=>{
-    if(el.id==="search"||el.type==="button")return;
+    if(el.id==="search"||el.type==="button"||atLevelCap(el))return;
     s[el.id]=el.type==="checkbox"?el.checked:el.value;});return s;}
   function saveSettings(){try{localStorage.setItem(SKEY,JSON.stringify(collect()));}catch(e){}}
   function restoreSettings(){try{const s=JSON.parse(localStorage.getItem(SKEY)||"{}");
@@ -537,6 +537,7 @@ document.getElementById("status").innerHTML="";syncStartScan();
   }catch(e){}}
   document.addEventListener("change",()=>saveSettings());
   document.addEventListener("click",e=>{if(e.shiftKey&&e.target&&e.target.id==="refresh"){Cache.clear();state.fullScan=true;setStatus("Cache cleared \u00b7 rescanning every item, dead ones included\u2026");}},true);
+  initLevelCap(DATA.finished.map(f=>f.lvl));
   restoreSettings();syncDcNames();syncHomeNames();
   {const m=document.getElementById("costMode");if(m)m.textContent=state.matBasis==="buyall"?"buy-all":"optimised";}
   /* v12: delegated row expansion — no full re-render per click */

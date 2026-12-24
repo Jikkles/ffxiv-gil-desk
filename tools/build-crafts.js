@@ -19,7 +19,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
-const { OUT, ROOT, need, readJSON, items, marketable, latestGameData } = require("./lib/common");
+const { OUT, ROOT, need, readJSON, items, marketable, latestGameData, basePatch, samePatch } = require("./lib/common");
 
 const JOBS = { 8: "CRP", 9: "BSM", 10: "ARM", 11: "GSM", 12: "LTW", 13: "WVR", 14: "ALC", 15: "CUL" };
 
@@ -40,12 +40,14 @@ function loadCatLabel() {
     try { patch = (await latestGameData()).patch; }
     catch (e) { console.log(`  note: could not look up the patch (${e.message}), so no "new" badges change`); }
   }
-  /* the badge reads "new <patch>", so only a patch number will do: a commit titled
-     anything else (latestGameData falls back to "new game data") leaves the badges alone */
-  if (patch && !/^\d+\.\d+[a-z]?$/.test(patch)) {
+  /* the badge reads "new <patch>", so only a patch number will do, and a hotfix (8.0h1)
+     counts as the patch it fixes: a commit titled anything else (latestGameData falls back
+     to "new game data") leaves the badges alone */
+  if (patch && !basePatch(patch)) {
     console.log(`  "${patch}" is not a patch number, so no "new" badges change`);
     patch = null;
   }
+  if (patch) patch = basePatch(patch);
 
   const I = items();
   const catLabel = loadCatLabel();
@@ -61,7 +63,9 @@ function loadCatLabel() {
   const dashText0 = fs.readFileSync(dashFile, "utf8"), oldDash = JSON.parse(dashText0);
   /* parsing puts numeric keys in ascending order, so the names map's own order is read off the text */
   const oldNameOrder = [...dashText0.slice(dashText0.lastIndexOf('"names"')).matchAll(/"(\d+)"\s*:/g)].map(m => +m[1]);
-  const knownMax = Math.max(...oldDash.finished.map(f => f.id));
+  /* past the newest item from before this patch: ones an earlier rebake already tagged with it do
+     not count, or an item Teamcraft adds a week late with a lower id would miss its badge */
+  const knownMax = Math.max(...oldDash.finished.filter(f => !(patch && samePatch(f.patch, patch))).map(f => f.id));
   const nameOf = id => (I[id] && I[id].n) || oldDash.names[id] || null;
   const maxRlvl = id => Math.max(...byResult.get(id).map(r => r.rlvl || r.lvl || 0));
   const byLevelThenId = (a, b) => maxRlvl(b) - maxRlvl(a) || b - a;
@@ -92,7 +96,7 @@ function loadCatLabel() {
     if (usedAsIngredient.has(id)) f.pre = 1;
     let tag = old && old.patch;
     if (patch) {
-      if (tag && tag !== patch) { tag = null; untagged++; }
+      if (tag && !samePatch(tag, patch)) { tag = null; untagged++; }
       if (!old && id > knownMax) { tag = patch; tagged++; }
     }
     if (tag) f.patch = tag;

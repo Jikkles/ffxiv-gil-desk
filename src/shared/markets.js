@@ -146,6 +146,14 @@ function mergeMarkets(a,b){const out={};const keys=new Set([...Object.keys(a),..
     out[k]={h:pick(x.h,y.h),n:pick(x.n,y.n),u:Math.max(x.u||0,y.u||0)};}
   return out;}
 
+/* Where a world can shop outside its own region, for the Buy from note. North America and
+   Europe opened to each other on 1 December 2026, which Square Enix calls temporary; if that
+   ends, this is the line to change. */
+function regionTravel(world){
+  const r=regionOfDc(dcOfWorld(world));
+  if(r==="Europe"||r==="North America")return`From ${r} you can travel to ${r==="Europe"?"North America":"Europe"} (temporarily) and Oceania, but not Japan.`;
+  if(r==="Japan")return"From Japan you can travel to Oceania, but not North America or Europe.";
+  return"Travel between regions is limited, so check you can get there before you shop from them.";}
 /* The selection as the scopes Universalis is asked for: a region picked whole is
    one query rather than one per data centre ("Europe" for Chaos + Light), which
    halves the lookups and gives one region-wide average and sales rate instead of
@@ -244,8 +252,7 @@ function initDcPicker(onChange){
   }
   function notes(regions){
     const out=[];
-    if(regions.length>1)out.push(`<b>Heads up:</b> ${dcEsc(regions.join(", "))} are different physical regions. `+
-      `Travel between regions is limited, so check you can get there before you shop from them.`);
+    if(regions.length>1)out.push(`<b>Heads up:</b> ${dcEsc(regions.join(", "))} are different physical regions. `+regionTravel(state.home));
     const n=marketScopes(state.dcs).length;
     if(n>=3)out.push(`<b>${n} lookups</b> per item \u2014 a big scan will take noticeably longer. A whole region ticked counts as one.`);
     if(!out.length)out.push("Starts on every data centre in your region, since travel between them is quick. Materials are priced across all of them, and the cheapest wins.");

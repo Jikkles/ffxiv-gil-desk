@@ -7,7 +7,8 @@ const XW_KEY="gildesk:xw:v1";
 const XW_TTL=5*60*1000;
 const XW_DC_TTL=24*60*60*1000;
 /* The cheapest N listings across the whole scope — not per world, which is what
-   sets this number. A DC is eight worlds, so 50 leaves roughly six listings each;
+   sets this number. A DC is eight worlds, so 50 leaves roughly six listings each,
+   and a region is asked for 50 per DC in it (100 for Europe, 200 for North America);
    go much lower and the pricier worlds fall off the bottom entirely and the table
    stops being a comparison. The panel says when it hits this wall, since "units
    listed" is a floor rather than the true depth once it does. */
@@ -172,15 +173,19 @@ const XW={
     return out;
   },
 
+  /* how many listings to ask a scope for: XW_LISTINGS for a world or a DC, that per DC for a region */
+  wall(scope){
+    const n=(XW.dcs||XW_DC_FALLBACK).filter(d=>xregion(d.region)===xregion(scope)).length;
+    return XW_LISTINGS*Math.max(1,n);},
   async fetchItem(id,scope){
     const parts=XW.parts(scope);
     if(parts.length>1)return XW.merge(await Promise.all(parts.map(p=>XW.fetchItem(id,p))));
-    const ck=`xw:${scope}:${id}`;
+    const ck=`xw:${scope}:${id}`,wall=XW.wall(scope);
     const hit=XW.cacheGet(ck,XW_TTL);
     if(hit)return hit;
     /* "North America" is North-America to the API; worlds and DCs have no spaces */
     const url=`https://universalis.app/api/v2/${encodeURIComponent(scope.replace(/\s+/g,"-"))}/${id}`
-      +`?listings=${XW_LISTINGS}&entries=8`;
+      +`?listings=${wall}&entries=8`;
     const r=await XW.fetch(url);
     /* the wider search can offer things that never reach the market board */
     if(r.status===400||r.status===404)
@@ -202,7 +207,7 @@ const XW={
       vel:it.regularSaleVelocity!=null?it.regularSaleVelocity:null,
       upload:it.lastUploadTime||0,
       /* whether the listing wall was cut short — units available is a floor if so */
-      capped:(it.listings||[]).length>=XW_LISTINGS,
+      capped:(it.listings||[]).length>=wall,wall,
       recent:(it.recentHistory||[]).slice(0,8).map(h=>({p:h.pricePerUnit,q:h.quantity,hq:!!h.hq,
         w:h.worldName||null,t:(h.timestamp||0)*1000}))};
     XW.cacheSet(ck,packed,XW_TTL);
@@ -222,7 +227,7 @@ const XW={
       avg:wavg("avg"),avgNQ:wavg("avgNQ"),avgHQ:wavg("avgHQ"),
       vel:list.some(d=>d.vel!=null)?vel:null,
       upload:Math.max(0,...list.map(d=>d.upload||0)),
-      capped:list.some(d=>d.capped),
+      capped:list.some(d=>d.capped),wall:list.reduce((s,d)=>s+(d.wall||XW_LISTINGS),0),
       recent:[].concat(...list.map(d=>d.recent||[])).sort((a,b)=>b.t-a.t).slice(0,8)};
   },
 
@@ -402,7 +407,7 @@ const XW={
     let plead;
     if(plan.short){
       plead=`<b class="warn">Only ${xfmt(plan.filled)} listed</b> across ${xesc(XW.scopeLabel())} — ${xfmt(plan.short)} short of ${xfmt(want)}.
-        ${d.capped?`<span class="xw-dim">(listing wall capped at ${XW_LISTINGS} — there may be more)</span>`:""}`;
+        ${d.capped?`<span class="xw-dim">(listing wall capped at ${d.wall||XW_LISTINGS} — there may be more)</span>`:""}`;
     }else if(plan.worlds.length===1){
       plead=`All ${xfmt(want)} from <b>${xesc(plan.worlds[0].world)}</b> for <b class="gil">${xfmt(plan.cost)}</b> gil
         <span class="xw-dim">· ${xfmt(plan.cost/want)} each</span>`;
@@ -483,7 +488,7 @@ const XW={
         </tr></thead><tbody>${trs}</tbody></table></div>
       ${recent}
       <div class="xw-foot">Click a world to see its individual listings.
-        ${d.capped?`Only the ${XW_LISTINGS} cheapest listings are read, so “units” is a floor.`:""}
+        ${d.capped?`Only the ${d.wall||XW_LISTINGS} cheapest listings are read, so “units” is a floor.`:""}
         Prices are whatever Universalis was last told — cross-check in game before a long trip.</div>`;
   },
 

@@ -69,17 +69,31 @@ function encodeIndex(m) {
 
 /* ---- the patch the game data is on ----
    A patch shows up as a new commit to ffxiv-datamining's csv/en folder, titled with the
-   patch ("7.56 (#117)"). The title is kept to plain characters: it ends up in a commit
-   message, an issue and a badge on the page. */
+   patch ("7.56 (#117)"), and each of its hotfixes as another ("7.56h1"). Housekeeping commits
+   ("update submodules", "TC 7.25") are passed over: they are not a patch.
+     patch  the newest title, hotfix and all; kept to plain characters, since it ends up in a
+            commit message, an issue and a badge on the page
+     when   when that newest commit landed
+     since  when the patch it belongs to first landed, so a hotfix does not restart the clock */
+const PATCH_RE = /^(\d+\.\d+)[a-z]?(h\d+)?\b/;
+/* "7.56h1" -> "7.56"; null for anything that is not a patch number */
+const basePatch = title => { const m = PATCH_RE.exec(title || ""); return m ? m[1] : null; };
+/* "7.5" and "7.50" are one patch */
+const samePatch = (a, b) => basePatch(a) !== null && basePatch(b) !== null && +basePatch(a) === +basePatch(b);
+function readPatches(commits) {
+  if (!commits.length) throw new Error("ffxiv-datamining has no commits under csv/en — has the folder moved?");
+  const title = c => c.commit.message.split("\n")[0].replace(/\s*\(#\d+\)/g, "").replace(/[^\w .-]/g, "").trim();
+  const date = c => new Date(c.commit.committer.date);
+  const latest = commits.find(c => basePatch(title(c))) || commits[0], patch = title(latest) || "new game data";
+  const first = commits.filter(c => samePatch(title(c), patch)).pop() || latest;
+  return { patch, when: date(latest), since: date(first) };
+}
 async function latestGameData() {
   const headers = { "User-Agent": "ffxiv-gil-desk-rebake", Accept: "application/vnd.github+json" };
   if (process.env.GH_TOKEN) headers.Authorization = "Bearer " + process.env.GH_TOKEN;
-  const r = await fetch("https://api.github.com/repos/xivapi/ffxiv-datamining/commits?path=csv/en&per_page=1", { headers });
+  const r = await fetch("https://api.github.com/repos/xivapi/ffxiv-datamining/commits?path=csv/en&per_page=40", { headers });
   if (!r.ok) throw new Error("GitHub API " + r.status + " asking for the latest game data commit");
-  const [latest] = await r.json();
-  if (!latest) throw new Error("ffxiv-datamining has no commits under csv/en — has the folder moved?");
-  const patch = latest.commit.message.split("\n")[0].replace(/\s*\(#\d+\)/g, "").replace(/[^\w .-]/g, "").trim() || "new game data";
-  return { patch, when: new Date(latest.commit.committer.date) };
+  return readPatches(await r.json());
 }
 
 /* ---- a price check against Universalis ----
@@ -124,4 +138,4 @@ async function regionPrices(scope, ids) {
   return res;
 }
 
-module.exports = { ROOT, CACHE, OUT, cached, need, readJSON, writeJSON, sheet, items, marketable, decodeIndex, encodeIndex, latestGameData, regionPrices };
+module.exports = { ROOT, CACHE, OUT, cached, need, readJSON, writeJSON, sheet, items, marketable, decodeIndex, encodeIndex, latestGameData, readPatches, basePatch, samePatch, regionPrices };

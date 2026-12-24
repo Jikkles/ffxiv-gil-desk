@@ -61,6 +61,7 @@ for (const r of itemRows) {
   const g = +r["#"].split(".")[0], job = crafterGroups.indexOf(g), id = +r.Item;
   if (job < 0 || !id) continue;
   const rw = reward[r.CollectablesShopRewardScrip], type = rw && SCRIP_OF[+rw.Currency];
+  if (!type && rw && +rw.Currency && +rw.HighReward) warn.push(`WARNING: crafted collectables pay scrip index ${rw.Currency}, which is not in SCRIP_OF`);
   if (!type) continue;
   if (!recipeOf.has(id)) { warn.push(`WARNING: collectable ${I[id] ? I[id].n : id} has no recipe in Teamcraft's data`); continue; }
   const tree = node(id, 1, new Set());
@@ -98,4 +99,4 @@ writeJSON(path.join(OUT, "SCRIPS.json"), { exchanges, collectibles, materia });
 const count = t => collectibles.filter(c => c.scripType === t).length;
 console.log(`  Scrips  ${collectibles.length} collectables (${count("purple")} purple, ${count("orange")} orange), ${materia.length} materia`
   + Object.entries(exchanges).map(([t, e]) => `\n    ${t}: grade ${e.grade} at ${e.materiaCost}, ${e.offers.length} materia offers`).join("")
-  + (warn.length ? "\n  " + warn.join("\n  ") : ""));
+  + (warn.length ? "\n  " + [...new Set(warn)].join("\n  ") : ""));

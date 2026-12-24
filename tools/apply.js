@@ -9,14 +9,19 @@
      Item.csv so a renamed item, or one an old bake named after its shop, is put right
    - RECIPE_INDEX: rebuilt whole from Teamcraft's recipes, so new crafts get their
      simulator link
-   Nothing else in src/ is touched. */
+   Nothing else in src/ is touched.
+     node tools/apply.js --partial   a dataset with no output (skipped, or its builder failed)
+                                     keeps what src/data/ already has, instead of being an error */
 const fs = require("fs");
-const { OUT, need, readJSON, items, marketable, decodeIndex, encodeIndex } = require("./lib/common");
+const { cached, need, readJSON, items, marketable, decodeIndex, encodeIndex } = require("./lib/common");
 const { INDEX, readSrc, writeSrc, build } = require("./build");
 const { formatJSON, minifyJSON } = require("./lib/json-text");
 
 const I = items();
 const report = [];
+const partial = process.argv.includes("--partial");
+const built = file => !partial || fs.existsSync(cached("out/" + file));
+const output = (file, none) => built(file) ? readJSON(need("out/" + file)) : none;
 
 /* ---- each tab's data ---- */
 for (const [tab, name, file, dataName] of [["currencies", "CD", "CURRENCIES.json"], ["vendors", "VD", "VENDORS.json"],
@@ -27,6 +32,7 @@ for (const [tab, name, file, dataName] of [["currencies", "CD", "CURRENCIES.json
   const html = readSrc(`tabs/${tab}.html`);
   if (![`json`, `pack`].some(kind => html.includes(`const ${name} = /*@${kind} ${data}*/null;`)))
     throw new Error(`src/tabs/${tab}.html has no "const ${name} = /*@json ${data}*/null;" (or /*@pack …*/) line to fill`);
+  if (!built(file)) { report.push(`${tab.padEnd(12)} ${name.padEnd(5)} left as it was`); continue; }
   /* read as text, not parsed and re-written: the Dashboard catalogue's key order is part of the file */
   const text = fs.readFileSync(need("out/" + file), "utf8");
   JSON.parse(text);
@@ -37,7 +43,7 @@ for (const [tab, name, file, dataName] of [["currencies", "CD", "CURRENCIES.json
 }
 
 /* ---- the NPC price index, which the shell hands to every crafting tab ---- */
-{
+if (built("NPC_PRICES.json")) {
   if (!readSrc("index.html").includes("const NPC_PRICES = /*@json data/npc-prices.json*/null;"))
     throw new Error('src/index.html has no "const NPC_PRICES = /*@json data/npc-prices.json*/null;" line to fill');
   const text = fs.readFileSync(need("out/NPC_PRICES.json"), "utf8");
@@ -49,11 +55,11 @@ for (const [tab, name, file, dataName] of [["currencies", "CD", "CURRENCIES.json
 }
 
 /* ---- icons and search names for everything those tabs show ---- */
-const SUB = readJSON(need("out/SUB.json")), WS = readJSON(need("out/WS.json")), DUTY = readJSON(need("out/DUTY.json"));
-const CUR = readJSON(need("out/CURRENCIES.json")), VEN = readJSON(need("out/VENDORS.json"));
-const DASH = readJSON(need("out/DASHBOARD.json"));
-const SCRIPS = readJSON(need("out/SCRIPS.json")), FLIPS = readJSON(need("out/FLIPS.json")), RET = readJSON(need("out/RETAINERS.json"));
-const GATHER = readJSON(need("out/GATHERING.json"));
+const SUB = output("SUB.json", { names: {} }), WS = output("WS.json", { names: {} }), DUTY = output("DUTY.json", { items: [] });
+const CUR = output("CURRENCIES.json", { items: {}, currencies: [] }), VEN = output("VENDORS.json", { r: [] });
+const DASH = output("DASHBOARD.json", { finished: [], names: {} });
+const SCRIPS = output("SCRIPS.json", { materia: [], collectibles: [] }), FLIPS = output("FLIPS.json", []), RET = output("RETAINERS.json", []);
+const GATHER = output("GATHERING.json", []);
 const treeIds = n => [n.id, ...(n.ings || []).flatMap(treeIds)];
 const shown = new Set([
   ...Object.keys(CUR.items).map(Number),

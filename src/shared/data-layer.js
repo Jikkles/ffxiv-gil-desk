@@ -182,6 +182,14 @@ const Busy={
   }
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",Busy.watch);else Busy.watch();
+/* The level the Min/Max lvl boxes run to: the highest the baked data holds, rounded up to
+   the ten the game caps at, so an expansion's items show the day they are baked. A Max lvl
+   left at the cap is not saved (see each tab's collect), or it would still say 100 at 110. */
+function initLevelCap(levels){
+  let top=100;for(const l of levels)if(l>top)top=l;
+  const cap=Math.ceil(top/10)*10,lo=document.getElementById("minLvl"),hi=document.getElementById("maxLvl");
+  lo.max=hi.max=hi.value=cap;state.maxLvl=state.lvlCap=cap;}
+function atLevelCap(el){return el.id==="maxLvl"&&(+el.value||state.lvlCap)>=state.lvlCap;}
 function hashIds(ids){let h=0;for(const id of ids)h=(h*31+id)>>>0;return ids.length+"-"+h.toString(36);}
 async function runBatches(ids,fn,onProgress){
   const batches=[];for(let i=0;i<ids.length;i+=NET.BATCH_SIZE)batches.push(ids.slice(i,i+NET.BATCH_SIZE));

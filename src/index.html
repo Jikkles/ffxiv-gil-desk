@@ -656,6 +656,20 @@ function buyFromWholeRegion(){
     localStorage.setItem(V,"1");
   }catch(e){}
 }
+/* Dashboard and Gathering used to save Max lvl even when nobody had touched it, so every
+   desk already opened carries a 100 that would hide an expansion's 101-110 items. Once only,
+   that 100 is dropped and the box follows the data; set it to 100 again and that sticks. */
+function maxLevelFollowsData(){
+  const V="gildesk:lvlCap:v1";
+  try{
+    if(localStorage.getItem(V))return;
+    for(const t of ["all","gathering"]){
+      const key="gildesk:"+t+":settings";let s=null;
+      try{s=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
+      if(s&&typeof s==="object"&&+s.maxLvl===100){delete s.maxLvl;localStorage.setItem(key,JSON.stringify(s));}}
+    localStorage.setItem(V,"1");
+  }catch(e){}
+}
 /* Hide ⚠ outliers now starts ticked, since the unticked board was topped by
    listings at 999,999,999 gil. A tab saves every checkbox it has, so a desk
    that had already been opened would keep the old unticked state for ever.
@@ -679,7 +693,7 @@ function outliersHiddenByDefault(){
   }catch(e){}
 }
 /* a first visit that picks a world goes straight into the tour */
-pickHomeWorld().then(picked=>{seedHomeWorld();buyFromWholeRegion();outliersHiddenByDefault();activate(keyFromHash()||"all");if(picked)Tour.start();});
+pickHomeWorld().then(picked=>{seedHomeWorld();buyFromWholeRegion();maxLevelFollowsData();outliersHiddenByDefault();activate(keyFromHash()||"all");if(picked)Tour.start();});
 </script>
 </body>
 </html>
