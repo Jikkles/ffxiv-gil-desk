@@ -94,13 +94,13 @@ jobs:
       - name: Open an issue
         if: ${{ !cancelled() && (failure() || steps.check.outputs.held == 'true') }}
         env:
-          FAILED: ${{ failure() }}
+          JOB_STATUS: ${{ job.status }}
           PATCH: ${{ steps.due.outputs.patch || 'the latest game data' }}
           GUIDE: ${{ github.server_url }}/${{ github.repository }}/blob/main/tools/README.md#when-a-human-is-needed
         run: |
           RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           {
-            if [ "$FAILED" = "true" ]; then
+            if [ "$JOB_STATUS" = "failure" ]; then
               echo "The weekly rebake for **$PATCH** stopped and pushed nothing."
             else
               echo "The weekly rebake for **$PATCH** went out, except for these tabs, which keep their old data until someone looks:"
