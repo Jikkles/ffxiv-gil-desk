@@ -11,24 +11,38 @@
   ],
   "items": [
     {
+      "i": 33850,
+      "n": "A Better Tomorrow Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {
+          "g": "Treasure maps",
+          "p": "Gliderskin or Zonureskin map",
+          "f": "treasure coffer",
+          "pct": 2.755,
+          "n": 8530
+        }
+      ]
+    },
+    {
       "i": 21283,
       "n": "A Father's Pride Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.795,"n":14966},
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.799,"n":15020},
         {
           "g": "Map portals",
           "p": "The Shifting Altars of Uznair",
           "f": "portal chest",
-          "pct": 0.658,
-          "n": 37395
+          "pct": 0.656,
+          "n": 37508
         },
         {
           "g": "Treasure maps",
           "p": "Gaganaskin or Gazelleskin map",
           "f": "treasure coffer",
           "pct": 0.034,
-          "n": 14823
+          "n": 14889
         }
       ]
     },
@@ -37,9 +51,9 @@
       "n": "A Long Fall Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Dungeons","p":"The Twinning","f":"Shadowbringers dungeon chests","pct":9.237,"n":9817},
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.962,"n":8628},
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.565,"n":15938}
+        {"g":"Dungeons","p":"The Twinning","f":"Shadowbringers dungeon chests","pct":9.269,"n":9844},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.957,"n":8671},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.563,"n":15995}
       ]
     },
     {
@@ -47,74 +61,45 @@
       "n": "A Victory Fanfare Reborn Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":2.63,"n":9276},
+        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":2.641,"n":9353},
         {
           "g": "Treasure maps",
           "p": "Saigaskin or Kumbhiraskin map",
           "f": "treasure coffer",
-          "pct": 2.56,
-          "n": 4648
+          "pct": 2.606,
+          "n": 4682
         }
       ]
     },
     {
-      "i": 24998,
-      "n": "Absolute Lance",
-      "c": "Lancer's Arm",
-      "src": [{"g":"Eureka","p":"Eureka Hydatos","f":"gold bunny coffer","pct":10.884,"n":1856}]
-    },
-    {
-      "i": 21937,
-      "n": "Adventuring Sweater",
-      "c": "Body",
-      "src": [
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · South Horn",
-          "f": "silver treasure coffer",
-          "pct": 1.557,
-          "n": 142035
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · South Horn",
-          "f": "bronze treasure coffer",
-          "pct": 0.162,
-          "n": 883678
-        },
-        {
-          "g": "Bozja",
-          "p": "Bozjan Southern Front",
-          "f": "Southern Front Lockbox",
-          "pct": 0.076,
-          "n": 218374
-        },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.059,"n":307436}
-      ]
+      "i": 43570,
+      "n": "Air-wheeler M9",
+      "c": "Minion",
+      "src": [{"g":"Dungeons","p":"Vanguard","f":"Dawntrail dungeon chests","pct":5.022,"n":64966}]
     },
     {
       "i": 39471,
       "n": "Allagan Barding",
       "c": "Other",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":6.166,"n":8628}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":6.135,"n":8671}]
     },
     {
       "i": 39388,
       "n": "Allagan Terminal Alpha",
       "c": "Wall-mounted",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":2.252,"n":15938}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":2.244,"n":15995}]
     },
     {
       "i": 28146,
       "n": "Allagan Tomestone of Frivolity",
       "c": "Tabletop",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.489,"n":15938}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.494,"n":15995}]
     },
     {
       "i": 43585,
       "n": "Ambrose the Unfinished",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"Origenics","f":"Dawntrail dungeon chests","pct":5.009,"n":37184}]
+      "src": [{"g":"Dungeons","p":"Origenics","f":"Dawntrail dungeon chests","pct":4.972,"n":37465}]
     },
     {
       "i": 30096,
@@ -125,17 +110,23 @@
           "g": "Dungeons",
           "p": "Anamnesis Anyder",
           "f": "Shadowbringers dungeon chests",
-          "pct": 5.322,
-          "n": 10590
+          "pct": 5.304,
+          "n": 10620
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.164,
-          "n": 52565
+          "pct": 0.163,
+          "n": 52661
         }
       ]
+    },
+    {
+      "i": 22509,
+      "n": "Anemos Hat",
+      "c": "Head",
+      "src": [{"g":"Eureka","p":"Eureka Anemos","f":"Anemos Lockbox","pct":1.137,"n":679844}]
     },
     {
       "i": 33691,
@@ -146,8 +137,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.175,
-          "n": 52565
+          "pct": 0.177,
+          "n": 52661
         }
       ]
     },
@@ -160,22 +151,43 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
-          "pct": 5.079,
-          "n": 9707
+          "pct": 5.073,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold bunny coffer",
-          "pct": 4.317,
-          "n": 20061
+          "pct": 4.323,
+          "n": 20102
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver pot coffer",
-          "pct": 1.943,
-          "n": 19916
+          "pct": 1.955,
+          "n": 19999
+        }
+      ]
+    },
+    {
+      "i": 20476,
+      "n": "Ao Dai",
+      "c": "Body",
+      "src": [
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "silver treasure coffer",
+          "pct": 0.163,
+          "n": 51518
+        },
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "bronze treasure coffer",
+          "pct": 0.048,
+          "n": 293473
         }
       ]
     },
@@ -184,27 +196,27 @@
       "n": "Archangel Wings",
       "c": "Miscellany",
       "src": [
-        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":6.166,"n":9276},
+        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":6.148,"n":9353},
         {
           "g": "Treasure maps",
           "p": "Saigaskin or Kumbhiraskin map",
           "f": "treasure coffer",
-          "pct": 5.443,
-          "n": 4648
+          "pct": 5.489,
+          "n": 4682
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.193,
-          "n": 51379
+          "pct": 0.192,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.058,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -218,35 +230,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.121,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 33900,
-      "n": "Augmented Aischune",
-      "c": "Samurai's Arm",
-      "src": [
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Platinum Light",
-          "pct": 0.121,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 33891,
-      "n": "Augmented Deima",
-      "c": "Archer's Arm",
-      "src": [
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Platinum Light",
-          "pct": 0.129,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -260,7 +244,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.126,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -274,49 +258,21 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.136,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
     {
-      "i": 33899,
-      "n": "Augmented Himeros",
-      "c": "Astrologian's Arm",
+      "i": 33887,
+      "n": "Augmented Misos",
+      "c": "Gladiator's Arm",
       "src": [
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.098,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 33895,
-      "n": "Augmented Kelesis",
-      "c": "Two–handed Conjurer's Arm",
-      "src": [
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Platinum Light",
-          "pct": 0.131,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 33890,
-      "n": "Augmented Menis",
-      "c": "Lancer's Arm",
-      "src": [
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Platinum Light",
-          "pct": 0.159,
-          "n": 38891
+          "pct": 0.113,
+          "n": 38956
         }
       ]
     },
@@ -330,9 +286,43 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.118,
-          "n": 38891
+          "n": 38956
         }
       ]
+    },
+    {
+      "i": 33892,
+      "n": "Augmented Phthonos",
+      "c": "Rogue's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.144,
+          "n": 38956
+        }
+      ]
+    },
+    {
+      "i": 33903,
+      "n": "Augmented Zelotupia",
+      "c": "Dancer's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.133,
+          "n": 38956
+        }
+      ]
+    },
+    {
+      "i": 25040,
+      "n": "Axe of the Demon",
+      "c": "Marauder's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.277,"n":8671}]
     },
     {
       "i": 38570,
@@ -359,28 +349,28 @@
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 1.243,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.485,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.14,
-          "n": 292560
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.129,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Bozja",
@@ -401,29 +391,29 @@
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 11.248,
-          "n": 12776
+          "pct": 11.283,
+          "n": 12851
         },
         {
           "g": "Map portals",
           "p": "The Dungeons of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 10.191,
-          "n": 3984
+          "pct": 10.167,
+          "n": 4003
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.156,
-          "n": 51379
+          "pct": 0.155,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.053,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -436,22 +426,22 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold bunny coffer",
-          "pct": 5.304,
-          "n": 25340
+          "pct": 5.297,
+          "n": 25506
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 5.264,
-          "n": 19205
+          "pct": 5.268,
+          "n": 19247
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 1.926,
-          "n": 41066
+          "pct": 1.927,
+          "n": 41144
         }
       ]
     },
@@ -475,20 +465,20 @@
       "n": "Ballroom Etiquette - Insufficient Petticoats",
       "c": "Miscellany",
       "src": [
-        {"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":3.985,"n":12621},
+        {"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":3.985,"n":12623},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 1.217,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.132,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -497,20 +487,20 @@
       "n": "Ballroom Etiquette - Overzealous Affirmations",
       "c": "Miscellany",
       "src": [
-        {"g":"Eureka","p":"Eureka Hydatos","f":"Moisture-warped Lockbox","pct":1.556,"n":1599282},
+        {"g":"Eureka","p":"Eureka Hydatos","f":"Moisture-warped Lockbox","pct":1.556,"n":1599310},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.21,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.052,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -523,15 +513,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.244,
-          "n": 142035
+          "pct": 1.245,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.127,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Bozja",
@@ -553,21 +543,21 @@
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
           "pct": 5.903,
-          "n": 9707
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold bunny coffer",
-          "pct": 4.785,
-          "n": 20061
+          "pct": 4.781,
+          "n": 20102
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver pot coffer",
-          "pct": 1.893,
-          "n": 19916
+          "pct": 1.885,
+          "n": 19999
         }
       ]
     },
@@ -606,13 +596,13 @@
       "n": "Barding of Divine Light",
       "c": "Other",
       "src": [
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.645,"n":14260},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.644,"n":14287},
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.129,
-          "n": 38891
+          "pct": 0.128,
+          "n": 38956
         }
       ]
     },
@@ -621,13 +611,13 @@
       "n": "Barding of Eternal Darkness",
       "c": "Other",
       "src": [
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.589,"n":14260},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.588,"n":14287},
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.18,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -640,8 +630,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.129,
-          "n": 38891
+          "pct": 0.128,
+          "n": 38956
         }
       ]
     },
@@ -654,8 +644,51 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.135,
-          "n": 52565
+          "pct": 0.137,
+          "n": 52661
+        }
+      ]
+    },
+    {
+      "i": 24293,
+      "n": "Beneath Bloodied Banners Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {
+          "g": "Dungeons",
+          "p": "Halatali (Hard)",
+          "f": "A Realm Reborn dungeon chests",
+          "pct": 10.444,
+          "n": 7521
+        }
+      ]
+    },
+    {
+      "i": 23897,
+      "n": "Birdbath",
+      "c": "Outdoor Furnishing",
+      "src": [
+        {
+          "g": "Map portals",
+          "p": "The Hidden Canals of Uznair",
+          "f": "portal chest",
+          "pct": 3.054,
+          "n": 58180
+        },
+        {
+          "g": "Map portals",
+          "p": "The Shifting Altars of Uznair",
+          "f": "portal chest",
+          "pct": 0.451,
+          "n": 37508
+        },
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.373,"n":15020},
+        {
+          "g": "Treasure maps",
+          "p": "Gaganaskin or Gazelleskin map",
+          "f": "treasure coffer",
+          "pct": 0.067,
+          "n": 14889
         }
       ]
     },
@@ -668,22 +701,36 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 3.9,
-          "n": 19205
+          "pct": 3.897,
+          "n": 19247
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold bunny coffer",
-          "pct": 3.698,
-          "n": 25340
+          "pct": 3.689,
+          "n": 25506
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 1.907,
-          "n": 41066
+          "pct": 1.915,
+          "n": 41144
+        }
+      ]
+    },
+    {
+      "i": 48186,
+      "n": "Blade of Sanctifying Light",
+      "c": "Samurai's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.128,
+          "n": 38956
         }
       ]
     },
@@ -692,8 +739,8 @@
       "n": "Blade Unbroken Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.828,"n":118891},
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.805,"n":25466}
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.83,"n":119177},
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.81,"n":25666}
       ]
     },
     {
@@ -706,7 +753,7 @@
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.058,
-          "n": 218374
+          "n": 218544
         }
       ]
     },
@@ -717,6 +764,21 @@
       "src": [{"g":"Eureka","p":"Eureka Pagos","f":"Hear Ye, Hear Ye (King Arthro)","fate":1}]
     },
     {
+      "i": 24176,
+      "n": "Blue Arum Corsage",
+      "c": "Head",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Silvered Light",
+          "pct": 0.157,
+          "n": 57240
+        },
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.107,"n":308224}
+      ]
+    },
+    {
       "i": 46847,
       "n": "Blue Pixie Parasol",
       "c": "Miscellany",
@@ -725,8 +787,45 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of First Light",
-          "pct": 0.562,
-          "n": 37882
+          "pct": 0.566,
+          "n": 37986
+        }
+      ]
+    },
+    {
+      "i": 16617,
+      "n": "Blue Viola Corsage",
+      "c": "Head",
+      "src": [
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.553,"n":14287},
+        {
+          "g": "Bozja",
+          "p": "Bozjan Southern Front",
+          "f": "Southern Front Lockbox",
+          "pct": 0.112,
+          "n": 218544
+        }
+      ]
+    },
+    {
+      "i": 17862,
+      "n": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.453,"n":15020},
+        {
+          "g": "Map portals",
+          "p": "The Shifting Altars of Uznair",
+          "f": "portal chest",
+          "pct": 0.4,
+          "n": 37508
+        },
+        {
+          "g": "Treasure maps",
+          "p": "Gaganaskin or Gazelleskin map",
+          "f": "treasure coffer",
+          "pct": 0.027,
+          "n": 14889
         }
       ]
     },
@@ -740,30 +839,30 @@
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.057,
-          "n": 218374
+          "n": 218544
         }
       ]
+    },
+    {
+      "i": 15602,
+      "n": "Bow of the Round",
+      "c": "Archer's Arm",
+      "src": [{"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.609,"n":7389}]
     },
     {
       "i": 17632,
       "n": "Breaking Boundaries Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.541,"n":11031},
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.541,"n":11095},
         {
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 0.204,
-          "n": 5869
+          "pct": 0.203,
+          "n": 5910
         }
       ]
-    },
-    {
-      "i": 23214,
-      "n": "Burning Hakutaku Eye",
-      "c": "Reagent",
-      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"gold bunny coffer","pct":21.99,"n":623}]
     },
     {
       "i": 39592,
@@ -774,8 +873,8 @@
           "g": "Map portals",
           "p": "The Shifting Gymnasion Agonon",
           "f": "portal chest",
-          "pct": 5.759,
-          "n": 24119
+          "pct": 5.775,
+          "n": 24330
         }
       ]
     },
@@ -784,8 +883,8 @@
       "n": "Byakko Barding",
       "c": "Other",
       "src": [
-        {"g":"Bozja","p":"Bozjan Southern Front","f":"Southern Front Lockbox","pct":0.1,"n":218374},
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.026,"n":307436}
+        {"g":"Bozja","p":"Bozjan Southern Front","f":"Southern Front Lockbox","pct":0.1,"n":218544},
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.026,"n":308224}
       ]
     },
     {
@@ -797,8 +896,8 @@
           "g": "Dungeons",
           "p": "Hullbreaker Isle (Hard)",
           "f": "Heavensward dungeon chests",
-          "pct": 4.298,
-          "n": 8355
+          "pct": 4.278,
+          "n": 8380
         }
       ]
     },
@@ -807,13 +906,13 @@
       "n": "Calamity Unbound Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.934,"n":11031},
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.928,"n":11095},
         {
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 0.136,
-          "n": 5869
+          "pct": 0.135,
+          "n": 5910
         }
       ]
     },
@@ -826,22 +925,22 @@
           "g": "Treasure maps",
           "p": "Gliderskin or Zonureskin map",
           "f": "treasure coffer",
-          "pct": 22.784,
-          "n": 8471
+          "pct": 22.79,
+          "n": 8530
         },
         {
           "g": "Map portals",
           "p": "The Dungeons of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 10.693,
-          "n": 3984
+          "pct": 10.767,
+          "n": 4003
         },
         {
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 10.496,
-          "n": 12776
+          "pct": 10.474,
+          "n": 12851
         }
       ]
     },
@@ -854,22 +953,22 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.168,
-          "n": 57057
+          "pct": 0.169,
+          "n": 57240
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.144,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.056,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -882,22 +981,22 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.146,
-          "n": 51379
+          "pct": 0.148,
+          "n": 51518
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.13,
-          "n": 57057
+          "pct": 0.131,
+          "n": 57240
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.042,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -910,15 +1009,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.142,
-          "n": 51379
+          "pct": 0.144,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.046,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -931,22 +1030,22 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.179,
-          "n": 57057
+          "pct": 0.178,
+          "n": 57240
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.167,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.056,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -959,22 +1058,22 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.162,
-          "n": 51379
+          "pct": 0.161,
+          "n": 51518
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.131,
-          "n": 57057
+          "pct": 0.133,
+          "n": 57240
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.054,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -988,15 +1087,21 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.144,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
     {
-      "i": 25046,
-      "n": "Cane of the Demon",
+      "i": 15606,
+      "n": "Cane of the Round",
       "c": "Two–handed Conjurer's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.197,"n":8628}]
+      "src": [{"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.392,"n":7389}]
+    },
+    {
+      "i": 36353,
+      "n": "Carrots of Happiness Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [{"g":"Dungeons","p":"Smileton","f":"Endwalker dungeon chests","pct":8.919,"n":8561}]
     },
     {
       "i": 22973,
@@ -1014,7 +1119,7 @@
       "i": 22561,
       "n": "Chainmail Hanger",
       "c": "Tabletop",
-      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":5.879,"n":12621}]
+      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":5.878,"n":12623}]
     },
     {
       "i": 36855,
@@ -1026,7 +1131,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
           "pct": 0.321,
-          "n": 57057
+          "n": 57240
         }
       ]
     },
@@ -1039,22 +1144,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.303,
-          "n": 57057
-        }
-      ]
-    },
-    {
-      "i": 26793,
-      "n": "Clionid Larva",
-      "c": "Minion",
-      "src": [
-        {
-          "g": "Dungeons",
-          "p": "Akadaemia Anyder",
-          "f": "Shadowbringers dungeon chests",
-          "pct": 5.286,
-          "n": 7300
+          "pct": 0.302,
+          "n": 57240
         }
       ]
     },
@@ -1067,8 +1158,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.126,
-          "n": 38891
+          "pct": 0.128,
+          "n": 38956
         }
       ]
     },
@@ -1081,29 +1172,29 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
-          "pct": 1.03,
-          "n": 9707
+          "pct": 1.025,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold bunny coffer",
-          "pct": 0.967,
-          "n": 20061
+          "pct": 0.965,
+          "n": 20102
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.344,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.144,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -1117,14 +1208,14 @@
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 1.213,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.117,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Bozja",
@@ -1140,7 +1231,7 @@
       "i": 23027,
       "n": "Copycat Bulb",
       "c": "Minion",
-      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"gold bunny coffer","pct":13.965,"n":623}]
+      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"gold bunny coffer","pct":13.942,"n":624}]
     },
     {
       "i": 39474,
@@ -1151,8 +1242,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.303,
-          "n": 57057
+          "pct": 0.304,
+          "n": 57240
         }
       ]
     },
@@ -1161,20 +1252,20 @@
       "n": "Crimson Sunrise Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.822,"n":14966},
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.819,"n":15020},
         {
           "g": "Map portals",
           "p": "The Shifting Altars of Uznair",
           "f": "portal chest",
-          "pct": 0.719,
-          "n": 37395
+          "pct": 0.717,
+          "n": 37508
         },
         {
           "g": "Treasure maps",
           "p": "Gaganaskin or Gazelleskin map",
           "f": "treasure coffer",
           "pct": 0.04,
-          "n": 14823
+          "n": 14889
         }
       ]
     },
@@ -1182,13 +1273,13 @@
       "i": 22542,
       "n": "Crossed Halberds",
       "c": "Wall-mounted",
-      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":5.99,"n":12621}]
+      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"Cold-warped Lockbox","pct":5.989,"n":12623}]
     },
     {
       "i": 29681,
       "n": "Crystallized Coral",
       "c": "Tabletop",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.496,"n":15938}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.494,"n":15995}]
     },
     {
       "i": 27288,
@@ -1199,8 +1290,22 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.156,
-          "n": 52565
+          "pct": 0.158,
+          "n": 52661
+        }
+      ]
+    },
+    {
+      "i": 48178,
+      "n": "Daggers of Sanctifying Light",
+      "c": "Rogue's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.149,
+          "n": 38956
         }
       ]
     },
@@ -1209,14 +1314,29 @@
       "n": "DAM",
       "c": "Miscellany",
       "src": [
-        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":3.808,"n":70617},
+        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":3.807,"n":70842},
         {
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 2.633,
-          "n": 13823
+          "pct": 2.635,
+          "n": 13930
         }
+      ]
+    },
+    {
+      "i": 39604,
+      "n": "Dangertek Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {
+          "g": "Treasure maps",
+          "p": "Saigaskin or Kumbhiraskin map",
+          "f": "treasure coffer",
+          "pct": 3.118,
+          "n": 4682
+        },
+        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":2.748,"n":9353}
       ]
     },
     {
@@ -1229,14 +1349,14 @@
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.791,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.083,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -1250,51 +1370,7 @@
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.054,
-          "n": 218374
-        }
-      ]
-    },
-    {
-      "i": 14941,
-      "n": "Dinosaur Leather Gloves",
-      "c": "Hands",
-      "src": [
-        {"g":"Deep dungeons","p":"Palace of the Dead","f":"Iron-trimmed Sack","pct":0.698,"n":36366},
-        {
-          "g": "Deep dungeons",
-          "p": "Palace of the Dead",
-          "f": "Bronze-trimmed Sack",
-          "pct": 0.528,
-          "n": 35611
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · North Horn",
-          "f": "silver treasure coffer",
-          "pct": 0.455,
-          "n": 51379
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · North Horn",
-          "f": "bronze treasure coffer",
-          "pct": 0.148,
-          "n": 292560
-        }
-      ]
-    },
-    {
-      "i": 31666,
-      "n": "Discord: Imperial (Zodiac Age Version) Orchestrion Roll",
-      "c": "Orchestrion Roll",
-      "src": [
-        {
-          "g": "Bozja",
-          "p": "Bozjan Cluster exchange",
-          "f": "exchange",
-          "cost": 25,
-          "cur": "Bozjan Cluster",
-          "curId": 31135
+          "n": 218544
         }
       ]
     },
@@ -1303,20 +1379,20 @@
       "n": "Dodo Horn",
       "c": "Other",
       "src": [
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":2.983,"n":7375},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":2.977,"n":7389},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.031,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.011,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -1329,43 +1405,37 @@
           "g": "Dungeons",
           "p": "Matoya's Relict",
           "f": "Shadowbringers dungeon chests",
-          "pct": 4.048,
-          "n": 19661
+          "pct": 4.055,
+          "n": 19787
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.166,
-          "n": 52565
+          "pct": 0.165,
+          "n": 52661
         }
       ]
-    },
-    {
-      "i": 25044,
-      "n": "Edge of the Demon",
-      "c": "Dark Knight's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.162,"n":8628}]
     },
     {
       "i": 24219,
       "n": "Eldthurs Horn",
       "c": "Other",
       "src": [
-        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":7.285,"n":1455},
+        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":7.275,"n":1457},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.242,
-          "n": 142035
+          "pct": 1.244,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.126,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -1378,15 +1448,15 @@
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 12.148,
-          "n": 12776
+          "pct": 12.131,
+          "n": 12851
         },
         {
           "g": "Map portals",
           "p": "The Dungeons of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 11.396,
-          "n": 3984
+          "pct": 11.391,
+          "n": 4003
         }
       ]
     },
@@ -1399,8 +1469,8 @@
           "g": "Dungeons",
           "p": "The Heroes' Gauntlet",
           "f": "Shadowbringers dungeon chests",
-          "pct": 5.577,
-          "n": 17625
+          "pct": 5.591,
+          "n": 17693
         }
       ]
     },
@@ -1409,20 +1479,20 @@
       "n": "Eurekan Petrel Horn",
       "c": "Other",
       "src": [
-        {"g":"Eureka","p":"Eureka Hydatos","f":"gold bunny coffer","pct":10.129,"n":1856},
+        {"g":"Eureka","p":"Eureka Hydatos","f":"gold bunny coffer","pct":10.167,"n":1859},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.262,
-          "n": 142035
+          "pct": 1.261,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.131,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -1431,13 +1501,13 @@
       "n": "Everkeep Lamppost",
       "c": "Tabletop",
       "src": [
-        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.733,"n":70617},
+        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.728,"n":70842},
         {
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 0.42,
-          "n": 13823
+          "pct": 0.416,
+          "n": 13930
         }
       ]
     },
@@ -1446,8 +1516,8 @@
       "n": "Everkeep Monitor",
       "c": "Tabletop",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.056,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.692,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.079,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.696,"n":119177}
       ]
     },
     {
@@ -1455,8 +1525,8 @@
       "n": "Everkeep Stereo",
       "c": "Tabletop",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.19,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.725,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.2,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.728,"n":119177}
       ]
     },
     {
@@ -1464,13 +1534,13 @@
       "n": "Exciting Dynamite",
       "c": "Minion",
       "src": [
-        {"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":7.906,"n":8361},
+        {"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":7.857,"n":8413},
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.301,
-          "n": 57057
+          "pct": 0.3,
+          "n": 57240
         }
       ]
     },
@@ -1483,32 +1553,59 @@
           "g": "Treasure maps",
           "p": "Saigaskin or Kumbhiraskin map",
           "f": "treasure coffer",
-          "pct": 5.357,
-          "n": 4648
+          "pct": 5.34,
+          "n": 4682
         },
-        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":5.272,"n":9276}
+        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":5.26,"n":9353}
       ]
     },
     {
       "i": 39590,
       "n": "Exciting Tonic",
       "c": "Miscellany",
-      "src": [{"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":5.825,"n":8361}]
+      "src": [{"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":5.836,"n":8413}]
     },
     {
       "i": 12082,
       "n": "Expanse Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.101,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":308224}]
+    },
+    {
+      "i": 14835,
+      "n": "Expeditioner's Pantalettes",
+      "c": "Legs",
+      "src": [{"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.298,"n":11095}]
+    },
+    {
+      "i": 23318,
+      "n": "Far East of Eorzea Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Empyrean potsherd exchange",
+          "f": "exchange",
+          "cost": 10,
+          "cur": "Empyrean Potsherd",
+          "curId": 23164
+        }
+      ]
     },
     {
       "i": 45070,
       "n": "Figmental Weapon Coffer",
       "c": "Miscellany",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":6.397,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.568,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":6.39,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.565,"n":119177}
       ]
+    },
+    {
+      "i": 17605,
+      "n": "Fists of the Fiend",
+      "c": "Pugilist's Arm",
+      "src": [{"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.501,"n":7389}]
     },
     {
       "i": 48229,
@@ -1519,10 +1616,10 @@
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 18.759,
-          "n": 13823
+          "pct": 18.636,
+          "n": 13930
         },
-        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":11.526,"n":70617}
+        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":11.489,"n":70842}
       ]
     },
     {
@@ -1535,7 +1632,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.123,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -1544,8 +1641,8 @@
       "n": "For Hope and Happiness Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.53,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.474,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.538,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":0.477,"n":119177}
       ]
     },
     {
@@ -1557,8 +1654,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of First Light",
-          "pct": 0.243,
-          "n": 37882
+          "pct": 0.242,
+          "n": 37986
         }
       ]
     },
@@ -1571,100 +1668,85 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold bunny coffer",
-          "pct": 5.204,
-          "n": 20061
+          "pct": 5.203,
+          "n": 20102
+        },
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "gold pot coffer",
+          "pct": 4.448,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold bunny coffer",
-          "pct": 4.444,
-          "n": 25340
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · North Horn",
-          "f": "gold pot coffer",
-          "pct": 4.43,
-          "n": 9707
+          "pct": 4.438,
+          "n": 25506
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 3.634,
-          "n": 19205
+          "pct": 3.627,
+          "n": 19247
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 3.435,
-          "n": 51379
+          "pct": 3.438,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver pot coffer",
-          "pct": 1.803,
-          "n": 19916
+          "pct": 1.81,
+          "n": 19999
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 1.515,
-          "n": 41066
+          "pct": 1.517,
+          "n": 41144
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.324,
-          "n": 142035
+          "pct": 1.326,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 1.08,
-          "n": 292560
+          "pct": 1.082,
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.988,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze pot coffer",
-          "pct": 0.871,
-          "n": 24909
+          "pct": 0.872,
+          "n": 25006
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze pot coffer",
-          "pct": 0.837,
-          "n": 51836
-        }
-      ]
-    },
-    {
-      "i": 41590,
-      "n": "Free Spirit's Cropped Slops",
-      "c": "Legs",
-      "src": [
-        {
-          "g": "Variant & Criterion",
-          "p": "Aloalo variant exchange",
-          "f": "exchange",
-          "cost": 12,
-          "cur": "Aloalo Potsherd",
-          "curId": 41078
+          "pct": 0.842,
+          "n": 51912
         }
       ]
     },
@@ -1722,15 +1804,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.162,
-          "n": 51379
+          "pct": 0.161,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.054,
-          "n": 292560
+          "pct": 0.053,
+          "n": 293473
         }
       ]
     },
@@ -1743,15 +1825,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 0.794,
-          "n": 142035
+          "pct": 0.795,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.087,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -1779,62 +1861,62 @@
           "g": "Deep dungeons",
           "p": "Palace of the Dead",
           "f": "Silver-trimmed Sack",
-          "pct": 2.667,
-          "n": 9824
+          "pct": 2.651,
+          "n": 9960
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 2.046,
-          "n": 51379
+          "pct": 2.04,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.853,
-          "n": 142035
+          "pct": 1.854,
+          "n": 142189
         },
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.182,"n":8628},
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.922,"n":7375},
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Gold-haloed Sack","pct":0.535,"n":18327},
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.502,"n":15938},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.176,"n":8671},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.92,"n":7389},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Gold-haloed Sack","pct":0.535,"n":18334},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.506,"n":15995},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.238,
-          "n": 292560
+          "pct": 0.237,
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.187,
-          "n": 883678
+          "pct": 0.188,
+          "n": 884976
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.164,
-          "n": 52565
+          "pct": 0.163,
+          "n": 52661
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.134,
-          "n": 38891
+          "pct": 0.133,
+          "n": 38956
         },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.103,"n":307436},
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.104,"n":308224},
         {
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.075,
-          "n": 218374
+          "n": 218544
         }
       ]
     },
@@ -1847,62 +1929,62 @@
           "g": "Deep dungeons",
           "p": "Palace of the Dead",
           "f": "Silver-trimmed Sack",
-          "pct": 2.657,
-          "n": 9824
+          "pct": 2.651,
+          "n": 9960
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 2.053,
-          "n": 51379
+          "pct": 2.052,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.816,
-          "n": 142035
+          "pct": 1.814,
+          "n": 142189
         },
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.008,"n":8628},
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.922,"n":7375},
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.471,"n":15938},
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Gold-haloed Sack","pct":0.469,"n":18327},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.003,"n":8671},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.92,"n":7389},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Gold-haloed Sack","pct":0.469,"n":18334},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.469,"n":15995},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.217,
-          "n": 292560
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.182,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
           "pct": 0.154,
-          "n": 52565
+          "n": 52661
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.136,
-          "n": 38891
+          "n": 38956
         },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.101,"n":307436},
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.101,"n":308224},
         {
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.071,
-          "n": 218374
+          "n": 218544
         }
       ]
     },
@@ -1910,7 +1992,7 @@
       "i": 47965,
       "n": "Gimme Kitten",
       "c": "Minion",
-      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.462,"n":118891}]
+      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.463,"n":119177}]
     },
     {
       "i": 24818,
@@ -1927,8 +2009,8 @@
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 0.321,
-          "n": 12776
+          "pct": 0.319,
+          "n": 12851
         }
       ]
     },
@@ -1941,8 +2023,8 @@
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 0.571,
-          "n": 12776
+          "pct": 0.576,
+          "n": 12851
         }
       ]
     },
@@ -1956,7 +2038,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.136,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -1970,7 +2052,21 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
           "pct": 0.19,
-          "n": 52565
+          "n": 52661
+        }
+      ]
+    },
+    {
+      "i": 48183,
+      "n": "Grimoire of Sanctifying Light",
+      "c": "Arcanist's Grimoire",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.146,
+          "n": 38956
         }
       ]
     },
@@ -1983,22 +2079,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.157,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 2906,
-      "n": "Harlequin's Cap",
-      "c": "Head",
-      "src": [
-        {
-          "g": "Dungeons",
-          "p": "Dzemael Darkhold",
-          "f": "A Realm Reborn dungeon chests",
-          "pct": 24.29,
-          "n": 57281
+          "pct": 0.159,
+          "n": 38956
         }
       ]
     },
@@ -2006,27 +2088,13 @@
       "i": 12083,
       "n": "Hive Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.099,"n":307436}]
-    },
-    {
-      "i": 39610,
-      "n": "Holy Consult Orchestrion Roll",
-      "c": "Orchestrion Roll",
-      "src": [
-        {
-          "g": "Dungeons",
-          "p": "Hullbreaker Isle (Hard)",
-          "f": "Heavensward dungeon chests",
-          "pct": 25.722,
-          "n": 8355
-        }
-      ]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.098,"n":308224}]
     },
     {
       "i": 15427,
       "n": "Horde Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.095,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.095,"n":308224}]
     },
     {
       "i": 44119,
@@ -2038,14 +2106,14 @@
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.73,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.075,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -2058,8 +2126,8 @@
           "g": "Treasure maps",
           "p": "Gliderskin or Zonureskin map",
           "f": "treasure coffer",
-          "pct": 2.928,
-          "n": 8471
+          "pct": 2.919,
+          "n": 8530
         }
       ]
     },
@@ -2068,22 +2136,22 @@
       "n": "Ja Ja Gural Tree",
       "c": "Outdoor Furnishing",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.72,"n":25466},
-        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.688,"n":70617},
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.707,"n":25666},
+        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.683,"n":70842},
         {
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 0.405,
-          "n": 13823
+          "pct": 0.402,
+          "n": 13930
         }
       ]
     },
     {
-      "i": 20436,
-      "n": "Katana of the Round",
+      "i": 25051,
+      "n": "Katana of the Demon",
       "c": "Samurai's Arm",
-      "src": [{"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.569,"n":7375}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.381,"n":8671}]
     },
     {
       "i": 48143,
@@ -2097,6 +2165,20 @@
           "cost": 960,
           "cur": "Enlightenment Gold Piece",
           "curId": 45044
+        }
+      ]
+    },
+    {
+      "i": 48175,
+      "n": "Labrys of Sanctifying Light",
+      "c": "Marauder's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.144,
+          "n": 38956
         }
       ]
     },
@@ -2116,22 +2198,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.123,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 40713,
-      "n": "Looping in the Deepest Fringes Orchestrion Roll",
-      "c": "Orchestrion Roll",
-      "src": [
-        {
-          "g": "Variant & Criterion",
-          "p": "Rokkon variant exchange",
-          "f": "exchange",
-          "cost": 9,
-          "cur": "Rokkon Potsherd",
-          "curId": 39884
+          "n": 38956
         }
       ]
     },
@@ -2139,15 +2206,15 @@
       "i": 7032,
       "n": "Lotus Leaf",
       "c": "Reagent",
-      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":4.676,"n":2481}]
+      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":4.697,"n":2491}]
     },
     {
       "i": 23037,
       "n": "Lunar Barding",
       "c": "Other",
       "src": [
-        {"g":"Bozja","p":"Bozjan Southern Front","f":"Southern Front Lockbox","pct":0.1,"n":218374},
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.015,"n":307436}
+        {"g":"Bozja","p":"Bozjan Southern Front","f":"Southern Front Lockbox","pct":0.1,"n":218544},
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.015,"n":308224}
       ]
     },
     {
@@ -2159,23 +2226,49 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.154,
-          "n": 51379
+          "pct": 0.153,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.059,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
     {
-      "i": 8385,
-      "n": "Melancholy Moggle Mogfork",
-      "c": "Lancer's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.745,"n":7918}]
+      "i": 8389,
+      "n": "Majestic Moggle Mogtome",
+      "c": "Arcanist's Grimoire",
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.71,"n":8027}]
+    },
+    {
+      "i": 8388,
+      "n": "Maleficent Moggle Mogstaff",
+      "c": "Two–handed Thaumaturge's Arm",
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.673,"n":8027}]
+    },
+    {
+      "i": 20371,
+      "n": "Manipulative Moggle Mogfoil",
+      "c": "Red Mage's Arm",
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.66,"n":8027}]
+    },
+    {
+      "i": 41595,
+      "n": "Martial Artist's Sleeveless Vest",
+      "c": "Body",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Gilded Light",
+          "pct": 0.177,
+          "n": 52661
+        }
+      ]
     },
     {
       "i": 46778,
@@ -2186,8 +2279,8 @@
           "g": "Dungeons",
           "p": "The Meso Terminal",
           "f": "Dawntrail dungeon chests",
-          "pct": 4.951,
-          "n": 259437
+          "pct": 4.952,
+          "n": 259812
         }
       ]
     },
@@ -2195,37 +2288,19 @@
       "i": 15914,
       "n": "Mighty Moggle Mogrod",
       "c": "Two–handed Conjurer's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.707,"n":7918}]
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.698,"n":8027}]
     },
     {
-      "i": 15562,
-      "n": "Mighty Thunderclap",
-      "c": "Dark Knight's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.707,"n":7918}]
-    },
-    {
-      "i": 15560,
-      "n": "Mighty Thunderdart",
-      "c": "Archer's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.695,"n":7918}]
-    },
-    {
-      "i": 20379,
-      "n": "Mighty Thunderstone",
-      "c": "Red Mage's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.783,"n":7918}]
-    },
-    {
-      "i": 20378,
-      "n": "Mighty Thunderstroke",
-      "c": "Samurai's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.631,"n":7918}]
+      "i": 15561,
+      "n": "Mighty Thundersparks",
+      "c": "Rogue's Arm",
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.885,"n":8027}]
     },
     {
       "i": 47964,
       "n": "Mini Yan",
       "c": "Minion",
-      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.468,"n":118891}]
+      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.467,"n":119177}]
     },
     {
       "i": 43583,
@@ -2236,8 +2311,8 @@
           "g": "Dungeons",
           "p": "The Strayborough Deadwalk",
           "f": "Dawntrail dungeon chests",
-          "pct": 4.967,
-          "n": 63688
+          "pct": 4.985,
+          "n": 63882
         }
       ]
     },
@@ -2245,13 +2320,13 @@
       "i": 8026,
       "n": "Mist Silk",
       "c": "Cloth",
-      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":4.071,"n":2481}]
+      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":4.055,"n":2491}]
     },
     {
       "i": 39473,
       "n": "Modern Aesthetics - A Close Shave",
       "c": "Miscellany",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":1.122,"n":14260}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":1.12,"n":14287}]
     },
     {
       "i": 40601,
@@ -2277,15 +2352,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 2.088,
-          "n": 51379
+          "pct": 2.089,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.4,
-          "n": 292560
+          "pct": 0.399,
+          "n": 293473
         }
       ]
     },
@@ -2298,15 +2373,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.244,
-          "n": 142035
+          "pct": 1.245,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.125,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -2315,21 +2390,21 @@
       "n": "Modern Aesthetics - Form and Function",
       "c": "Miscellany",
       "src": [
-        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":20.481,"n":1455},
-        {"g":"Eureka","p":"Eureka Pyros","f":"silver bunny coffer","pct":3.036,"n":6358},
+        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":20.453,"n":1457},
+        {"g":"Eureka","p":"Eureka Pyros","f":"silver bunny coffer","pct":3.034,"n":6361},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.283,
-          "n": 142035
+          "pct": 1.284,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.127,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -2338,20 +2413,20 @@
       "n": "Modern Aesthetics - Gyr Abanian Plait",
       "c": "Miscellany",
       "src": [
-        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Silver-haloed Sack","pct":0.874,"n":17501},
+        {"g":"Deep dungeons","p":"Heaven-on-High","f":"Silver-haloed Sack","pct":0.874,"n":17502},
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.158,
-          "n": 51379
+          "pct": 0.157,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.052,
-          "n": 292560
+          "pct": 0.051,
+          "n": 293473
         }
       ]
     },
@@ -2364,22 +2439,22 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.164,
-          "n": 52565
+          "pct": 0.163,
+          "n": 52661
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.144,
-          "n": 38891
+          "n": 38956
         },
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.137,
-          "n": 57057
+          "pct": 0.136,
+          "n": 57240
         }
       ]
     },
@@ -2407,15 +2482,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 0.808,
-          "n": 142035
+          "pct": 0.807,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.084,
-          "n": 883678
+          "n": 884976
         },
         {
           "g": "Bozja",
@@ -2434,44 +2509,30 @@
       "src": [{"g":"Eureka","p":"Eureka Hydatos","f":"Bullheaded Berserker (Molech)","fate":1}]
     },
     {
-      "i": 8383,
-      "n": "Murderous Moggle Mogfists",
-      "c": "Pugilist's Arm",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.695,"n":7918}]
+      "i": 10411,
+      "n": "Monstrous Moggle Mogsword",
+      "c": "Dark Knight's Arm",
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":0.66,"n":8027}]
     },
     {
       "i": 17861,
       "n": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.441,"n":14966},
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.439,"n":15020},
         {
           "g": "Map portals",
           "p": "The Shifting Altars of Uznair",
           "f": "portal chest",
-          "pct": 0.409,
-          "n": 37395
+          "pct": 0.411,
+          "n": 37508
         },
         {
           "g": "Treasure maps",
           "p": "Gaganaskin or Gazelleskin map",
           "f": "treasure coffer",
           "pct": 0.034,
-          "n": 14823
-        }
-      ]
-    },
-    {
-      "i": 15152,
-      "n": "Nidhogg Miniature",
-      "c": "Tabletop",
-      "src": [
-        {
-          "g": "Bozja",
-          "p": "Bozjan Southern Front",
-          "f": "Southern Front Lockbox",
-          "pct": 0.056,
-          "n": 218374
+          "n": 14889
         }
       ]
     },
@@ -2479,7 +2540,7 @@
       "i": 16564,
       "n": "Night Pegasus Whistle",
       "c": "Other",
-      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":3.322,"n":7918}]
+      "src": [{"g":"Deep dungeons","p":"Palace of the Dead","f":"Gold-trimmed Sack","pct":3.289,"n":8027}]
     },
     {
       "i": 38223,
@@ -2572,21 +2633,6 @@
       ]
     },
     {
-      "i": 41662,
-      "n": "O Speaker, Slumber Orchestrion Roll",
-      "c": "Orchestrion Roll",
-      "src": [
-        {
-          "g": "Variant & Criterion",
-          "p": "Aloalo variant exchange",
-          "f": "exchange",
-          "cost": 9,
-          "cur": "Aloalo Potsherd",
-          "curId": 41078
-        }
-      ]
-    },
-    {
       "i": 49828,
       "n": "Occult Bracelet of Blood",
       "c": "Bracelets",
@@ -2596,21 +2642,21 @@
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.027,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.013,
-          "n": 292560
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.012,
-          "n": 142035
+          "n": 142189
         }
       ]
     },
@@ -2624,14 +2670,14 @@
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.029,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.011,
-          "n": 142035
+          "n": 142189
         }
       ]
     },
@@ -2659,22 +2705,22 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.035,
-          "n": 51379
+          "pct": 0.039,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.015,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.014,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -2688,21 +2734,21 @@
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.031,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.015,
-          "n": 292560
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.013,
-          "n": 142035
+          "n": 142189
         }
       ]
     },
@@ -2716,21 +2762,21 @@
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.035,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.013,
-          "n": 142035
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
           "pct": 0.012,
-          "n": 292560
+          "n": 293473
         }
       ]
     },
@@ -2744,14 +2790,14 @@
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.041,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
           "pct": 0.015,
-          "n": 142035
+          "n": 142189
         }
       ]
     },
@@ -2779,15 +2825,36 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
-          "pct": 5.151,
-          "n": 9707
+          "pct": 5.155,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 3.369,
-          "n": 19205
+          "pct": 3.377,
+          "n": 19247
+        }
+      ]
+    },
+    {
+      "i": 49830,
+      "n": "Occult Ring of Deep Blood",
+      "c": "Ring",
+      "src": [
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "gold bunny coffer",
+          "pct": 9.974,
+          "n": 20102
+        },
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · South Horn",
+          "f": "gold bunny coffer",
+          "pct": 7.618,
+          "n": 25506
         }
       ]
     },
@@ -2800,15 +2867,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
-          "pct": 4.924,
-          "n": 9707
+          "pct": 4.909,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 3.02,
-          "n": 19205
+          "pct": 3.024,
+          "n": 19247
         }
       ]
     },
@@ -2821,30 +2888,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze pot coffer",
-          "pct": 2.004,
-          "n": 51836
+          "pct": 2.005,
+          "n": 51912
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 1.824,
-          "n": 41066
-        }
-      ]
-    },
-    {
-      "i": 36368,
-      "n": "On Blade's Edge Orchestrion Roll",
-      "c": "Orchestrion Roll",
-      "src": [
-        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":2.63,"n":9276},
-        {
-          "g": "Treasure maps",
-          "p": "Saigaskin or Kumbhiraskin map",
-          "f": "treasure coffer",
-          "pct": 2.367,
-          "n": 4648
+          "pct": 1.82,
+          "n": 41144
         }
       ]
     },
@@ -2853,13 +2905,13 @@
       "n": "On Windy Meadows Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.26,"n":11031},
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.28,"n":11095},
         {
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 0.17,
-          "n": 5869
+          "pct": 0.169,
+          "n": 5910
         }
       ]
     },
@@ -2872,8 +2924,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.268,
-          "n": 57057
+          "pct": 0.267,
+          "n": 57240
         }
       ]
     },
@@ -2881,27 +2933,13 @@
       "i": 36911,
       "n": "Orthos Craklaw Horn",
       "c": "Other",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":3.338,"n":8628}]
-    },
-    {
-      "i": 48176,
-      "n": "Partisan of Sanctifying Light",
-      "c": "Lancer's Arm",
-      "src": [
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Platinum Light",
-          "pct": 0.149,
-          "n": 38891
-        }
-      ]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":3.344,"n":8671}]
     },
     {
       "i": 43569,
       "n": "Petit Punutiy",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"Ihuykatumu","f":"Dawntrail dungeon chests","pct":5.221,"n":47210}]
+      "src": [{"g":"Dungeons","p":"Ihuykatumu","f":"Dawntrail dungeon chests","pct":5.239,"n":47516}]
     },
     {
       "i": 36629,
@@ -2912,8 +2950,8 @@
           "g": "Treasure maps",
           "p": "Saigaskin or Kumbhiraskin map",
           "f": "treasure coffer",
-          "pct": 0.065,
-          "n": 4648
+          "pct": 0.064,
+          "n": 4682
         }
       ]
     },
@@ -2926,10 +2964,10 @@
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 1.107,
-          "n": 13823
+          "pct": 1.098,
+          "n": 13930
         },
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.895,"n":25466}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":0.888,"n":25666}
       ]
     },
     {
@@ -2941,8 +2979,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of First Light",
-          "pct": 0.28,
-          "n": 37882
+          "pct": 0.279,
+          "n": 37986
         }
       ]
     },
@@ -2970,32 +3008,26 @@
           "g": "Dungeons",
           "p": "Copperbell Mines",
           "f": "A Realm Reborn dungeon chests",
-          "pct": 33.949,
-          "n": 42445
+          "pct": 33.956,
+          "n": 42541
         },
-        {"g":"Dungeons","p":"Sastasha","f":"A Realm Reborn dungeon chests","pct":33.207,"n":28006},
+        {"g":"Dungeons","p":"Sastasha","f":"A Realm Reborn dungeon chests","pct":33.172,"n":28104},
         {
           "g": "Dungeons",
           "p": "The Tam-Tara Deepcroft",
           "f": "A Realm Reborn dungeon chests",
-          "pct": 32.411,
-          "n": 39957
+          "pct": 32.418,
+          "n": 40043
         }
       ]
-    },
-    {
-      "i": 7100,
-      "n": "Projection Module",
-      "c": "Rug",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.521,"n":15938}]
     },
     {
       "i": 24011,
       "n": "Protective Logogram",
       "c": "Other",
       "src": [
-        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":50.928,"n":1455},
-        {"g":"Eureka","p":"Eureka Hydatos","f":"bronze bunny coffer","pct":32.384,"n":9134}
+        {"g":"Eureka","p":"Eureka Pyros","f":"gold bunny coffer","pct":50.927,"n":1457},
+        {"g":"Eureka","p":"Eureka Hydatos","f":"bronze bunny coffer","pct":32.382,"n":9141}
       ]
     },
     {
@@ -3007,8 +3039,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.315,
-          "n": 57057
+          "pct": 0.314,
+          "n": 57240
         }
       ]
     },
@@ -3016,7 +3048,7 @@
       "i": 40369,
       "n": "Puffin",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"The Aetherfont","f":"Endwalker dungeon chests","pct":4.955,"n":17294}]
+      "src": [{"g":"Dungeons","p":"The Aetherfont","f":"Endwalker dungeon chests","pct":4.979,"n":17343}]
     },
     {
       "i": 52278,
@@ -3027,30 +3059,36 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold pot coffer",
-          "pct": 5.069,
-          "n": 9707
+          "pct": 5.043,
+          "n": 9757
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "gold bunny coffer",
-          "pct": 4.212,
-          "n": 20061
+          "pct": 4.218,
+          "n": 20102
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver pot coffer",
-          "pct": 1.938,
-          "n": 19916
+          "pct": 1.935,
+          "n": 19999
         }
       ]
+    },
+    {
+      "i": 7101,
+      "n": "Purification Module",
+      "c": "Rug",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.55,"n":15995}]
     },
     {
       "i": 39504,
       "n": "Raindrop Defense System",
       "c": "Miscellany",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":1.185,"n":14260}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":1.183,"n":14287}]
     },
     {
       "i": 28590,
@@ -3061,29 +3099,29 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.175,
-          "n": 142035
+          "pct": 1.176,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
-          "pct": 0.508,
-          "n": 51379
+          "pct": 0.511,
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.153,
-          "n": 292560
+          "pct": 0.154,
+          "n": 293473
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.128,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -3096,84 +3134,41 @@
           "g": "Map portals",
           "p": "The Shifting Gymnasion Agonon",
           "f": "portal chest",
-          "pct": 8.62,
-          "n": 24119
+          "pct": 8.603,
+          "n": 24330
         },
-        {"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":6.351,"n":8361}
+        {"g":"Map portals","p":"The Excitatron 6000","f":"portal chest","pct":6.312,"n":8413}
       ]
     },
     {
       "i": 20558,
       "n": "Reveler's Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":308224}]
     },
     {
       "i": 43577,
       "n": "Rororrlo Teh",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"Worqor Zormor","f":"Dawntrail dungeon chests","pct":5.62,"n":50569}]
+      "src": [{"g":"Dungeons","p":"Worqor Zormor","f":"Dawntrail dungeon chests","pct":5.587,"n":50865}]
     },
     {
       "i": 47971,
       "n": "Royal Hound",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"The Underkeep","f":"Dawntrail dungeon chests","pct":4.866,"n":176456}]
-    },
-    {
-      "i": 36637,
-      "n": "Royal Lunatender",
-      "c": "Minion",
-      "src": [
-        {"g":"Treasure maps","p":"Ophiotauroskin map","f":"treasure coffer","pct":8.635,"n":9276},
-        {
-          "g": "Treasure maps",
-          "p": "Saigaskin or Kumbhiraskin map",
-          "f": "treasure coffer",
-          "pct": 7.681,
-          "n": 4648
-        }
-      ]
+      "src": [{"g":"Dungeons","p":"The Underkeep","f":"Dawntrail dungeon chests","pct":4.873,"n":176752}]
     },
     {
       "i": 29402,
       "n": "Ruby Barding",
       "c": "Other",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.61,"n":14260}]
-    },
-    {
-      "i": 39309,
-      "n": "Salon Server's Vest",
-      "c": "Body",
-      "src": [
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · North Horn",
-          "f": "silver treasure coffer",
-          "pct": 0.446,
-          "n": 51379
-        },
-        {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Gilded Light",
-          "pct": 0.181,
-          "n": 52565
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · North Horn",
-          "f": "bronze treasure coffer",
-          "pct": 0.143,
-          "n": 292560
-        }
-      ]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.609,"n":14287}]
     },
     {
       "i": 24144,
       "n": "Samurai Barding",
       "c": "Other",
-      "src": [{"g":"Eureka","p":"Eureka Pyros","f":"Heat-warped Lockbox","pct":0.483,"n":73863}]
+      "src": [{"g":"Eureka","p":"Eureka Pyros","f":"Heat-warped Lockbox","pct":0.483,"n":73898}]
     },
     {
       "i": 47905,
@@ -3254,7 +3249,7 @@
       "i": 6522,
       "n": "Seating Module",
       "c": "Furnishing",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.471,"n":15938}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.469,"n":15995}]
     },
     {
       "i": 24326,
@@ -3265,16 +3260,24 @@
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
-          "pct": 0.094,
-          "n": 218374
+          "pct": 0.095,
+          "n": 218544
         }
       ]
     },
     {
-      "i": 24333,
-      "n": "Seeing Horde Katana",
-      "c": "Samurai's Arm",
-      "src": [{"g":"Bozja","p":"Bozjan Southern Front","f":"Southern Front Lockbox","pct":0.1,"n":218374}]
+      "i": 24334,
+      "n": "Seeing Horde Rapier",
+      "c": "Red Mage's Arm",
+      "src": [
+        {
+          "g": "Bozja",
+          "p": "Bozjan Southern Front",
+          "f": "Southern Front Lockbox",
+          "pct": 0.103,
+          "n": 218544
+        }
+      ]
     },
     {
       "i": 24329,
@@ -3286,7 +3289,21 @@
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.103,
-          "n": 218374
+          "n": 218544
+        }
+      ]
+    },
+    {
+      "i": 24323,
+      "n": "Seeing Horde Spear",
+      "c": "Lancer's Arm",
+      "src": [
+        {
+          "g": "Bozja",
+          "p": "Bozjan Southern Front",
+          "f": "Southern Front Lockbox",
+          "pct": 0.102,
+          "n": 218544
         }
       ]
     },
@@ -3299,23 +3316,35 @@
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
-          "pct": 0.103,
-          "n": 218374
+          "pct": 0.102,
+          "n": 218544
         },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.02,"n":307436}
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.021,"n":308224}
       ]
     },
     {
-      "i": 30855,
-      "n": "Seiryu's Sanctified Ephemeris",
-      "c": "Astrologian's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.301,"n":8628}]
+      "i": 24495,
+      "n": "Seiryu Statuette",
+      "c": "Tabletop",
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.07,"n":308224}]
     },
     {
-      "i": 30850,
-      "n": "Seiryu's Sanctified Revolver",
-      "c": "Machinist's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.255,"n":8628}]
+      "i": 30848,
+      "n": "Seiryu's Sanctified Daggers",
+      "c": "Rogue's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.265,"n":8671}]
+    },
+    {
+      "i": 30856,
+      "n": "Seiryu's Sanctified Katana",
+      "c": "Samurai's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.277,"n":8671}]
+    },
+    {
+      "i": 30845,
+      "n": "Seiryu's Sanctified War Axe",
+      "c": "Marauder's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.196,"n":8671}]
     },
     {
       "i": 13089,
@@ -3327,7 +3356,7 @@
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.052,
-          "n": 218374
+          "n": 218544
         }
       ]
     },
@@ -3335,7 +3364,7 @@
       "i": 14080,
       "n": "Sephirotic Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":308224}]
     },
     {
       "i": 27911,
@@ -3346,11 +3375,39 @@
           "g": "Dungeons",
           "p": "Akadaemia Anyder",
           "f": "Shadowbringers dungeon chests",
-          "pct": 9.92,
-          "n": 7300
+          "pct": 9.899,
+          "n": 7317
         },
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.171,"n":8628},
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.521,"n":15938}
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":1.165,"n":8671},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.525,"n":15995}
+      ]
+    },
+    {
+      "i": 28905,
+      "n": "Shell Leather",
+      "c": "Leather",
+      "src": [
+        {
+          "g": "Treasure maps",
+          "p": "Gliderskin or Zonureskin map",
+          "f": "treasure coffer",
+          "pct": 0.879,
+          "n": 8530
+        }
+      ]
+    },
+    {
+      "i": 48192,
+      "n": "Shield of Sanctifying Light",
+      "c": "Shield",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.162,
+          "n": 38956
+        }
       ]
     },
     {
@@ -3362,29 +3419,23 @@
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
-          "pct": 0.093,
-          "n": 218374
+          "pct": 0.092,
+          "n": 218544
         },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.019,"n":307436}
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.018,"n":308224}
       ]
     },
     {
-      "i": 30073,
-      "n": "Shinryu's Ephemeral Daggers",
-      "c": "Rogue's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.243,"n":8628}]
-    },
-    {
-      "i": 30081,
-      "n": "Shinryu's Ephemeral Katana",
-      "c": "Samurai's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.209,"n":8628}]
+      "i": 30084,
+      "n": "Shinryu's Ephemeral Chakrams",
+      "c": "Dancer's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.334,"n":8671}]
     },
     {
       "i": 20754,
       "n": "Shinryu's Wing",
       "c": "Wall-mounted",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.061,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.061,"n":308224}]
     },
     {
       "i": 40441,
@@ -3500,8 +3551,8 @@
           "g": "Dungeons",
           "p": "Yuweyawata Field Station",
           "f": "Dawntrail dungeon chests",
-          "pct": 5.065,
-          "n": 146105
+          "pct": 5.066,
+          "n": 146355
         }
       ]
     },
@@ -3512,16 +3563,22 @@
       "src": [{"g":"Eureka","p":"Eureka Pyros","f":"Heavens' Warg (Skoll)","fate":1}]
     },
     {
-      "i": 44488,
-      "n": "Spinettesaurus",
+      "i": 16557,
+      "n": "Sophic Barding",
+      "c": "Other",
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.096,"n":308224}]
+    },
+    {
+      "i": 43581,
+      "n": "Speaking Stone",
       "c": "Minion",
       "src": [
         {
-          "g": "Deep dungeons",
-          "p": "Pilgrim's Traverse",
-          "f": "Sack of Silvered Light",
-          "pct": 0.324,
-          "n": 57057
+          "g": "Dungeons",
+          "p": "The Skydeep Cenote",
+          "f": "Dawntrail dungeon chests",
+          "pct": 5.036,
+          "n": 52282
         }
       ]
     },
@@ -3529,13 +3586,7 @@
       "i": 7544,
       "n": "Spriggan Cap",
       "c": "Head",
-      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":3.144,"n":2481}]
-    },
-    {
-      "i": 25047,
-      "n": "Staff of the Demon",
-      "c": "Two–handed Thaumaturge's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.255,"n":8628}]
+      "src": [{"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":3.131,"n":2491}]
     },
     {
       "i": 41466,
@@ -3561,15 +3612,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 0.746,
-          "n": 142035
+          "pct": 0.745,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.079,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -3724,37 +3775,46 @@
       ]
     },
     {
-      "i": 27292,
-      "n": "Stuffed Fuath",
-      "c": "Tabletop",
-      "src": [
-        {
-          "g": "Treasure maps",
-          "p": "Gliderskin or Zonureskin map",
-          "f": "treasure coffer",
-          "pct": 0.13,
-          "n": 8471
-        }
-      ]
-    },
-    {
       "i": 22545,
       "n": "Stuffed Tsukuyomi",
       "c": "Tabletop",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.061,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.061,"n":308224}]
+    },
+    {
+      "i": 27941,
+      "n": "Summer Indigo Shirt",
+      "c": "Body",
+      "src": [
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · South Horn",
+          "f": "silver treasure coffer",
+          "pct": 1.624,
+          "n": 142189
+        },
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.6,"n":15995},
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · South Horn",
+          "f": "bronze treasure coffer",
+          "pct": 0.165,
+          "n": 884976
+        },
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.083,"n":308224}
+      ]
     },
     {
       "i": 30088,
       "n": "Sungold Talos",
       "c": "Minion",
       "src": [
-        {"g":"Map portals","p":"The Dungeons of Lyhe Ghiah","f":"portal chest","pct":7.831,"n":3984},
+        {"g":"Map portals","p":"The Dungeons of Lyhe Ghiah","f":"portal chest","pct":7.794,"n":4003},
         {
           "g": "Map portals",
           "p": "The Shifting Oubliettes of Lyhe Ghiah",
           "f": "portal chest",
-          "pct": 5.315,
-          "n": 12776
+          "pct": 5.307,
+          "n": 12851
         }
       ]
     },
@@ -3763,61 +3823,61 @@
       "n": "Suzaku Barding",
       "c": "Other",
       "src": [
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.582,"n":14260},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.581,"n":14287},
         {
           "g": "Bozja",
           "p": "Bozjan Southern Front",
           "f": "Southern Front Lockbox",
           "pct": 0.099,
-          "n": 218374
+          "n": 218544
         },
-        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.024,"n":307436}
+        {"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.025,"n":308224}
       ]
     },
     {
       "i": 23863,
       "n": "Suzaku Wall Hanging",
       "c": "Wall-mounted",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.065,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.065,"n":308224}]
     },
     {
-      "i": 30840,
-      "n": "Suzaku's Flame-kissed Chokuto",
-      "c": "Samurai's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.278,"n":8628}]
+      "i": 30837,
+      "n": "Suzaku's Flame-kissed Grimoire",
+      "c": "Arcanist's Grimoire",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.415,"n":8671}]
     },
     {
       "i": 30833,
       "n": "Suzaku's Flame-kissed Odachi",
       "c": "Dark Knight's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.336,"n":8628}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.334,"n":8671}]
     },
     {
-      "i": 30841,
-      "n": "Suzaku's Flame-kissed Rapier",
-      "c": "Red Mage's Arm",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.406,"n":8628}]
+      "i": 30836,
+      "n": "Suzaku's Flame-kissed Rod",
+      "c": "Two–handed Thaumaturge's Arm",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Gold-tinged Sack","pct":0.323,"n":8671}]
     },
     {
       "i": 52630,
       "n": "Sweatcloth",
       "c": "Cloth",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":5.191,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.126,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":5.213,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.153,"n":119177}
       ]
     },
     {
-      "i": 15598,
-      "n": "Sword of the Round",
-      "c": "Gladiator's Arm",
-      "src": [{"g":"Deep dungeons","p":"Heaven-on-High","f":"Platinum-haloed Sack","pct":0.434,"n":7375}]
+      "i": 8785,
+      "n": "Syrcus Tower",
+      "c": "Furnishing",
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Silver-tinged Sack","pct":0.6,"n":15995}]
     },
     {
       "i": 43579,
       "n": "Tankardtender",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"Tender Valley","f":"Dawntrail dungeon chests","pct":5.023,"n":64107}]
+      "src": [{"g":"Dungeons","p":"Tender Valley","f":"Dawntrail dungeon chests","pct":5.042,"n":64299}]
     },
     {
       "i": 48189,
@@ -3828,8 +3888,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.134,
-          "n": 38891
+          "pct": 0.133,
+          "n": 38956
         }
       ]
     },
@@ -3842,8 +3902,30 @@
           "g": "Dungeons",
           "p": "Alzadaal's Legacy",
           "f": "Endwalker dungeon chests",
-          "pct": 5.394,
-          "n": 18195
+          "pct": 5.399,
+          "n": 18302
+        }
+      ]
+    },
+    {
+      "i": 10394,
+      "n": "Thavnairian Armlets",
+      "c": "Hands",
+      "src": [
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.055,"n":11095},
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "silver treasure coffer",
+          "pct": 0.134,
+          "n": 51518
+        },
+        {
+          "g": "Occult Crescent",
+          "p": "Occult Crescent · North Horn",
+          "f": "bronze treasure coffer",
+          "pct": 0.052,
+          "n": 293473
         }
       ]
     },
@@ -3851,7 +3933,13 @@
       "i": 10393,
       "n": "Thavnairian Bustier",
       "c": "Body",
-      "src": [{"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.943,"n":11031}]
+      "src": [{"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.937,"n":11095}]
+    },
+    {
+      "i": 10396,
+      "n": "Thavnairian Sandals",
+      "c": "Feet",
+      "src": [{"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.946,"n":11095}]
     },
     {
       "i": 46844,
@@ -3862,8 +3950,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 1.345,
-          "n": 38891
+          "pct": 1.343,
+          "n": 38956
         }
       ]
     },
@@ -3872,8 +3960,8 @@
       "n": "The Faces We Wear - Professorial Glasses",
       "c": "Miscellany",
       "src": [
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":3.168,"n":118891},
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":2.494,"n":25466}
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":3.167,"n":119177},
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":2.486,"n":25666}
       ]
     },
     {
@@ -3892,6 +3980,20 @@
       ]
     },
     {
+      "i": 38543,
+      "n": "The Fae's Crown Axe",
+      "c": "Marauder's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.141,
+          "n": 38956
+        }
+      ]
+    },
+    {
       "i": 38549,
       "n": "The Fae's Crown Cane",
       "c": "Two–handed Conjurer's Arm",
@@ -3900,36 +4002,78 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.111,
-          "n": 38891
+          "pct": 0.11,
+          "n": 38956
         }
       ]
     },
     {
-      "i": 38552,
-      "n": "The Fae's Crown Codex",
-      "c": "Scholar's Arm",
+      "i": 38551,
+      "n": "The Fae's Crown Grimoire",
+      "c": "Arcanist's Grimoire",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.09,
+          "n": 38956
+        }
+      ]
+    },
+    {
+      "i": 38547,
+      "n": "The Fae's Crown Guillotine",
+      "c": "Dark Knight's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.126,
+          "n": 38956
+        }
+      ]
+    },
+    {
+      "i": 38554,
+      "n": "The Fae's Crown Katana",
+      "c": "Samurai's Arm",
       "src": [
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.121,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
     {
-      "i": 38545,
-      "n": "The Fae's Crown Longbow",
-      "c": "Archer's Arm",
+      "i": 38556,
+      "n": "The Fae's Crown Manatrigger",
+      "c": "Gunbreaker's Arm",
       "src": [
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.159,
-          "n": 38891
+          "pct": 0.128,
+          "n": 38956
+        }
+      ]
+    },
+    {
+      "i": 38550,
+      "n": "The Fae's Crown Rod",
+      "c": "Two–handed Thaumaturge's Arm",
+      "src": [
+        {
+          "g": "Deep dungeons",
+          "p": "Pilgrim's Traverse",
+          "f": "Sack of Platinum Light",
+          "pct": 0.133,
+          "n": 38956
         }
       ]
     },
@@ -3942,8 +4086,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.139,
-          "n": 38891
+          "pct": 0.141,
+          "n": 38956
         }
       ]
     },
@@ -3956,8 +4100,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.147,
-          "n": 38891
+          "pct": 0.149,
+          "n": 38956
         }
       ]
     },
@@ -3971,21 +4115,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.149,
-          "n": 38891
-        }
-      ]
-    },
-    {
-      "i": 21922,
-      "n": "The Gold Whisker",
-      "c": "Minion",
-      "src": [
-        {
-          "g": "Map portals",
-          "p": "The Hidden Canals of Uznair",
-          "f": "portal chest",
-          "pct": 2.891,
-          "n": 57896
+          "n": 38956
         }
       ]
     },
@@ -3998,16 +4128,16 @@
           "g": "Map portals",
           "p": "The Shifting Altars of Uznair",
           "f": "portal chest",
-          "pct": 0.423,
-          "n": 37395
+          "pct": 0.424,
+          "n": 37508
         },
-        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.388,"n":14966},
+        {"g":"Map portals","p":"The Lost Canals of Uznair","f":"portal chest","pct":0.386,"n":15020},
         {
           "g": "Treasure maps",
           "p": "Gaganaskin or Gazelleskin map",
           "f": "treasure coffer",
           "pct": 0.013,
-          "n": 14823
+          "n": 14889
         }
       ]
     },
@@ -4021,21 +4151,21 @@
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
           "pct": 4.79,
-          "n": 19205
+          "n": 19247
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold bunny coffer",
-          "pct": 4.704,
-          "n": 25340
+          "pct": 4.697,
+          "n": 25506
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 2.002,
-          "n": 41066
+          "pct": 1.998,
+          "n": 41144
         }
       ]
     },
@@ -4043,7 +4173,7 @@
       "i": 27986,
       "n": "Titania Barding",
       "c": "Other",
-      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.568,"n":14260}]
+      "src": [{"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.574,"n":14287}]
     },
     {
       "i": 44486,
@@ -4054,8 +4184,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Silvered Light",
-          "pct": 0.324,
-          "n": 57057
+          "pct": 0.325,
+          "n": 57240
         }
       ]
     },
@@ -4064,8 +4194,8 @@
       "n": "Torch",
       "c": "Miscellany",
       "src": [
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":2.891,"n":118891},
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":2.093,"n":25466}
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":2.893,"n":119177},
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":2.112,"n":25666}
       ]
     },
     {
@@ -4073,13 +4203,13 @@
       "n": "Training Mat",
       "c": "Rug",
       "src": [
-        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.672,"n":70617},
+        {"g":"Treasure maps","p":"Gargantuaskin map","f":"treasure coffer","pct":1.667,"n":70842},
         {
           "g": "Treasure maps",
           "p": "Loboskin or Br'aaxskin map",
           "f": "treasure coffer",
-          "pct": 0.383,
-          "n": 13823
+          "pct": 0.38,
+          "n": 13930
         }
       ]
     },
@@ -4088,13 +4218,13 @@
       "n": "True Barding of Light",
       "c": "Other",
       "src": [
-        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.673,"n":14260},
+        {"g":"Deep dungeons","p":"Eureka Orthos","f":"Bronze-tinged Sack","pct":0.672,"n":14287},
         {
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
-          "pct": 0.093,
-          "n": 38891
+          "pct": 0.092,
+          "n": 38956
         }
       ]
     },
@@ -4103,8 +4233,23 @@
       "n": "Twilight Gemstone",
       "c": "Miscellany",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":4.842,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.376,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":4.827,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":4.377,"n":119177}
+      ]
+    },
+    {
+      "i": 15827,
+      "n": "Twilight over Thanalan Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.127,"n":11095},
+        {
+          "g": "Treasure maps",
+          "p": "Archaeoskin, Wyvernskin or Dragonskin map",
+          "f": "treasure coffer",
+          "pct": 0.186,
+          "n": 5910
+        }
       ]
     },
     {
@@ -4187,8 +4332,8 @@
       "n": "Unfriendly Yan Neon Wall Light",
       "c": "Wall-mounted",
       "src": [
-        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.414,"n":25466},
-        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.219,"n":118891}
+        {"g":"Map portals","p":"Cenote Ja Ja Gural","f":"portal chest","pct":1.434,"n":25666},
+        {"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":1.221,"n":119177}
       ]
     },
     {
@@ -4200,10 +4345,39 @@
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 12.438,
-          "n": 5869
+          "pct": 12.487,
+          "n": 5910
         },
-        {"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":5.844,"n":2481}
+        {"g":"Treasure maps","p":"A Realm Reborn maps","f":"treasure coffer","pct":5.821,"n":2491}
+      ]
+    },
+    {
+      "i": 33124,
+      "n": "Unmatching Pieces Orchestrion Roll",
+      "c": "Orchestrion Roll",
+      "src": [
+        {
+          "g": "Map portals",
+          "p": "The Shifting Oubliettes of Lyhe Ghiah",
+          "f": "portal chest",
+          "pct": 4.552,
+          "n": 12851
+        },
+        {"g":"Map portals","p":"The Dungeons of Lyhe Ghiah","f":"portal chest","pct":4.322,"n":4003}
+      ]
+    },
+    {
+      "i": 17977,
+      "n": "Unmoving Maneki Moogle",
+      "c": "Tabletop",
+      "src": [
+        {
+          "g": "Treasure maps",
+          "p": "Gaganaskin or Gazelleskin map",
+          "f": "treasure coffer",
+          "pct": 0.208,
+          "n": 14889
+        }
       ]
     },
     {
@@ -4211,13 +4385,13 @@
       "n": "Unspoken Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.879,"n":11031},
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":0.874,"n":11095},
         {
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 0.273,
-          "n": 5869
+          "pct": 0.271,
+          "n": 5910
         }
       ]
     },
@@ -4230,22 +4404,22 @@
           "g": "Dungeons",
           "p": "Saint Mocianne's Arboretum (Hard)",
           "f": "Stormblood dungeon chests",
-          "pct": 14.182,
-          "n": 14649
+          "pct": 14.151,
+          "n": 14675
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "silver treasure coffer",
           "pct": 0.38,
-          "n": 51379
+          "n": 51518
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · North Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.103,
-          "n": 292560
+          "pct": 0.102,
+          "n": 293473
         }
       ]
     },
@@ -4258,15 +4432,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 0.725,
-          "n": 142035
+          "pct": 0.724,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
-          "pct": 0.075,
-          "n": 883678
+          "pct": 0.074,
+          "n": 884976
         }
       ]
     },
@@ -4280,7 +4454,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.118,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -4289,34 +4463,13 @@
       "n": "Whisper of the Land Orchestrion Roll",
       "c": "Orchestrion Roll",
       "src": [
-        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.36,"n":11031},
+        {"g":"Map portals","p":"The Aquapolis","f":"portal chest","pct":1.361,"n":11095},
         {
           "g": "Treasure maps",
           "p": "Archaeoskin, Wyvernskin or Dragonskin map",
           "f": "treasure coffer",
-          "pct": 0.273,
-          "n": 5869
-        }
-      ]
-    },
-    {
-      "i": 24006,
-      "n": "Whisperfine Woolen Boots",
-      "c": "Feet",
-      "src": [
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · South Horn",
-          "f": "silver treasure coffer",
-          "pct": 1.612,
-          "n": 142035
-        },
-        {
-          "g": "Occult Crescent",
-          "p": "Occult Crescent · South Horn",
-          "f": "bronze treasure coffer",
-          "pct": 0.165,
-          "n": 883678
+          "pct": 0.271,
+          "n": 5910
         }
       ]
     },
@@ -4329,15 +4482,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.602,
-          "n": 142035
+          "pct": 1.601,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.165,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -4350,15 +4503,15 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver treasure coffer",
-          "pct": 1.59,
-          "n": 142035
+          "pct": 1.589,
+          "n": 142189
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "bronze treasure coffer",
           "pct": 0.165,
-          "n": 883678
+          "n": 884976
         }
       ]
     },
@@ -4371,22 +4524,22 @@
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold bunny coffer",
-          "pct": 3.721,
-          "n": 25340
+          "pct": 3.717,
+          "n": 25506
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "gold pot coffer",
-          "pct": 3.629,
-          "n": 19205
+          "pct": 3.621,
+          "n": 19247
         },
         {
           "g": "Occult Crescent",
           "p": "Occult Crescent · South Horn",
           "f": "silver pot coffer",
-          "pct": 2.092,
-          "n": 41066
+          "pct": 2.09,
+          "n": 41144
         }
       ]
     },
@@ -4399,8 +4552,8 @@
           "g": "Map portals",
           "p": "The Shifting Gymnasion Agonon",
           "f": "portal chest",
-          "pct": 0.543,
-          "n": 24119
+          "pct": 0.538,
+          "n": 24330
         }
       ]
     },
@@ -4408,13 +4561,21 @@
       "i": 35974,
       "n": "Wind-up Anima",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"The Tower Of Babil","f":"Endwalker dungeon chests","pct":4.3,"n":29183}]
+      "src": [
+        {
+          "g": "Dungeons",
+          "p": "The Tower Of Babil",
+          "f": "Endwalker dungeon chests",
+          "pct": 4.267,
+          "n": 29416
+        }
+      ]
     },
     {
       "i": 39478,
       "n": "Wind-up Cagnazzo ",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"Lapis Manalis","f":"Endwalker dungeon chests","pct":4.55,"n":22382}]
+      "src": [{"g":"Dungeons","p":"Lapis Manalis","f":"Endwalker dungeon chests","pct":4.594,"n":22505}]
     },
     {
       "i": 46785,
@@ -4425,8 +4586,8 @@
           "g": "Deep dungeons",
           "p": "Pilgrim's Traverse",
           "f": "Sack of Gilded Light",
-          "pct": 0.487,
-          "n": 52565
+          "pct": 0.49,
+          "n": 52661
         }
       ]
     },
@@ -4439,8 +4600,8 @@
           "g": "Treasure maps",
           "p": "Gliderskin or Zonureskin map",
           "f": "treasure coffer",
-          "pct": 7.779,
-          "n": 8471
+          "pct": 7.831,
+          "n": 8530
         }
       ]
     },
@@ -4453,8 +4614,8 @@
           "g": "Dungeons",
           "p": "The Lunar Subterrane",
           "f": "Endwalker dungeon chests",
-          "pct": 5.422,
-          "n": 29081
+          "pct": 5.443,
+          "n": 29215
         }
       ]
     },
@@ -4462,7 +4623,7 @@
       "i": 35972,
       "n": "Wind-up Magus Sisters",
       "c": "Minion",
-      "src": [{"g":"Dungeons","p":"The Tower Of Zot","f":"Endwalker dungeon chests","pct":4.688,"n":28189}]
+      "src": [{"g":"Dungeons","p":"The Tower Of Zot","f":"Endwalker dungeon chests","pct":4.659,"n":28374}]
     },
     {
       "i": 38453,
@@ -4474,7 +4635,7 @@
           "p": "The Shifting Gymnasion Agonon",
           "f": "portal chest",
           "pct": 0.522,
-          "n": 24119
+          "n": 24330
         }
       ]
     },
@@ -4487,8 +4648,8 @@
           "g": "Dungeons",
           "p": "The Fell Court Of Troia",
           "f": "Endwalker dungeon chests",
-          "pct": 4.972,
-          "n": 16272
+          "pct": 4.984,
+          "n": 16362
         }
       ]
     },
@@ -4502,7 +4663,7 @@
           "p": "Pilgrim's Traverse",
           "f": "Sack of Platinum Light",
           "pct": 0.126,
-          "n": 38891
+          "n": 38956
         }
       ]
     },
@@ -4510,7 +4671,7 @@
       "i": 23213,
       "n": "Wooden Hakutaku Eye",
       "c": "Reagent",
-      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"gold bunny coffer","pct":22.953,"n":623}]
+      "src": [{"g":"Eureka","p":"Eureka Pagos","f":"gold bunny coffer","pct":22.917,"n":624}]
     },
     {
       "i": 50804,
@@ -4531,7 +4692,7 @@
       "i": 46829,
       "n": "Yan Horn",
       "c": "Other",
-      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":2.174,"n":118891}]
+      "src": [{"g":"Map portals","p":"Vault Oneiron","f":"portal chest","pct":2.173,"n":119177}]
     },
     {
       "i": 24286,
@@ -4544,15 +4705,15 @@
       "n": "Yukinko Snowflake",
       "c": "Minion",
       "src": [
-        {"g":"Eureka","p":"Eureka Hydatos","f":"Moisture-warped Lockbox","pct":0.154,"n":1599282},
-        {"g":"Eureka","p":"Eureka Hydatos","f":"Hydatos Lockbox","pct":0.045,"n":629409}
+        {"g":"Eureka","p":"Eureka Hydatos","f":"Moisture-warped Lockbox","pct":0.154,"n":1599310},
+        {"g":"Eureka","p":"Eureka Hydatos","f":"Hydatos Lockbox","pct":0.045,"n":629666}
       ]
     },
     {
       "i": 17522,
       "n": "Zurvanite Barding",
       "c": "Other",
-      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":307436}]
+      "src": [{"g":"Bozja","p":"Zadnor","f":"Zadnor Lockbox","pct":0.1,"n":308224}]
     }
   ],
   "maps": [
@@ -4561,108 +4722,108 @@
       "p": "The Aquapolis",
       "exp": "A Realm Reborn",
       "maps": [12243],
-      "rec": 11031,
+      "rec": 11095,
       "loot": [
-        [12932,11.295],
-        [12931,10.951],
-        [12935,10.489],
-        [16906,6.364],
+        [12932,11.32],
+        [12931,10.924],
+        [12935,10.509],
+        [16906,6.363],
         [12934,4.759],
-        [14957,4.678],
-        [12523,4.632],
-        [17574,4.632],
-        [12933,4.505],
-        [12633,4.442],
-        [15982,3.69],
-        [15981,3.662],
-        [16907,2.801],
-        [12527,2.402],
-        [15983,1.795],
-        [16724,1.668],
-        [16729,1.632],
-        [16725,1.605],
+        [14957,4.696],
+        [17574,4.633],
+        [12523,4.624],
+        [12933,4.498],
+        [12633,4.434],
+        [15982,3.686],
+        [15981,3.677],
+        [16907,2.794],
+        [12527,2.388],
+        [15983,1.803],
+        [16724,1.658],
+        [16729,1.64],
+        [16725,1.595],
         [16731,1.586],
         [16732,1.586],
-        [17019,1.568],
+        [17019,1.577],
         [17632,1.541],
-        [6177,1.514],
-        [15945,1.487],
-        [16721,1.478],
-        [16728,1.478],
-        [13275,1.469],
+        [6177,1.523],
+        [15945,1.478],
+        [15984,1.478],
+        [16721,1.469],
         [16726,1.469],
-        [15984,1.46],
-        [6188,1.414],
-        [14833,1.414],
-        [14830,1.405],
-        [16727,1.369],
-        [15829,1.36],
-        [16730,1.324],
-        [14835,1.296],
-        [14831,1.278],
-        [14836,1.26],
-        [15828,1.26],
-        [10387,1.242],
-        [14832,1.215],
-        [10388,1.197],
-        [13769,1.133],
-        [15827,1.124],
-        [10389,1.115],
-        [13272,1.097],
-        [14834,1.079],
-        [10394,1.061],
-        [10395,0.979],
-        [10391,0.961],
-        [10396,0.952],
-        [10393,0.943],
-        [16810,0.934],
-        [10392,0.916],
-        [7566,0.888],
-        [10390,0.888],
-        [16807,0.879],
-        [12052,0.852],
-        [15447,0.798],
-        [12049,0.716],
-        [12053,0.616],
-        [16733,0.589],
-        [7567,0.535],
-        [9349,0.535],
-        [14155,0.535],
-        [14173,0.535],
-        [5375,0.517],
-        [16706,0.48],
-        [12584,0.453],
-        [14146,0.453],
-        [14157,0.444],
-        [14171,0.435],
-        [16708,0.426],
-        [12056,0.417],
-        [14149,0.417],
-        [14174,0.417],
-        [14172,0.408],
-        [16705,0.399],
-        [14152,0.39],
-        [7564,0.381],
-        [16707,0.381],
-        [12619,0.363],
-        [8202,0.354],
-        [15645,0.354],
-        [5339,0.335],
-        [12054,0.335],
-        [12593,0.335],
-        [12621,0.335],
-        [14175,0.326],
-        [14150,0.317],
-        [14156,0.317],
-        [15649,0.317],
-        [12618,0.299],
-        [14153,0.29],
-        [12617,0.281],
-        [12057,0.263],
-        [6184,0.227],
-        [14147,0.218],
-        [12567,0.181],
-        [12620,0.163]
+        [16728,1.469],
+        [13275,1.46],
+        [6188,1.415],
+        [14830,1.406],
+        [14833,1.406],
+        [16727,1.379],
+        [15829,1.361],
+        [16730,1.316],
+        [14835,1.298],
+        [14831,1.289],
+        [15828,1.28],
+        [14836,1.253],
+        [10387,1.244],
+        [14832,1.208],
+        [10388,1.199],
+        [13769,1.136],
+        [15827,1.127],
+        [10389,1.109],
+        [13272,1.091],
+        [14834,1.082],
+        [10394,1.055],
+        [10395,0.973],
+        [10391,0.964],
+        [10396,0.946],
+        [10393,0.937],
+        [16810,0.928],
+        [10392,0.919],
+        [7566,0.892],
+        [10390,0.883],
+        [16807,0.874],
+        [12052,0.847],
+        [15447,0.793],
+        [12049,0.712],
+        [12053,0.613],
+        [16733,0.586],
+        [7567,0.55],
+        [9349,0.541],
+        [5375,0.532],
+        [14155,0.532],
+        [14173,0.532],
+        [16706,0.478],
+        [12584,0.451],
+        [14146,0.451],
+        [14157,0.442],
+        [14171,0.433],
+        [16708,0.424],
+        [12056,0.415],
+        [14149,0.415],
+        [14174,0.415],
+        [14172,0.406],
+        [14152,0.397],
+        [16705,0.397],
+        [7564,0.379],
+        [16707,0.379],
+        [12619,0.361],
+        [8202,0.352],
+        [15645,0.352],
+        [12621,0.342],
+        [5339,0.333],
+        [12054,0.333],
+        [12593,0.333],
+        [14175,0.324],
+        [14150,0.315],
+        [14156,0.315],
+        [15649,0.315],
+        [12618,0.297],
+        [14153,0.288],
+        [12617,0.279],
+        [12057,0.261],
+        [6184,0.225],
+        [14147,0.216],
+        [12567,0.18],
+        [12620,0.171]
       ]
     },
     {
@@ -4670,48 +4831,48 @@
       "p": "The Shifting Altars of Uznair",
       "exp": "Stormblood",
       "maps": [17836,24794],
-      "rec": 37395,
+      "rec": 37508,
       "loot": [
-        [23375,12.913],
-        [22464,12.48],
-        [22463,9.405],
-        [23376,8.862],
-        [24222,8.357],
-        [24336,8.145],
-        [24804,8.127],
-        [23899,3.372],
-        [20757,3.059],
-        [20760,2.901],
+        [23375,12.912],
+        [22464,12.477],
+        [22463,9.403],
+        [23376,8.854],
+        [24222,8.353],
+        [24336,8.148],
+        [24804,8.118],
+        [23899,3.37],
+        [20757,3.066],
+        [20760,2.909],
         [20756,2.877],
-        [20759,2.803],
-        [20758,2.704],
-        [23878,1.741],
-        [23901,1.596],
-        [24527,1.345],
-        [24903,0.778],
-        [24256,0.757],
-        [24248,0.751],
-        [24259,0.751],
-        [21280,0.719],
-        [24257,0.69],
-        [24245,0.687],
-        [24247,0.685],
-        [24253,0.682],
+        [20759,2.797],
+        [20758,2.706],
+        [23878,1.746],
+        [23901,1.6],
+        [24527,1.341],
+        [24903,0.784],
+        [24256,0.76],
+        [24248,0.757],
+        [24259,0.749],
+        [21280,0.717],
+        [24257,0.688],
+        [24245,0.685],
+        [24247,0.683],
+        [24253,0.68],
         [24250,0.677],
-        [24244,0.669],
-        [24246,0.666],
+        [24244,0.667],
+        [24246,0.664],
         [24252,0.661],
-        [21283,0.658],
-        [24254,0.652],
-        [24251,0.65],
-        [24260,0.634],
-        [24249,0.599],
-        [24258,0.562],
-        [23897,0.452],
-        [17863,0.423],
-        [17861,0.409],
-        [17862,0.398],
-        [17978,0.385]
+        [21283,0.656],
+        [24254,0.653],
+        [24251,0.651],
+        [24260,0.632],
+        [24249,0.6],
+        [24258,0.565],
+        [23897,0.451],
+        [17863,0.424],
+        [17861,0.411],
+        [17862,0.4],
+        [17978,0.387]
       ]
     },
     {
@@ -4719,41 +4880,41 @@
       "p": "The Lost Canals of Uznair",
       "exp": "Stormblood",
       "maps": [17836,24794],
-      "rec": 14966,
+      "rec": 15020,
       "loot": [
-        [23375,16.364],
-        [22464,16.23],
-        [22463,12.355],
-        [23376,11.038],
-        [24222,8.967],
-        [24804,8.86],
-        [24336,8.847],
-        [23899,4.37],
-        [23878,2.278],
-        [24527,1.149],
-        [21280,0.822],
-        [21283,0.795],
-        [24252,0.735],
-        [24257,0.708],
-        [24248,0.702],
-        [24260,0.682],
-        [24244,0.648],
-        [24251,0.641],
-        [24259,0.641],
-        [24249,0.635],
-        [24258,0.621],
-        [24256,0.615],
-        [24254,0.588],
-        [24253,0.548],
-        [24247,0.541],
-        [24250,0.514],
-        [24245,0.468],
-        [17862,0.454],
-        [17978,0.448],
-        [17861,0.441],
-        [24246,0.441],
-        [17863,0.388],
-        [23897,0.374],
+        [23375,16.325],
+        [22464,16.238],
+        [22463,12.403],
+        [23376,11.025],
+        [24222,8.961],
+        [24804,8.888],
+        [24336,8.828],
+        [23899,4.368],
+        [23878,2.277],
+        [24527,1.152],
+        [21280,0.819],
+        [21283,0.799],
+        [24252,0.732],
+        [24257,0.719],
+        [24248,0.699],
+        [24260,0.679],
+        [24244,0.646],
+        [24251,0.639],
+        [24259,0.639],
+        [24249,0.632],
+        [24258,0.619],
+        [24256,0.613],
+        [24254,0.593],
+        [24247,0.546],
+        [24253,0.546],
+        [24250,0.513],
+        [24245,0.466],
+        [17862,0.453],
+        [17978,0.446],
+        [17861,0.439],
+        [24246,0.439],
+        [17863,0.386],
+        [23897,0.373],
         [24903,0.073]
       ]
     },
@@ -4762,37 +4923,37 @@
       "p": "The Hidden Canals of Uznair",
       "exp": "Stormblood",
       "maps": [19770],
-      "rec": 57896,
+      "rec": 58180,
       "loot": [
-        [24336,25.665],
-        [24804,23.097],
-        [23375,8.208],
-        [22474,6.669],
-        [22476,6.56],
-        [21060,5.489],
-        [24002,5.477],
-        [24527,4.643],
+        [24336,25.672],
+        [24804,23.084],
+        [23375,8.206],
+        [22474,6.666],
+        [22476,6.561],
+        [21060,5.495],
+        [24002,5.469],
+        [24527,4.658],
         [24222,4.225],
-        [23897,3.066],
-        [24903,3.061],
+        [24903,3.07],
+        [23897,3.054],
         [21922,2.891],
-        [23901,0.584],
-        [20758,0.402],
+        [23901,0.581],
         [20759,0.402],
+        [20758,0.4],
         [20760,0.356],
-        [20756,0.352],
+        [20756,0.351],
         [20757,0.325],
-        [24252,0.054],
+        [24252,0.053],
         [24250,0.052],
         [24258,0.052],
+        [24245,0.05],
+        [24246,0.05],
         [24256,0.05],
         [24260,0.05],
-        [24245,0.048],
-        [24246,0.048],
         [24247,0.048],
         [24248,0.048],
         [24249,0.048],
-        [24257,0.047],
+        [24257,0.046],
         [24253,0.043],
         [24259,0.043],
         [24244,0.041],
@@ -4805,19 +4966,19 @@
       "p": "The Shifting Oubliettes of Lyhe Ghiah",
       "exp": "Shadowbringers",
       "maps": [26745,33328],
-      "rec": 12776,
+      "rec": 12851,
       "loot": [
-        [33869,31.293],
-        [27977,12.148],
-        [32830,11.248],
-        [30135,11.021],
-        [33027,10.496],
-        [31091,8.735],
-        [30088,5.315],
-        [33124,4.548],
-        [33121,4.305],
-        [32203,0.571],
-        [32858,0.321]
+        [33869,31.344],
+        [27977,12.131],
+        [32830,11.283],
+        [30135,11.003],
+        [33027,10.474],
+        [31091,8.723],
+        [30088,5.307],
+        [33124,4.552],
+        [33121,4.288],
+        [32203,0.576],
+        [32858,0.319]
       ]
     },
     {
@@ -4825,17 +4986,17 @@
       "p": "The Dungeons of Lyhe Ghiah",
       "exp": "Shadowbringers",
       "maps": [26745,33328],
-      "rec": 3984,
+      "rec": 4003,
       "loot": [
-        [33869,30.522],
-        [27977,11.396],
-        [31091,11.119],
-        [30135,10.793],
-        [33027,10.693],
-        [32830,10.191],
-        [30088,7.831],
-        [33121,4.468],
-        [33124,4.342]
+        [33869,30.477],
+        [27977,11.391],
+        [31091,11.167],
+        [30135,10.767],
+        [33027,10.767],
+        [32830,10.167],
+        [30088,7.794],
+        [33121,4.497],
+        [33124,4.322]
       ]
     },
     {
@@ -4843,15 +5004,15 @@
       "p": "The Excitatron 6000",
       "exp": "Endwalker",
       "maps": [36612,39593],
-      "rec": 8361,
+      "rec": 8413,
       "loot": [
-        [41653,28.418],
-        [39589,24.315],
-        [40700,23.263],
-        [37484,7.966],
-        [40375,7.906],
-        [37491,6.351],
-        [39590,5.825]
+        [41653,28.456],
+        [39589,24.308],
+        [40700,23.309],
+        [37484,7.94],
+        [40375,7.857],
+        [37491,6.312],
+        [39590,5.836]
       ]
     },
     {
@@ -4859,16 +5020,16 @@
       "p": "The Shifting Gymnasion Agonon",
       "exp": "Endwalker",
       "maps": [39591,39918],
-      "rec": 24119,
+      "rec": 24330,
       "loot": [
-        [41653,33.691],
-        [39589,19.006],
-        [40700,16.775],
-        [37491,8.62],
-        [40376,8.508],
+        [41653,33.711],
+        [39589,18.985],
+        [40700,16.778],
+        [37491,8.603],
+        [40376,8.512],
         [37484,6.576],
-        [39592,5.759],
-        [39484,0.543],
+        [39592,5.775],
+        [39484,0.538],
         [38453,0.522]
       ]
     },
@@ -4877,43 +5038,43 @@
       "p": "Cenote Ja Ja Gural",
       "exp": "Dawntrail",
       "maps": [43557,44349],
-      "rec": 25466,
+      "rec": 25666,
       "loot": [
-        [48228,9.189],
-        [45072,7.948],
-        [44133,7.771],
-        [45070,6.397],
-        [45006,6.004],
-        [50830,5.906],
-        [52631,5.505],
-        [52630,5.191],
+        [48228,9.117],
+        [45072,7.886],
+        [44133,7.711],
+        [45070,6.39],
+        [45006,5.985],
+        [50830,5.946],
+        [52631,5.595],
+        [52630,5.213],
         [48152,4.983],
-        [44506,4.893],
-        [41805,4.842],
-        [46261,4.771],
-        [45005,3.946],
-        [43572,3.33],
-        [44494,3.157],
-        [44257,2.957],
-        [46842,2.525],
-        [46845,2.494],
-        [46848,2.093],
-        [44934,1.72],
-        [48104,1.488],
-        [49847,1.414],
-        [45038,1.327],
-        [49846,1.272],
-        [51263,1.19],
-        [48225,1.143],
-        [51262,1.056],
-        [50795,1.013],
-        [44269,0.895],
-        [50797,0.805],
-        [44323,0.789],
-        [46147,0.66],
-        [52357,0.53],
-        [46106,0.526],
-        [46105,0.44]
+        [44506,4.882],
+        [41805,4.827],
+        [46261,4.792],
+        [45005,3.923],
+        [43572,3.32],
+        [44494,3.152],
+        [44257,2.934],
+        [46842,2.54],
+        [46845,2.486],
+        [46848,2.112],
+        [44934,1.707],
+        [48104,1.477],
+        [49847,1.434],
+        [49846,1.325],
+        [45038,1.317],
+        [51263,1.2],
+        [48225,1.134],
+        [51262,1.079],
+        [50795,1.032],
+        [44269,0.888],
+        [50797,0.81],
+        [44323,0.783],
+        [46147,0.655],
+        [52357,0.538],
+        [46106,0.522],
+        [46105,0.436]
       ]
     },
     {
@@ -4921,42 +5082,42 @@
       "p": "Vault Oneiron",
       "exp": "Dawntrail",
       "maps": [46185],
-      "rec": 118891,
+      "rec": 119177,
       "loot": [
-        [46261,11.375],
-        [48228,8.03],
-        [45072,6.868],
-        [50830,6.844],
-        [44506,4.619],
-        [45070,4.568],
-        [41805,4.376],
-        [45006,4.322],
+        [46261,11.364],
+        [48228,8.011],
+        [50830,6.853],
+        [45072,6.851],
+        [44506,4.62],
+        [45070,4.565],
+        [41805,4.377],
+        [45006,4.323],
         [48152,4.281],
-        [52630,4.126],
-        [52631,4.119],
-        [46845,3.168],
+        [52630,4.153],
+        [52631,4.138],
+        [46845,3.167],
         [46842,3.081],
-        [44257,3.075],
-        [46848,2.891],
+        [44257,3.068],
+        [46848,2.893],
         [44494,2.429],
-        [43572,2.263],
-        [46829,2.174],
-        [46105,1.616],
-        [46106,1.522],
-        [46147,1.513],
-        [47964,1.468],
-        [47965,1.462],
-        [45005,1.293],
-        [48225,1.237],
-        [49847,1.219],
+        [43572,2.261],
+        [46829,2.173],
+        [46105,1.612],
+        [46106,1.518],
+        [46147,1.512],
+        [47964,1.467],
+        [47965,1.463],
+        [45005,1.292],
+        [48225,1.234],
+        [49847,1.221],
         [49846,1.165],
-        [50795,1.028],
-        [50797,0.828],
-        [51263,0.725],
-        [51262,0.692],
-        [45038,0.596],
-        [48104,0.556],
-        [52357,0.474]
+        [50795,1.03],
+        [50797,0.83],
+        [51263,0.728],
+        [51262,0.696],
+        [45038,0.595],
+        [48104,0.555],
+        [52357,0.477]
       ]
     },
     {
@@ -4964,41 +5125,41 @@
       "p": "A Realm Reborn maps",
       "exp": "A Realm Reborn",
       "maps": [6688,6689,6690,6691,6692,8156],
-      "rec": 2481,
+      "rec": 2491,
       "loot": [
-        [9521,32.769],
-        [7047,9.311],
-        [7042,8.545],
-        [7771,8.102],
-        [5531,7.779],
-        [5119,7.537],
-        [14271,7.376],
-        [5501,7.134],
-        [5532,7.054],
-        [5530,6.973],
-        [5274,6.852],
-        [7772,6.167],
-        [5502,6.127],
-        [5261,5.965],
-        [8156,5.844],
-        [7046,5.723],
-        [7044,5.603],
-        [7043,5.2],
-        [8021,4.998],
-        [7045,4.837],
-        [7032,4.676],
-        [7041,4.393],
-        [8026,4.071],
-        [8028,3.99],
-        [7544,3.144],
-        [9296,2.701],
-        [9299,2.459],
-        [5357,2.136],
-        [5358,2.096],
-        [8202,0.403],
-        [6188,0.363],
-        [6177,0.322],
-        [6184,0.081]
+        [9521,32.637],
+        [7047,9.273],
+        [7042,8.551],
+        [7771,8.109],
+        [5531,7.788],
+        [5119,7.507],
+        [14271,7.346],
+        [5501,7.106],
+        [5532,7.025],
+        [5530,6.945],
+        [5274,6.865],
+        [7772,6.142],
+        [5502,6.102],
+        [5261,5.941],
+        [8156,5.821],
+        [7046,5.741],
+        [7044,5.58],
+        [7043,5.259],
+        [8021,4.978],
+        [7045,4.817],
+        [7032,4.697],
+        [7041,4.376],
+        [8026,4.055],
+        [8028,3.974],
+        [7544,3.131],
+        [9296,2.69],
+        [9299,2.449],
+        [5357,2.128],
+        [5358,2.088],
+        [8202,0.401],
+        [6188,0.361],
+        [6177,0.321],
+        [6184,0.08]
       ],
       "zones": [
         "Middle La Noscea",
@@ -5025,24 +5186,24 @@
       "p": "Archaeoskin, Wyvernskin or Dragonskin map",
       "exp": "Heavensward",
       "maps": [12241,12242,12243],
-      "rec": 5869,
+      "rec": 5910,
       "loot": [
-        [12645,22.15],
-        [12646,21.963],
-        [8156,12.438],
-        [14271,4.174],
-        [13275,1.823],
-        [6177,1.806],
-        [13746,0.716],
-        [14931,0.528],
-        [14932,0.528],
-        [15829,0.273],
-        [16807,0.273],
-        [17632,0.204],
-        [15827,0.187],
-        [12647,0.17],
-        [15828,0.17],
-        [16810,0.136],
+        [12645,22.132],
+        [12646,21.98],
+        [8156,12.487],
+        [14271,4.179],
+        [13275,1.827],
+        [6177,1.81],
+        [13746,0.728],
+        [14931,0.525],
+        [14932,0.525],
+        [15829,0.271],
+        [16807,0.271],
+        [17632,0.203],
+        [15827,0.186],
+        [12647,0.169],
+        [15828,0.169],
+        [16810,0.135],
         [12649,0.085]
       ],
       "zones": [
@@ -5058,29 +5219,29 @@
       "p": "Gaganaskin or Gazelleskin map",
       "exp": "Stormblood",
       "maps": [17835,17836],
-      "rec": 14823,
+      "rec": 14889,
       "loot": [
-        [20270,17.23],
-        [15983,15.867],
-        [15984,15.611],
-        [18032,11.948],
-        [15981,10.578],
-        [15982,10.578],
+        [20270,17.234],
+        [15983,15.871],
+        [15984,15.589],
+        [18032,11.942],
         [20272,10.578],
-        [21205,7.913],
-        [21206,7.893],
-        [20273,6.308],
-        [20271,6.045],
-        [20537,5.559],
-        [17985,3.555],
-        [23375,0.412],
-        [24527,0.351],
-        [23878,0.209],
-        [17977,0.202],
+        [15981,10.565],
+        [15982,10.558],
+        [21205,7.932],
+        [21206,7.919],
+        [20273,6.28],
+        [20271,6.038],
+        [20537,5.554],
+        [17985,3.56],
+        [23375,0.41],
+        [24527,0.349],
+        [17977,0.208],
+        [23878,0.208],
         [23899,0.128],
-        [22464,0.094],
+        [22464,0.107],
         [23376,0.094],
-        [22463,0.088],
+        [22463,0.087],
         [23897,0.067],
         [21280,0.04],
         [22476,0.04],
@@ -5097,24 +5258,24 @@
       "p": "Gliderskin or Zonureskin map",
       "exp": "Shadowbringers",
       "maps": [26744,26745],
-      "rec": 8471,
+      "rec": 8530,
       "loot": [
-        [30135,23.256],
-        [31091,22.854],
-        [33027,22.784],
-        [26789,7.779],
-        [32222,4.828],
-        [27918,2.928],
-        [33122,2.892],
-        [30266,2.833],
-        [33850,2.751],
-        [33123,2.703],
-        [27975,0.885],
-        [28905,0.885],
-        [27976,0.874],
-        [27953,0.85],
-        [27974,0.767],
-        [27292,0.13]
+        [30135,23.2],
+        [31091,22.86],
+        [33027,22.79],
+        [26789,7.831],
+        [32222,4.818],
+        [27918,2.919],
+        [33122,2.872],
+        [30266,2.849],
+        [33850,2.755],
+        [33123,2.708],
+        [27975,0.891],
+        [27976,0.891],
+        [28905,0.879],
+        [27953,0.844],
+        [27974,0.762],
+        [27292,0.129]
       ],
       "zones": ["The Rak'tika Greatwood","Kholusia","Amh Araeng","Lakeland","Il Mheg","The Tempest"]
     },
@@ -5123,24 +5284,24 @@
       "p": "Saigaskin or Kumbhiraskin map",
       "exp": "Endwalker",
       "maps": [36611,36612],
-      "rec": 4648,
+      "rec": 4682,
       "loot": [
-        [38686,35.306],
-        [39589,12.328],
-        [40700,11.725],
-        [36637,7.681],
-        [36341,5.443],
-        [37403,5.357],
-        [38609,5.357],
-        [39413,5.099],
-        [36369,3.249],
-        [39604,3.141],
-        [39603,2.56],
-        [36368,2.367],
-        [37488,0.172],
-        [36628,0.086],
-        [35859,0.065],
-        [36629,0.065]
+        [38686,35.327],
+        [39589,12.281],
+        [40700,11.726],
+        [36637,7.689],
+        [36341,5.489],
+        [37403,5.34],
+        [38609,5.34],
+        [39413,5.105],
+        [36369,3.246],
+        [39604,3.118],
+        [39603,2.606],
+        [36368,2.349],
+        [37488,0.171],
+        [36628,0.085],
+        [35859,0.064],
+        [36629,0.064]
       ],
       "zones": ["Labyrinthos","Garlemald","Mare Lamentorum","Ultima Thule","Thavnair"]
     },
@@ -5149,20 +5310,20 @@
       "p": "Ophiotauroskin map",
       "exp": "Endwalker",
       "maps": [39591],
-      "rec": 9276,
+      "rec": 9353,
       "loot": [
-        [38686,35.317],
-        [40700,12.225],
-        [39589,11.298],
-        [36637,8.635],
-        [36341,6.166],
-        [39413,5.433],
-        [38609,5.272],
-        [37403,5.229],
-        [39604,2.76],
+        [38686,35.443],
+        [40700,12.167],
+        [39589,11.29],
+        [36637,8.607],
+        [36341,6.148],
+        [39413,5.431],
+        [38609,5.26],
+        [37403,5.218],
+        [39604,2.748],
+        [39603,2.641],
         [36368,2.63],
-        [39603,2.63],
-        [36369,2.404]
+        [36369,2.416]
       ],
       "zones": ["Elpis"]
     },
@@ -5171,31 +5332,31 @@
       "p": "Loboskin or Br'aaxskin map",
       "exp": "Dawntrail",
       "maps": [43556,43557],
-      "rec": 13823,
+      "rec": 13930,
       "loot": [
-        [48229,18.759],
-        [45072,16.928],
-        [48228,12.79],
-        [46261,9.39],
-        [43606,8.797],
-        [44133,7.639],
-        [50830,3.559],
-        [44257,3.125],
-        [45005,2.952],
-        [46773,2.633],
-        [44323,2.452],
-        [48225,2.351],
-        [46147,1.382],
-        [46106,1.309],
-        [44269,1.107],
-        [46105,1.107],
-        [45038,0.861],
-        [44132,0.846],
-        [48104,0.557],
-        [46171,0.42],
-        [44934,0.405],
-        [46107,0.383],
-        [44322,0.246]
+        [48229,18.636],
+        [45072,16.978],
+        [48228,12.886],
+        [46261,9.483],
+        [43606,8.765],
+        [44133,7.595],
+        [50830,3.575],
+        [44257,3.116],
+        [45005,2.958],
+        [46773,2.635],
+        [44323,2.434],
+        [48225,2.355],
+        [46147,1.378],
+        [46106,1.307],
+        [46105,1.106],
+        [44269,1.098],
+        [45038,0.854],
+        [44132,0.847],
+        [48104,0.553],
+        [46171,0.416],
+        [44934,0.402],
+        [46107,0.38],
+        [44322,0.244]
       ],
       "zones": ["Heritage Found","Kozama'uka","Shaaloani","Urqopacha","Yak T'el"]
     },
@@ -5204,28 +5365,28 @@
       "p": "Gargantuaskin map",
       "exp": "Dawntrail",
       "maps": [46185],
-      "rec": 70617,
+      "rec": 70842,
       "loot": [
-        [45072,17.06],
-        [48228,15.236],
-        [48229,11.526],
-        [44133,11.455],
-        [46261,8.161],
-        [43606,6.987],
-        [45005,4.936],
-        [46773,3.808],
-        [50830,2.648],
-        [44323,2.41],
-        [45038,2.235],
-        [48225,2.169],
-        [44257,1.963],
-        [46171,1.733],
-        [44934,1.688],
-        [46107,1.672],
-        [48104,1.44],
-        [46147,0.998],
-        [46106,0.984],
-        [46105,0.891]
+        [45072,17.076],
+        [48228,15.247],
+        [48229,11.489],
+        [44133,11.418],
+        [46261,8.199],
+        [43606,6.985],
+        [45005,4.928],
+        [46773,3.807],
+        [50830,2.662],
+        [44323,2.403],
+        [45038,2.227],
+        [48225,2.178],
+        [44257,1.976],
+        [46171,1.728],
+        [44934,1.683],
+        [46107,1.667],
+        [48104,1.436],
+        [46147,1.005],
+        [46106,0.994],
+        [46105,0.894]
       ],
       "zones": ["Living Memory"]
     }
@@ -5276,9 +5437,7 @@
     "10390": "Thavnairian Sarouel",
     "10391": "Thavnairian Babouches",
     "10392": "Thavnairian Headdress",
-    "10394": "Thavnairian Armlets",
     "10395": "Thavnairian Tights",
-    "10396": "Thavnairian Sandals",
     "12049": "Unicolt",
     "12052": "Owlet",
     "12053": "Ugly Duckling",
@@ -5332,7 +5491,6 @@
     "14832": "Expeditioner's Moccasins",
     "14833": "Expeditioner's Tabard",
     "14834": "Expeditioner's Gloves",
-    "14835": "Expeditioner's Pantalettes",
     "14836": "Expeditioner's Thighboots",
     "14931": "Antique Rug",
     "14932": "Antique Leather",
@@ -5340,7 +5498,6 @@
     "15447": "Dwarf Rabbit",
     "15645": "Luminous Fiber",
     "15649": "Glass Fiber",
-    "15827": "Twilight over Thanalan Orchestrion Roll",
     "15945": "Pellitory",
     "15981": "Autumnal Maple Tree",
     "15982": "Autumnal Ginkgo Tree",
@@ -5367,8 +5524,6 @@
     "17574": "Flannel",
     "17835": "Timeworn Gaganaskin Map",
     "17836": "Timeworn Gazelleskin Map",
-    "17862": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
-    "17977": "Unmoving Maneki Moogle",
     "17978": "Matanga Lamp",
     "17985": "Moai Statue",
     "18032": "Stygian Ash",
@@ -5386,6 +5541,7 @@
     "21060": "Wind-up Matanga",
     "21205": "Hannish Wool",
     "21206": "Thavnairian Wool",
+    "21922": "The Gold Whisker",
     "22463": "Holy Linen",
     "22464": "Ala Mhigan Weave",
     "22474": "Crimson Sunset Orchestrion Roll",
@@ -5393,7 +5549,6 @@
     "23375": "Cloth Cointe Quaint",
     "23376": "Leather Cointe Quaint",
     "23878": "Little Chef's Playset",
-    "23897": "Birdbath",
     "23899": "Brick Garden Circle",
     "23901": "Divine Chandelier",
     "24002": "Capybara Pup",
@@ -5421,11 +5576,11 @@
     "24903": "Hedgehoglet",
     "26744": "Timeworn Gliderskin Map",
     "26745": "Timeworn Zonureskin Map",
+    "27292": "Stuffed Fuath",
     "27953": "Fine Glass Fiber",
     "27974": "Steer Hide",
     "27975": "Indigo Cloth",
     "27976": "Fireglass Leather",
-    "28905": "Shell Leather",
     "30135": "Cloth-softening Powder",
     "30266": "On Our Fates Alight Orchestrion Roll",
     "31091": "Seacloth",
@@ -5433,15 +5588,15 @@
     "33121": "Everywhere and Nowhere Orchestrion Roll",
     "33122": "Tomorrow and Tomorrow - Reprise Orchestrion Roll",
     "33123": "Dangerous Words Orchestrion Roll",
-    "33124": "Unmatching Pieces Orchestrion Roll",
     "33328": "Ostensibly Special Timeworn Map",
-    "33850": "A Better Tomorrow Orchestrion Roll",
     "33869": "Frontier Cloth",
     "35859": "Excite-I-Mask",
+    "36368": "On Blade's Edge Orchestrion Roll",
     "36369": "Finality Orchestrion Roll",
     "36611": "Timeworn Saigaskin Map",
     "36612": "Timeworn Kumbhiraskin Map",
     "36628": "Cloth of Happiness",
+    "36637": "Royal Lunatender",
     "37403": "Sweet Lawn Ornaments",
     "37484": "White Lace Parasol",
     "37488": "Exciting Fiber",
@@ -5450,7 +5605,6 @@
     "39589": "Hagnos Cloth",
     "39591": "Timeworn Ophiotauroskin Map",
     "39593": "Potentially Special Timeworn Map",
-    "39604": "Dangertek Orchestrion Roll",
     "39918": "Conceivably Special Timeworn Map",
     "40376": "Mikra Lyssa",
     "40700": "Malake Karpasos",
@@ -5486,5 +5640,5 @@
     "50830": "Cloth of Legend",
     "52631": "Indigo Twill Cloth"
   },
-  "updated": "Sun, 20 Dec 2026 16:55:12 GMT"
+  "updated": "Wed, 23 Dec 2026 10:23:26 GMT"
 }

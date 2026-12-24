@@ -45,9 +45,9 @@
     "p": 0.0139,
     "x": 1
   },
-  {"i":5669,"n":"Savage Aim Materia I","v":"Field Exploration","t":"IV-VI","c":"Materia","p":0.0483},
-  {"i":5714,"n":"Quickarm Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0519},
-  {"i":5629,"n":"Piety Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0566},
+  {"i":5669,"n":"Savage Aim Materia I","v":"Field Exploration","t":"IV-VI","c":"Materia","p":0.0482},
+  {"i":5714,"n":"Quickarm Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0518},
+  {"i":5629,"n":"Piety Materia I","v":"Field Exploration","t":"IV-V","c":"Materia","p":0.0565},
   {
     "i": 28627,
     "n": "Wind-up Hobgoblin",
@@ -72,7 +72,7 @@
     "v": "Highland Exploration",
     "t": "XXVI-XXVIII",
     "c": "Minion",
-    "p": 0.0131,
+    "p": 0.013,
     "x": 1
   },
   {
@@ -90,8 +90,17 @@
     "v": "Highland Exploration",
     "t": "XVI-XVIII",
     "c": "Minion",
-    "p": 0.0236,
+    "p": 0.0233,
     "o": "haloed sacks, Grand Company seal containers"
+  },
+  {
+    "i": 12650,
+    "n": "Lupin Seedling",
+    "v": "Woodland Exploration",
+    "t": "XVIII-XIX, XXIV",
+    "c": "Reagent",
+    "p": 0.0104,
+    "x": 1
   },
   {
     "i": 36855,
@@ -99,7 +108,7 @@
     "v": "Woodland Exploration",
     "t": "XXVIII-XXIX",
     "c": "Minion",
-    "p": 0.0099,
+    "p": 0.0101,
     "o": "Sack of Silvered Light"
   },
   {
@@ -126,7 +135,7 @@
     "v": "Woodland Exploration",
     "t": "XXV, XXX",
     "c": "Minion",
-    "p": 0.0119,
+    "p": 0.0118,
     "o": "the Itinerant Moogle, Light sacks"
   },
   {
@@ -135,18 +144,18 @@
     "v": "Woodland Exploration",
     "t": "XVI-XVIII, XXIII",
     "c": "Minion",
-    "p": 0.0317,
+    "p": 0.0314,
     "o": "Grand Company seal containers"
   },
-  {"i":8025,"n":"Floss Silk","v":"Woodland Exploration","t":"XIV-XIX","c":"Cloth","p":0.0467},
-  {"i":7733,"n":"Honey Lemon Seeds","v":"Woodland Exploration","t":"XVI","c":"Gardening","p":0.0444},
+  {"i":8025,"n":"Floss Silk","v":"Woodland Exploration","t":"XIV-XIX","c":"Cloth","p":0.0463},
+  {"i":7733,"n":"Honey Lemon Seeds","v":"Woodland Exploration","t":"XVI","c":"Gardening","p":0.044},
   {
-    "i": 12650,
-    "n": "Lupin Seedling",
-    "v": "Woodland Exploration",
-    "t": "XVIII-XIX, XXIV",
-    "c": "Reagent",
-    "p": 0.0105,
+    "i": 35980,
+    "n": "Crabe de la Crabe",
+    "v": "Waterside Exploration",
+    "t": "XXVI-XXVIII",
+    "c": "Minion",
+    "p": 0.0113,
     "x": 1
   },
   {
@@ -158,15 +167,6 @@
     "p": 0.01,
     "x": 1
   },
-  {
-    "i": 35980,
-    "n": "Crabe de la Crabe",
-    "v": "Waterside Exploration",
-    "t": "XXVI-XXVIII",
-    "c": "Minion",
-    "p": 0.0113,
-    "x": 1
-  },
   {"i":43575,"n":"Quetzal","v":"Waterside Exploration","t":"XXXI","c":"Minion","p":0.0049,"x":1},
   {
     "i": 8022,
@@ -174,7 +174,7 @@
     "v": "Waterside Exploration",
     "t": "XIV-XVI",
     "c": "Reagent",
-    "p": 0.0876,
+    "p": 0.0886,
     "x": 1
   },
   {
@@ -183,7 +183,7 @@
     "v": "Waterside Exploration",
     "t": "XIV-XIX, XXIV-XXV",
     "c": "Minion",
-    "p": 0.0258,
+    "p": 0.0256,
     "o": "Grand Company seal containers, the Itinerant Moogle"
   },
   {
@@ -192,7 +192,7 @@
     "v": "Waterside Exploration",
     "t": "XXV, XXX",
     "c": "Minion",
-    "p": 0.0119,
+    "p": 0.0118,
     "o": "quick exploration, the Itinerant Moogle"
   },
   {
@@ -201,7 +201,7 @@
     "v": "Waterside Exploration",
     "t": "XVIII-XIX, XXIII",
     "c": "Minion",
-    "p": 0.0138,
+    "p": 0.0137,
     "o": "haloed sacks, Grand Company seal containers"
   },
   {
@@ -210,7 +210,7 @@
     "v": "All four",
     "t": "XIII",
     "c": "Metal",
-    "p": 0.077,
+    "p": 0.0773,
     "x": 1,
     "vl": ["Field Exploration","Highland Exploration","Woodland Exploration","Waterside Exploration"]
   },
@@ -223,5 +223,14 @@
     "p": 0.0222,
     "o": "Palace of the Dead sacks, Grand Company seal containers",
     "vl": ["Field Exploration","Highland Exploration","Woodland Exploration","Waterside Exploration"]
+  },
+  {
+    "i": 7041,
+    "n": "Blue Fox Hide",
+    "v": "Two ventures",
+    "t": "XI, XVII-XVIII",
+    "c": "Leather",
+    "p": 0.0317,
+    "vl": ["Field Exploration","Highland Exploration"]
   }
 ]
